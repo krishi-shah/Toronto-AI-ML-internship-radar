@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 72,
+ "count": 70,
  "jobs": [
   {
    "id": "getro:careers.inovia.vc:100804491",
@@ -98,18 +98,6 @@
    "date": "2026-11-21T03:20:59+00:00",
    "date_known": true,
    "ai_terms": "machine learning, data science, generative AI, ML engineering, AI features"
-  },
-  {
-   "id": "workday:bmo.wd3.myworkdayjobs.com:R260026715",
-   "tier": "strict",
-   "title": "Quantitative Developer (Alpha Research Team) - GAM, Summer 2027 (Co-op/Internship) - 12 months",
-   "company": "Bank of Montreal",
-   "location": "Toronto, ON, CAN",
-   "term": "Summer 2027",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Quantitative-Developer--Alpha-Research-Team----GAM--Summer-2027--Co-op-Internship----12-months_R260026715-2",
-   "date": "2026-11-21T03:17:34+00:00",
-   "date_known": true,
-   "ai_terms": "machine learning, data science, model serving"
   },
   {
    "id": "tracker:SimplifyJobs/Summer2027-Internships:9c743997-1249-48d8-9344-3184ae6b7d6c",
@@ -492,18 +480,6 @@
    "term": "",
    "url": "https://slihrms.wd3.myworkdayjobs.com/en-US/careers/job/CAONToronto191-The-West-Mall/New-Graduate--Rail--Transit-Systems---Telecoms-Division_R-162198",
    "date": "2026-11-26T09:46:26+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6afac7e21460f8021289d048?utm_campaign=1066&utm_source=git",
-   "tier": "loose",
-   "title": "Student Intern, Buying and Planning Data Analytics",
-   "company": "Celestica",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6afac7e21460f8021289d048?utm_campaign=1066&utm_source=git",
-   "date": "2026-11-26T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
   },
