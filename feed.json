@@ -676,26 +676,26 @@
    "ai_terms": ""
   },
   {
-   "id": "getro:jobs.realventures.com:100528516",
-   "tier": "loose",
-   "title": "Photonics Test Engineer",
-   "company": "Real Ventures",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobs.realventures.com/companies/real-ventures/jobs/100487237-photonics-test-engineer#content",
-   "date": "2026-11-22T11:59:29+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "getro:jobs.realventures.com:100527970",
+   "id": "getro:jobs.realventures.com:100550808",
    "tier": "loose",
    "title": "Production Development Engineering Intern (Co-op), Winter 2027",
    "company": "Real Ventures",
    "location": "Mississauga, ON, Canada",
    "term": "Winter 2027",
-   "url": "https://jobs.realventures.com/companies/real-ventures/jobs/100488437-production-development-engineering-intern-co-op-winter-2027#content",
-   "date": "2026-11-22T11:58:20+00:00",
+   "url": "https://jobs.realventures.com/companies/real-ventures/jobs/100527970-production-development-engineering-intern-co-op-winter-2027#content",
+   "date": "2026-11-23T11:09:36+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "getro:jobs.realventures.com:100550511",
+   "tier": "loose",
+   "title": "Photonics Test Engineer",
+   "company": "Real Ventures",
+   "location": "Toronto, ON, Canada",
+   "term": "",
+   "url": "https://jobs.realventures.com/companies/real-ventures/jobs/100528516-photonics-test-engineer#content",
+   "date": "2026-11-23T11:08:16+00:00",
    "date_known": true,
    "ai_terms": ""
   },
