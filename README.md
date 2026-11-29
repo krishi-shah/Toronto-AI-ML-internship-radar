@@ -64,7 +64,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Saturday 28 November, 16:08 Toronto &middot; 236/237 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
+_Updated Saturday 28 November, 22:12 Toronto &middot; 236/237 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
 
 ### Strict &middot; 23 AI/ML matches &middot; last 14 days
 
@@ -110,7 +110,7 @@ _Updated Saturday 28 November, 16:08 Toronto &middot; 236/237 sources healthy &m
 | [Technical-Engineering Intern, Summer 2027](https://synopsys.avature.net/careers/JobDetail/19725) | Synopsys | Mississauga, ON, Canada | Summer 2027 | 2 days ago |
 | [Data Analyst Intern](https://jobright.ai/jobs/info/6b097139aaf0c31c7c96eb5d?utm_campaign=1066&utm_source=git) | Ededge Learning | Canada | - | 2 days ago |
 | [Analytics &amp; Intelligence Intern](https://jobright.ai/jobs/info/6b09b29ab80cc2b409d8550a?utm_campaign=1066&utm_source=git) | Intercept | Toronto, ON, Canada | - | 2 days ago |
-| [Intern-Stage Environmental Data Analytics and Dashboards](https://jobright.ai/jobs/info/6b0a108bdd884ad2cc58f3a6?utm_campaign=1066&utm_source=git) | CN | Brampton, ON, Canada | - | 2 days ago |
+| [Intern-Stage Environmental Data Analytics and Dashboards](https://jobright.ai/jobs/info/6b0b1629dd884ad2cc5910ef?utm_campaign=1066&utm_source=git) | CN | Brampton, ON, Canada | - | 2 days ago |
 | [Customer Insights &amp; Analytics Intern](https://lilly.wd115.myworkdayjobs.com/en-US/cmp/job/CA-Toronto-ON/Customer-Insights---Analytics-Intern_R-116221) | Lilly | CA: Toronto ON | - | 2 days ago |
 | [Personal &amp; Business Banking Development Program (New Graduate)](https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Personal---Business-Banking-Development-Program--New-Graduate-_R260023537) | Bank of Montreal | Toronto, ON, CAN | - | 2 days ago |
 | [Global Markets, Summer 2027 Associate - Equity Research](https://cibc.wd3.myworkdayjobs.com/en-US/campus/job/Toronto-ON/Global-Markets-Equity-Research--Summer-2027-Associate--4-months-_2618798) | CIBC | Toronto, ON | Summer 2027 | 2 days ago |
@@ -292,7 +292,7 @@ _Updated Saturday 28 November, 16:08 Toronto &middot; 236/237 sources healthy &m
 | Clio \[workday\] | 141 | ok |
 | Clutch Canada \[greenhouse\] | 85 | ok |
 | Cohere \[ashby\] | 121 | ok |
-| Coinbase \[greenhouse\] | 256 | ok |
+| Coinbase \[greenhouse\] | 257 | ok |
 | Confluent \[ashby\] | - | **empty** |
 | Crowe \[workday\] | 161 | ok |
 | D2L \[greenhouse\] | 29 | ok |
@@ -320,10 +320,10 @@ _Updated Saturday 28 November, 16:08 Toronto &middot; 236/237 sources healthy &m
 | Georgian Partners Growth \[ashby\] | 3 | ok |
 | Geotab \[greenhouse\] | 52 | ok |
 | GitLab \[greenhouse\] | 244 | ok |
-| Golden Ventures \[consider\] | 582 | ok |
+| Golden Ventures \[consider\] | 583 | ok |
 | Hitachi Energy \[workday\] | 156 | ok |
 | Hitachi \[workday\] | 142 | ok |
-| Honeywell Aerospace \[oracle\] | 413 | ok |
+| Honeywell Aerospace \[oracle\] | 411 | ok |
 | Honeywell \[oracle\] | 443 | ok |
 | Hootsuite \[greenhouse\] | 16 | ok |
 | Hopper \[ashby\] | 33 | ok |
@@ -340,7 +340,7 @@ _Updated Saturday 28 November, 16:08 Toronto &middot; 236/237 sources healthy &m
 | Jobright Data Internships \[tracker\] | 100 | ok |
 | Jobright SWE Internships \[tracker\] | 100 | ok |
 | Johnson &amp; Johnson \[workday\] | 578 | ok |
-| Johnson Controls \[workday\] | 571 | ok |
+| Johnson Controls \[workday\] | 572 | ok |
 | KPMG \[jibe\] | 125 | ok |
 | Kensington \[greenhouse\] | 21 | ok |
 | Kepler Communications \[lever\] | 17 | ok |
@@ -385,13 +385,13 @@ _Updated Saturday 28 November, 16:08 Toronto &middot; 236/237 sources healthy &m
 | OpenAI \[ashby\] | 876 | ok |
 | PagerDuty \[greenhouse\] | 49 | ok |
 | Picton Mahoney Asset Management \[bamboohr\] | 25 | ok |
-| Pinterest \[greenhouse\] | 165 | ok |
+| Pinterest \[greenhouse\] | 164 | ok |
 | PlayStation Waterloo Co-Op \[greenhouse\] | 3 | ok |
 | Plusgrade \[workday\] | 19 | ok |
 | PointClickCare \[lever\] | 81 | ok |
 | Procter &amp; Gamble \[workday\] | 24 | ok |
 | Prologis \[workday\] | 4 | ok |
-| Qualcomm \[eightfold\] | 40 | ok |
+| Qualcomm \[eightfold\] | 39 | ok |
 | Quora \[ashby\] | 8 | ok |
 | RSM \[workday\] | 65 | ok |
 | Ramp \[ashby\] | 183 | ok |
@@ -412,7 +412,7 @@ _Updated Saturday 28 November, 16:08 Toronto &middot; 236/237 sources healthy &m
 | Ryan \[workday\] | 22 | ok |
 | S&amp;P Global \[workday\] | 12 | ok |
 | SOTI \[workday\] | 21 | ok |
-| Samsara \[greenhouse\] | 300 | ok |
+| Samsara \[greenhouse\] | 298 | ok |
 | Sanofi \[workday\] | 19 | ok |
 | Saputo \[workday\] | 147 | ok |
 | Scale AI \[greenhouse\] | 158 | ok |
@@ -432,7 +432,7 @@ _Updated Saturday 28 November, 16:08 Toronto &middot; 236/237 sources healthy &m
 | Stantec \[oracle\] | 267 | ok |
 | Steel \[ashby\] | 1 | ok |
 | Stripe \[greenhouse\] | 771 | ok |
-| Summer2027-Internships \[tracker\] | 5305 | ok |
+| Summer2027-Internships \[tracker\] | 5311 | ok |
 | Sun Life \[workday:Campus\] | 6 | ok |
 | Sun Life \[workday:experienced\] | 121 | ok |
 | Sun Life \[workday\] | 123 | ok |
@@ -462,7 +462,7 @@ _Updated Saturday 28 November, 16:08 Toronto &middot; 236/237 sources healthy &m
 | W.W. Grainger \[successfactors\] | 13 | ok |
 | WTW \[oracle\] | 377 | ok |
 | Waabi \[lever\] | 80 | ok |
-| Walmart \[workday\] | 1000 | ok |
+| Walmart \[workday\] | 1002 | ok |
 | Wattpad \[lever\] | 18 | ok |
 | Wealthsimple \[ashby\] | 36 | ok |
 | Workday \[workday\] | 1 | ok |
@@ -473,7 +473,7 @@ _Updated Saturday 28 November, 16:08 Toronto &middot; 236/237 sources healthy &m
 | exacare ai \[rippling\] | 32 | ok |
 | speedyapply-AI-2027 \[tracker\] | 858 | ok |
 | speedyapply-SWE-2027 \[tracker\] | 839 | ok |
-| vansh-Summer2027 \[tracker\] | 2491 | ok |
+| vansh-Summer2027 \[tracker\] | 2490 | ok |
 | zapply-Internships-2027 \[tracker\] | 600 | ok |
 
 _Plus 346 boards discovered from Canadian postings: 346 ok, 61 promoted, 202 demoted._
