@@ -280,6 +280,18 @@
    "ai_terms": ""
   },
   {
+   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b0c2725de8d0a95e27da31c?utm_campaign=1066&utm_source=git",
+   "tier": "loose",
+   "title": "Data Analyst Intern",
+   "company": "Ededge Learning",
+   "location": "Canada",
+   "term": "",
+   "url": "https://jobright.ai/jobs/info/6b0c2725de8d0a95e27da31c?utm_campaign=1066&utm_source=git",
+   "date": "2026-11-29T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "bamboohr:intercept:49",
    "tier": "loose",
    "title": "Solutions Engineering Co-op",
@@ -400,18 +412,6 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b097139aaf0c31c7c96eb5d?utm_campaign=1066&utm_source=git",
-   "tier": "loose",
-   "title": "Data Analyst Intern",
-   "company": "Ededge Learning",
-   "location": "Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b097139aaf0c31c7c96eb5d?utm_campaign=1066&utm_source=git",
-   "date": "2026-11-27T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b09b29ab80cc2b409d8550a?utm_campaign=1066&utm_source=git",
    "tier": "loose",
    "title": "Analytics & Intelligence Intern",
@@ -468,6 +468,18 @@
    "term": "Summer 2027",
    "url": "https://cibc.wd3.myworkdayjobs.com/en-US/campus/job/Toronto-ON/Global-Markets-Equity-Research--Summer-2027-Associate--4-months-_2618798",
    "date": "2026-11-26T22:25:09+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:vanshb03/Summer2027-Internships:106cd4a6-03be-43d8-b43f-48655a7c5711",
+   "tier": "loose",
+   "title": "Data Science Intern, Winter",
+   "company": "Wyvern",
+   "location": "Remote, Canada",
+   "term": "Winter 2027",
+   "url": "https://wyvern.rippling-ats.com/job/1078629",
+   "date": "2026-11-26T17:23:36+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -638,18 +650,6 @@
    "date": "2026-11-24T02:58:20+00:00",
    "date_known": true,
    "ai_terms": "data science, prompt engineering, LLM APIs, conversational AI"
-  },
-  {
-   "id": "workday:sunlife.wd3.myworkdayjobs.com:JR00130144",
-   "tier": "loose",
-   "title": "Student, Mobile Device Support Analyst (Winter 2027 - Summer 2027)",
-   "company": "Sun Life",
-   "location": "North York, Ontario",
-   "term": "Winter 2027, Summer 2027",
-   "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/North-York-Ontario/Student--Mobile-Device-Support-Analyst--Winter-2027---Summer-2027-_JR00130144",
-   "date": "2026-11-24T02:57:19+00:00",
-   "date_known": true,
-   "ai_terms": ""
   },
   {
    "id": "greenhouse:brave:8412598",
