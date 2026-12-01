@@ -1,8 +1,56 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 87,
+ "count": 91,
  "jobs": [
+  {
+   "id": "workday:magna.wd3.myworkdayjobs.com:R00272147",
+   "tier": "strict",
+   "title": "AI Vision & Machine Learning Co-op Student",
+   "company": "Magna",
+   "location": "Brampton, Ontario, CA",
+   "term": "",
+   "url": "https://magna.wd3.myworkdayjobs.com/en-US/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147",
+   "date": "2026-12-01T22:48:55+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:nvidia.wd5.myworkdayjobs.com:JR2029214",
+   "tier": "strict",
+   "title": "Deep Learning Applied Research Intern – Summer 2027",
+   "company": "Nvidia",
+   "location": "Canada, Toronto",
+   "term": "Summer 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214",
+   "date": "2026-12-01T22:48:01+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "greenhouse:zyngaearlycareers:6210506004",
+   "tier": "strict",
+   "title": "Machine Learning Engineering Intern - 12 Month Placement",
+   "company": "Zynga",
+   "location": "Toronto, Canada",
+   "term": "",
+   "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6210506004",
+   "date": "2026-12-01T19:41:19+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "greenhouse:tenstorrentuniversity:5273589007",
+   "tier": "strict",
+   "title": "IT Systems Administrator Co-Op",
+   "company": "Tenstorrent",
+   "location": "Toronto, Ontario, Canada",
+   "term": "",
+   "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007",
+   "date": "2026-12-01T19:01:35+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
   {
    "id": "workday:bmo.wd3.myworkdayjobs.com:R260032932",
    "tier": "strict",
@@ -232,38 +280,14 @@
    "ai_terms": "machine learning, deep learning, TensorFlow, scikit-learn, CUDA, AI features"
   },
   {
-   "id": "tracker:vanshb03/Summer2027-Internships:3b433358-9858-4aef-a78d-e1ea00e5ff32",
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:50475e1d-7406-45d1-aea1-4f1ed5575cea",
    "tier": "strict",
-   "title": "AI/Machine Learning Intern, Summer",
+   "title": "AI/Machine Learning Intern - Interim Engineering Intern - SW, Summer 2027",
    "company": "Qualcomm",
-   "location": "Markham, Canada",
+   "location": "Markham, ON, Canada",
    "term": "Summer 2027",
-   "url": "https://careers.qualcomm.com/careers/job/446722176432",
-   "date": "2026-11-17T21:08:44+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:vanshb03/Summer2027-Internships:62c25e2e-7c8f-4e4a-bde4-ce05fb203ce7",
-   "tier": "strict",
-   "title": "Computer Vision Intern, Summer",
-   "company": "Birdseye Security Solutions",
-   "location": "Mississauga, Canada",
-   "term": "Summer 2027",
-   "url": "https://birdseyeaccount.bamboohr.com/careers/289",
-   "date": "2026-11-17T07:13:54+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:vanshb03/Summer2027-Internships:d2fadd10-b392-4e92-a3a5-f21097d2aa7e",
-   "tier": "strict",
-   "title": "AI Systems Intern, Summer",
-   "company": "Birdseye Security Solutions",
-   "location": "Mississauga, Canada",
-   "term": "Summer 2027",
-   "url": "https://birdseyeaccount.bamboohr.com/careers/287",
-   "date": "2026-11-17T07:13:54+00:00",
+   "url": "https://qualcomm.eightfold.ai/careers/job/446722176432",
+   "date": "2026-11-17T23:40:01+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -277,6 +301,54 @@
    "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfieldprivate/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "date": "2026-11-01T17:04:07+00:00",
    "date_known": false,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:olg.wd3.myworkdayjobs.com:R26_00739",
+   "tier": "loose",
+   "title": "Data & Analytics Student",
+   "company": "OLG",
+   "location": "Toronto, Ontario, Canada, Sault Ste. Marie, Ontario, Canada, Canada",
+   "term": "",
+   "url": "https://olg.wd3.myworkdayjobs.com/en-US/Careers-Students/job/Toronto-Ontario-Canada/Data---Analytics-Student_R26_00739",
+   "date": "2026-12-01T22:55:08+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:jci.wd5.myworkdayjobs.com:EB00075406",
+   "tier": "loose",
+   "title": "Manufacturing Engineering Co-Op",
+   "company": "Johnson Controls",
+   "location": "Burlington-Massachusetts-United States of America",
+   "term": "",
+   "url": "https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Burlington-Massachusetts-United-States-of-America/Manufacturing-Engineering-Co-Op_EB00075406",
+   "date": "2026-12-01T22:49:25+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:vanshb03/Summer2027-Internships:f8857e53-8d90-405e-b10c-70d975f590e2",
+   "tier": "loose",
+   "title": "AI Vision & Machine Learning Co-op, Winter",
+   "company": "Magna",
+   "location": "Brampton, Canada",
+   "term": "Winter 2027",
+   "url": "https://magna.wd3.myworkdayjobs.com/magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147",
+   "date": "2026-12-01T22:38:30+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "smartrecruiters:VeoliaEnvironnementSA:744000164629149",
+   "tier": "loose",
+   "title": "Process Engineering Co-op",
+   "company": "Veolia",
+   "location": "Oakville, ON, ca",
+   "term": "",
+   "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164629149",
+   "date": "2026-12-01T18:24:43+00:00",
+   "date_known": true,
    "ai_terms": ""
   },
   {
@@ -444,6 +516,42 @@
    "term": "Summer 2027",
    "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874",
    "date": "2026-12-01T03:58:11+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6afac7d61460f8021289d03a?utm_campaign=1079&utm_source=git",
+   "tier": "loose",
+   "title": "Student Intern, IT Business Application Development",
+   "company": "Celestica",
+   "location": "Toronto, ON, Canada",
+   "term": "",
+   "url": "https://jobright.ai/jobs/info/6afac7d61460f8021289d03a?utm_campaign=1079&utm_source=git",
+   "date": "2026-12-01T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "oracle:hdks.fa.ca2.oraclecloud.com:9345",
+   "tier": "loose",
+   "title": "Technology Business Administration - Winter 2027 Co-op/Intern",
+   "company": "Definity Financial",
+   "location": "Waterloo, ONT, Canada, Toronto, ONT, Canada",
+   "term": "Winter 2027",
+   "url": "https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9345",
+   "date": "2026-12-01T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "oracle:cbha.fa.us2.oraclecloud.com:8258",
+   "tier": "loose",
+   "title": "Co-op, Software Developer",
+   "company": "Ricoh",
+   "location": "Kitchener, ON, Canada",
+   "term": "",
+   "url": "https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8258",
+   "date": "2026-12-01T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -856,54 +964,6 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:vanshb03/Summer2027-Internships:8df5ca5a-b9aa-4fa4-84e1-8a19f0dacb24",
-   "tier": "loose",
-   "title": "Data Engineering Intern, Winter",
-   "company": "Super",
-   "location": "Toronto, Canada",
-   "term": "Winter 2027",
-   "url": "https://jobs.ashbyhq.com/super.com/5251792e-093d-42c6-ae9e-08c656e90807",
-   "date": "2026-11-24T22:40:52+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:618b9996-0bcb-43f4-9a8f-15abc5df2dfc",
-   "tier": "loose",
-   "title": "Software Engineer Intern",
-   "company": "Zynga",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6261014004",
-   "date": "2026-11-24T15:46:26+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:vanshb03/Summer2027-Internships:ee8546e3-06c5-4a28-9cc9-4ceb60f70d19",
-   "tier": "loose",
-   "title": "Embedded Solutions Intern, Summer",
-   "company": "Altera",
-   "location": "Toronto, Canada",
-   "term": "Summer 2027",
-   "url": "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Embedded-Solutions-Intern_R03512",
-   "date": "2026-11-24T15:39:09+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:bmo.wd3.myworkdayjobs.com:R260032429",
-   "tier": "loose",
-   "title": "Commercial Banking Rotational Internship (Office of Chief Data & Analytics, Business Enablement and Strategic Initiatives), Summer 2027 - 4 Months",
-   "company": "BMO",
-   "location": "Toronto, ON, CAN",
-   "term": "Summer 2027",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Commercial-Banking-Rotational-Internship--Office-of-Chief-Data---Analytics--Business-Enablement-and-Strategic-Initiatives---Summer-2027---4-Months_R260032429-1",
-   "date": "2026-11-24T14:58:47+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "bamboohr:armstrongfluidtechnology:1001",
    "tier": "loose",
    "title": "Test Engineering, Co-op",
@@ -971,18 +1031,6 @@
    "location": "Waterdown, ON, CA, L9H 0C5",
    "term": "",
    "url": "https://jobs.l3harris.com/job/Waterdown-Manufacturing-Engineering-Intern-Service-Co-op-ON-L9H-0C5/1430126700/",
-   "date": "2026-11-01T17:04:32+00:00",
-   "date_known": false,
-   "ai_terms": ""
-  },
-  {
-   "id": "successfactors:jobs.l3harris.com:1430143700",
-   "tier": "loose",
-   "title": "Manufacturing Engineer Co-Op (Waterdown, CAN)",
-   "company": "L3Harris Technologies",
-   "location": "Waterdown, ON, CA, L9H 0C5",
-   "term": "",
-   "url": "https://jobs.l3harris.com/job/Waterdown-Manufacturing-Engineer-Co-Op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1430143700/",
    "date": "2026-11-01T17:04:32+00:00",
    "date_known": false,
    "ai_terms": ""
