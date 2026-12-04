@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 91,
+ "count": 89,
  "jobs": [
   {
    "id": "tracker:vanshb03/Summer2027-Internships:aa6eead8-a064-4025-a935-a0c72f9180c3",
@@ -373,6 +373,42 @@
    "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfieldprivate/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "date": "2026-11-01T17:04:07+00:00",
    "date_known": false,
+   "ai_terms": ""
+  },
+  {
+   "id": "rippling:4ag:c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
+   "tier": "loose",
+   "title": "Multidisciplinary Data Analyst Co-op Student (Winter 2027)",
+   "company": "4AG Robotics",
+   "location": "BC, Canada, Remote",
+   "term": "Winter 2027",
+   "url": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
+   "date": "2026-12-04T14:03:35+00:00",
+   "date_known": false,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:generalmotors.wd5.myworkdayjobs.com:JR-202625229",
+   "tier": "loose",
+   "title": "2027 Summer Co-op Environmental Engineering Co-op – Oshawa Assembly Plant MFG",
+   "company": "General Motors",
+   "location": "Oshawa, Ontario, Canada",
+   "term": "Summer 2027",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Oshawa-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering-Co-op---Oshawa-Assembly-Plant-MFG_JR-202625229",
+   "date": "2026-12-04T13:56:06+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:generalmotors.wd5.myworkdayjobs.com:JR-202625232",
+   "tier": "loose",
+   "title": "2027 Summer Co-op Environmental Engineering – Non- Manufacturing Operations Oshawa",
+   "company": "General Motors",
+   "location": "Oshawa, Ontario, Canada",
+   "term": "Summer 2027",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Oshawa-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering---Non--Manufacturing-Operations-Oshawa_JR-202625232",
+   "date": "2026-12-04T13:56:06+00:00",
+   "date_known": true,
    "ai_terms": ""
   },
   {
@@ -772,18 +808,6 @@
    "ai_terms": ""
   },
   {
-   "id": "workday:bmo.wd3.myworkdayjobs.com:R260032882",
-   "tier": "loose",
-   "title": "Business Communications and Digital Intern, GAM, Summer 2027 (Co-op/Internship) - 4 months",
-   "company": "Bank of Montreal",
-   "location": "Toronto, ON, CAN",
-   "term": "Summer 2027",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Business-Communications-and-Digital-Intern--GAM--Summer-2027--Co-op-Internship----4-months_R260032882",
-   "date": "2026-12-01T03:58:18+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "workday:bmo.wd3.myworkdayjobs.com:R260032930",
    "tier": "loose",
    "title": "Data Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
@@ -815,18 +839,6 @@
    "location": "Toronto, ON, Canada, Sault Ste. Marie, ON, Canada",
    "term": "Winter 2027",
    "url": "https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Toronto-Ontario-Canada/Data---Analytics-Student_R26_00739",
-   "date": "2026-12-01T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b0f789a30338aab090ab5b8?utm_campaign=1079&utm_source=git",
-   "tier": "loose",
-   "title": "Co-op 2026 - Back End Software Developer Intern",
-   "company": "Nasdaq",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b0f789a30338aab090ab5b8?utm_campaign=1079&utm_source=git",
    "date": "2026-12-01T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
@@ -988,18 +1000,6 @@
    "ai_terms": ""
   },
   {
-   "id": "workday:bmo.wd3.myworkdayjobs.com:R260031145",
-   "tier": "loose",
-   "title": "Product Associate, Summer 2027 (Co-op/Internship) - 4 Months",
-   "company": "Bank of Montreal",
-   "location": "Toronto, ON, CAN",
-   "term": "Summer 2027",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Product-Associate--Summer-2027--Co-op-Internship----4-Months_R260031145-2",
-   "date": "2026-11-27T09:46:02+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "bamboohr:armstrongfluidtechnology:1001",
    "tier": "loose",
    "title": "Test Engineering, Co-op",
@@ -1024,18 +1024,6 @@
    "ai_terms": ""
   },
   {
-   "id": "successfactors:jobs.l3harris.com:1428469500",
-   "tier": "loose",
-   "title": "Specialty Engineering Co-Op Waterdown, CAN)",
-   "company": "L3Harris Technologies",
-   "location": "Waterdown, ON, CA, L9H 0C5",
-   "term": "",
-   "url": "https://jobs.l3harris.com/job/Waterdown-Specialty-Engineering-Co-Op-Waterdown%2C-CAN%29-ON-L9H-0C5/1428469500/",
-   "date": "2026-11-01T17:04:32+00:00",
-   "date_known": false,
-   "ai_terms": ""
-  },
-  {
    "id": "successfactors:jobs.l3harris.com:1428471600",
    "tier": "loose",
    "title": "Quality Systems Co-op (Waterdown, CAN)",
@@ -1055,18 +1043,6 @@
    "location": "Waterdown, ON, CA, L9H 0C5",
    "term": "",
    "url": "https://jobs.l3harris.com/job/Waterdown-Manufacturing-Engineering-Intern-Service-Co-op-ON-L9H-0C5/1430126700/",
-   "date": "2026-11-01T17:04:32+00:00",
-   "date_known": false,
-   "ai_terms": ""
-  },
-  {
-   "id": "successfactors:jobs.l3harris.com:1432399900",
-   "tier": "loose",
-   "title": "Project Engineering Co-Op (Waterdown, CAN)",
-   "company": "L3Harris Technologies",
-   "location": "Waterdown, ON, CA, L9H 0C5",
-   "term": "",
-   "url": "https://jobs.l3harris.com/job/Waterdown-Project-Engineering-Co-Op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1432399900/",
    "date": "2026-11-01T17:04:32+00:00",
    "date_known": false,
    "ai_terms": ""

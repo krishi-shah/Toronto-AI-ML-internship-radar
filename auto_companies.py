@@ -6,6 +6,7 @@ normal run or ``--seed``, never by ``--check``.
 """
 
 AUTO_COMPANIES: list[dict] = [
+    {'name': 'Acceldata', 'platform': 'lever', 'token': 'acceldata', 'ai_native': False},
     {'name': 'Alstom', 'platform': 'successfactors', 'token': 'https://jobsearch.alstom.com/search/?q=&locationsearch=Ontario', 'ai_native': False},
     {'name': 'Astera Labs', 'platform': 'greenhouse', 'token': 'asteraearlycareer2027', 'ai_native': False},
     {'name': 'AtkinsRéalis', 'platform': 'workday', 'token': 'https://slihrms.wd3.myworkdayjobs.com/wday/cxs/slihrms/careers/jobs', 'ai_native': False},
@@ -41,12 +42,12 @@ AUTO_COMPANIES: list[dict] = [
     {'name': 'MBDA', 'platform': 'workday', 'token': 'https://mbda.wd3.myworkdayjobs.com/wday/cxs/mbda/MBDA-UK/jobs', 'ai_native': False},
     {'name': 'Multimatic', 'platform': 'workday', 'token': 'https://multimatic.wd10.myworkdayjobs.com/wday/cxs/multimatic/MMEC/jobs', 'ai_native': False},
     {'name': 'Nuclear Promise X', 'platform': 'ashby', 'token': 'NPX', 'ai_native': False},
+    {'name': 'OLG', 'platform': 'workday', 'token': 'https://olg.wd3.myworkdayjobs.com/wday/cxs/olg/Careers-Students/jobs', 'ai_native': False},
     {'name': 'Picton Mahoney Asset Management', 'platform': 'bamboohr', 'token': 'pictonmahoney', 'ai_native': False},
     {'name': 'Procter & Gamble', 'platform': 'workday', 'token': 'https://pg.wd5.myworkdayjobs.com/wday/cxs/pg/1000/jobs', 'ai_native': False},
     {'name': 'Red Bull', 'platform': 'smartrecruiters', 'token': 'RedBull', 'ai_native': False},
     {'name': 'Rivian and Volkswagen Group Technologies', 'platform': 'ashby', 'token': 'rivianvw.tech', 'ai_native': False},
     {'name': 'Rocket Lab Corporation', 'platform': 'greenhouse', 'token': 'rocketlab', 'ai_native': False},
-    {'name': 'Rockwell Automation', 'platform': 'workday', 'token': 'https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External_Rockwell_Automation/jobs', 'ai_native': False},
     {'name': 'Ryan', 'platform': 'workday', 'token': 'https://ryan.wd1.myworkdayjobs.com/wday/cxs/ryan/RyanCareers/jobs', 'ai_native': False},
     {'name': 'Saputo', 'platform': 'workday', 'token': 'https://saputo.wd5.myworkdayjobs.com/wday/cxs/saputo/Saputo_External_Careers/jobs', 'ai_native': False},
     {'name': 'Sherwin-Williams', 'platform': 'oracle', 'token': 'https://ejhp.fa.us6.oraclecloud.com|CX_2', 'ai_native': False},
@@ -57,7 +58,6 @@ AUTO_COMPANIES: list[dict] = [
     {'name': 'Super.com', 'platform': 'ashby', 'token': 'super.com', 'ai_native': False},
     {'name': 'TMX Group', 'platform': 'workday', 'token': 'https://tmx.wd3.myworkdayjobs.com/wday/cxs/tmx/TMX_Careers/jobs', 'ai_native': False},
     {'name': 'TTM Technologies', 'platform': 'workday', 'token': 'https://ttmtech.wd5.myworkdayjobs.com/wday/cxs/ttmtech/jobs/jobs', 'ai_native': False},
-    {'name': 'Uline', 'platform': 'workday', 'token': 'https://uline.wd1.myworkdayjobs.com/wday/cxs/uline/Uline_Careers/jobs', 'ai_native': False},
     {'name': 'Varian', 'platform': 'workday', 'token': 'https://onehealthineers.wd3.myworkdayjobs.com/wday/cxs/onehealthineers/SHSJB/jobs', 'ai_native': False},
     {'name': 'Veolia', 'platform': 'smartrecruiters', 'token': 'VeoliaEnvironnementSA', 'ai_native': False},
     {'name': 'W.W. Grainger', 'platform': 'successfactors', 'token': 'https://jobs.grainger.com/search/?q=&locationsearch=Ontario', 'ai_native': False},
