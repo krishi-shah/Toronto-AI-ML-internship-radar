@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 90,
+ "count": 82,
  "jobs": [
   {
    "id": "recruitee:huaweicanada:2849665",
@@ -172,18 +172,6 @@
    "ai_terms": ""
   },
   {
-   "id": "greenhouse:tenstorrentuniversity:5273589007",
-   "tier": "strict",
-   "title": "IT Systems Administrator Co-Op",
-   "company": "Tenstorrent",
-   "location": "Toronto, Ontario, Canada",
-   "term": "",
-   "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007",
-   "date": "2026-12-01T19:01:35+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "workday:bmo.wd3.myworkdayjobs.com:R260032932",
    "tier": "strict",
    "title": "Data Science Analyst - Audit AI & Analytics, Summer 2027 (Co-op/Internship) - 4 Months",
@@ -304,6 +292,18 @@
    "ai_terms": ""
   },
   {
+   "id": "workday:myview.wd3.myworkdayjobs.com:R2000695577",
+   "tier": "strict",
+   "title": "Software Development - Co-op Student",
+   "company": "Loblaw Companies",
+   "location": "500 Lake Shore Blvd W, Toronto, ON",
+   "term": "",
+   "url": "https://myview.wd3.myworkdayjobs.com/en-US/paradox_careers/job/500-Lake-Shore-Blvd-W-Toronto-ON/Software-Development---Co-op-Student_R2000695577",
+   "date": "2026-11-24T03:01:14+00:00",
+   "date_known": true,
+   "ai_terms": "machine learning, data science, generative AI, ML engineering, AI features"
+  },
+  {
    "id": "tracker:negarprh/Canadian-Tech-Internships-2027:https://ia.wd3.myworkdayjobs.com/Professional/job/Toronto-Ontario/AI-Specialist_JR10028300",
    "tier": "strict",
    "title": "AI Specialist Intern",
@@ -316,30 +316,6 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:vanshb03/Summer2027-Internships:935a1b1f-6155-4d73-929a-122993d8f875",
-   "tier": "strict",
-   "title": "Data Engineering Intern, Summer",
-   "company": "Canadian Solar",
-   "location": "Kitchener, Canada",
-   "term": "Summer 2027",
-   "url": "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603",
-   "date": "2026-11-21T05:11:31+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:myview.wd3.myworkdayjobs.com:R2000695571",
-   "tier": "strict",
-   "title": "Software Development - Co-op Student",
-   "company": "Loblaw Companies",
-   "location": "500 Lake Shore Blvd W, Toronto, ON",
-   "term": "",
-   "url": "https://myview.wd3.myworkdayjobs.com/en-US/paradox_careers/job/500-Lake-Shore-Blvd-W-Toronto-ON/Software-Development---Co-op-Student_R2000695571",
-   "date": "2026-11-21T03:20:59+00:00",
-   "date_known": true,
-   "ai_terms": "machine learning, data science, generative AI, ML engineering, AI features"
-  },
-  {
    "id": "workday:brookfield.wd5.myworkdayjobs.com:/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "tier": "strict",
    "title": "Intern, AI Value Creation Office",
@@ -348,6 +324,18 @@
    "term": "",
    "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfieldprivate/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "date": "2026-11-01T17:04:07+00:00",
+   "date_known": false,
+   "ai_terms": ""
+  },
+  {
+   "id": "bamboohr:kawartha:689",
+   "tier": "loose",
+   "title": "IT Summer Student",
+   "company": "Kawartha Dairy",
+   "location": "Bobcaygeon, Ontario",
+   "term": "",
+   "url": "https://kawartha.bamboohr.com/careers/689",
+   "date": "2026-12-05T09:20:20+00:00",
    "date_known": false,
    "ai_terms": ""
   },
@@ -424,6 +412,30 @@
    "ai_terms": ""
   },
   {
+   "id": "workday:slrconsulting.wd103.myworkdayjobs.com:JR102890",
+   "tier": "loose",
+   "title": "Early Career Environmental Data Manager",
+   "company": "SLR Consulting",
+   "location": "Vancouver, Canada, Calgary, Canada, Guelph, Canada, Canada",
+   "term": "",
+   "url": "https://slrconsulting.wd103.myworkdayjobs.com/en-US/SLRCareers/job/Vancouver-Canada/Early-Career-Environmental-Data-Manager_JR102890",
+   "date": "2026-12-04T09:17:37+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:altera.wd1.myworkdayjobs.com:R03546",
+   "tier": "loose",
+   "title": "Infrastructure and DevOps Engineer- Intern",
+   "company": "Altera",
+   "location": "Toronto, Ontario, Canada",
+   "term": "",
+   "url": "https://altera.wd1.myworkdayjobs.com/en-US/altera/job/Toronto-Ontario-Canada/Infrastructure-and-DevOps-Engineer--Intern_R03546",
+   "date": "2026-12-04T09:17:21+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "workday:manulife.wd3.myworkdayjobs.com:JR26081171",
    "tier": "loose",
    "title": "Winter Co-op 2027 - Technology",
@@ -456,18 +468,6 @@
    "term": "",
    "url": "https://jobright.ai/jobs/info/6b13308a64a918e3999f9455?utm_campaign=1066&utm_source=git",
    "date": "2026-12-04T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6afac82de081551cb313daf0?utm_campaign=1066&utm_source=git",
-   "tier": "loose",
-   "title": "Student Intern, SCM Data Analyst",
-   "company": "Celestica",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6afac82de081551cb313daf0?utm_campaign=1066&utm_source=git",
-   "date": "2026-12-03T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -700,18 +700,6 @@
    "ai_terms": ""
   },
   {
-   "id": "smartrecruiters:VeoliaEnvironnementSA:744000164629149",
-   "tier": "loose",
-   "title": "Process Engineering Co-op",
-   "company": "Veolia",
-   "location": "Oakville, ON, ca",
-   "term": "",
-   "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164629149",
-   "date": "2026-12-01T18:24:43+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "workday:olg.wd3.myworkdayjobs.com:R26_00712",
    "tier": "loose",
    "title": "Information Governance Specialist Student",
@@ -937,90 +925,6 @@
    "url": "https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Toronto-Ontario-Canada/Information-Governance-Specialist-Student_R26_00712",
    "date": "2026-11-30T00:00:00+00:00",
    "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "bamboohr:intercept:49",
-   "tier": "loose",
-   "title": "Solutions Engineering Co-op",
-   "company": "Intercept",
-   "location": "Toronto, Ontario, Canada",
-   "term": "",
-   "url": "https://intercept.bamboohr.com/careers/49",
-   "date": "2026-11-28T04:06:05+00:00",
-   "date_known": false,
-   "ai_terms": ""
-  },
-  {
-   "id": "bamboohr:intercept:50",
-   "tier": "loose",
-   "title": "Analytics & Intelligence Co-op",
-   "company": "Intercept",
-   "location": "Toronto, Ontario, Canada",
-   "term": "",
-   "url": "https://intercept.bamboohr.com/careers/50",
-   "date": "2026-11-28T04:06:05+00:00",
-   "date_known": false,
-   "ai_terms": ""
-  },
-  {
-   "id": "bamboohr:intercept:48",
-   "tier": "loose",
-   "title": "Product Co-op",
-   "company": "Intercept",
-   "location": "Toronto, Ontario, Canada",
-   "term": "",
-   "url": "https://intercept.bamboohr.com/careers/48",
-   "date": "2026-11-28T04:06:04+00:00",
-   "date_known": false,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:ryan.wd1.myworkdayjobs.com:R0020841",
-   "tier": "loose",
-   "title": "Summer 2027 Intern, Scientific Research and Development",
-   "company": "Ryan",
-   "location": "Mississauga ON",
-   "term": "Summer 2027",
-   "url": "https://ryan.wd1.myworkdayjobs.com/en-US/RyanCareers/job/Mississauga/Summer-2027-Intern--Scientific-Research-and-Development_R0020841-1",
-   "date": "2026-11-28T04:00:49+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:vanshb03/Summer2027-Internships:8994f0fc-3740-4a65-8141-2355d6d8f40b",
-   "tier": "loose",
-   "title": "Developer Co-op, Winter",
-   "company": "CARFAX Canada",
-   "location": "London, Canada",
-   "term": "Winter 2027",
-   "url": "https://carfaxcanada.bamboohr.com/careers/84",
-   "date": "2026-11-27T23:44:23+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:5697b42b-a6eb-412b-baa0-0510105eca3d",
-   "tier": "loose",
-   "title": "Solutions Engineer Co-op, Summer 2027",
-   "company": "Intercept",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://intercept.bamboohr.com/careers/49/",
-   "date": "2026-11-27T23:40:51+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "bamboohr:armstrongfluidtechnology:1001",
-   "tier": "loose",
-   "title": "Test Engineering, Co-op",
-   "company": "Armstrong Fluid Technology",
-   "location": "Toronto, Ontario",
-   "term": "",
-   "url": "https://armstrongfluidtechnology.bamboohr.com/careers/1001",
-   "date": "2026-11-01T17:04:33+00:00",
-   "date_known": false,
    "ai_terms": ""
   },
   {
