@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 80,
+ "count": 78,
  "jobs": [
   {
    "id": "recruitee:huaweicanada:2849665",
@@ -292,18 +292,6 @@
    "ai_terms": "machine learning, data science, generative AI, ML engineering, AI features"
   },
   {
-   "id": "tracker:negarprh/Canadian-Tech-Internships-2027:https://ia.wd3.myworkdayjobs.com/Professional/job/Toronto-Ontario/AI-Specialist_JR10028300",
-   "tier": "strict",
-   "title": "AI Specialist Intern",
-   "company": "iA Financial Group",
-   "location": "Toronto, ON",
-   "term": "",
-   "url": "https://ia.wd3.myworkdayjobs.com/Professional/job/Toronto-Ontario/AI-Specialist_JR10028300",
-   "date": "2026-11-23T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "workday:brookfield.wd5.myworkdayjobs.com:/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "tier": "strict",
    "title": "Intern, AI Value Creation Office",
@@ -408,6 +396,18 @@
    "term": "Summer 2027",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Oshawa-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering---Non--Manufacturing-Operations-Oshawa_JR-202625232",
    "date": "2026-12-04T13:56:06+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:marmon.wd501.myworkdayjobs.com:JR0000047421",
+   "tier": "loose",
+   "title": "Materials Engineering Intern",
+   "company": "Marmon",
+   "location": "Bolton, ON",
+   "term": "",
+   "url": "https://marmon.wd501.myworkdayjobs.com/en-US/marmon_internships/job/Bolton-ON/Materials-Engineering-Intern_JR0000047421",
+   "date": "2026-12-04T10:00:15+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -868,38 +868,14 @@
    "ai_terms": ""
   },
   {
-   "id": "workday:bmo.wd3.myworkdayjobs.com:R260032707",
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:b8f62f9d-6b6f-4293-ae2e-6b8f913bc14d",
    "tier": "loose",
-   "title": "Data Analyst Intern, Summer 2027 (Co-op/Internship) - 4 months",
-   "company": "Bank of Montreal",
-   "location": "Toronto, ON, CAN",
-   "term": "Summer 2027",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707",
-   "date": "2026-11-30T09:58:30+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "eightfold:qualcomm.eightfold.ai:446722433802",
-   "tier": "loose",
-   "title": "FY27 Intern - Embedded Software Engineering Intern - Canada (16 months)",
+   "title": "Embedded Software Engineering Intern - Interim Engineering Intern - Systems, Summer 2027",
    "company": "Qualcomm",
-   "location": "Markham, Ontario, Canada",
-   "term": "",
+   "location": "Markham, ON, Canada",
+   "term": "Summer 2027",
    "url": "https://qualcomm.eightfold.ai/careers/job/446722433802",
-   "date": "2026-11-30T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:ae3abc4b-720e-453b-8c2e-ed6803d43679",
-   "tier": "loose",
-   "title": "Information Governance Specialist Student Intern, Winter 2027",
-   "company": "OLG",
-   "location": "Toronto, ON, Canada, Sault Ste. Marie, ON, Canada",
-   "term": "Winter 2027",
-   "url": "https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Toronto-Ontario-Canada/Information-Governance-Specialist-Student_R26_00712",
-   "date": "2026-11-30T00:00:00+00:00",
+   "date": "2026-11-30T23:09:40+00:00",
    "date_known": true,
    "ai_terms": ""
   },

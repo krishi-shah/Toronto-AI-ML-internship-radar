@@ -32,7 +32,6 @@ AUTO_COMPANIES: list[dict] = [
     {'name': 'Honeywell Aerospace', 'platform': 'oracle', 'token': 'https://icfcjb.fa.ocs.oraclecloud.com|Aerospace', 'ai_native': False},
     {'name': 'Huawei', 'platform': 'recruitee', 'token': 'huaweicanada', 'ai_native': False},
     {'name': 'Human Computer Lab', 'platform': 'ashby', 'token': 'human-computer-lab', 'ai_native': False},
-    {'name': 'Intercept', 'platform': 'bamboohr', 'token': 'intercept', 'ai_native': False},
     {'name': 'Johnson Controls', 'platform': 'workday', 'token': 'https://jci.wd5.myworkdayjobs.com/wday/cxs/jci/JCI/jobs', 'ai_native': False},
     {'name': 'Kawartha Dairy', 'platform': 'bamboohr', 'token': 'kawartha', 'ai_native': False},
     {'name': 'Kensington', 'platform': 'greenhouse', 'token': 'kensingtontours', 'ai_native': False},
@@ -64,6 +63,7 @@ AUTO_COMPANIES: list[dict] = [
     {'name': 'W.W. Grainger', 'platform': 'successfactors', 'token': 'https://jobs.grainger.com/search/?q=&locationsearch=Ontario', 'ai_native': False},
     {'name': 'Walmart', 'platform': 'workday', 'token': 'https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs', 'ai_native': False},
     {'name': 'Withum', 'platform': 'workday', 'token': 'https://withum.wd108.myworkdayjobs.com/wday/cxs/withum/CR_Career_Site/jobs', 'ai_native': False},
+    {'name': 'Workday', 'platform': 'workday', 'token': 'https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs', 'ai_native': False},
     {'name': 'Yotta Labs', 'platform': 'ashby', 'token': 'yotta', 'ai_native': False},
     {'name': 'Zynga', 'platform': 'greenhouse', 'token': 'zyngaearlycareers', 'ai_native': False},
 ]
