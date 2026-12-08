@@ -4,6 +4,18 @@
  "count": 78,
  "jobs": [
   {
+   "id": "workday:proofpoint.wd5.myworkdayjobs.com:R15093",
+   "tier": "strict",
+   "title": "Software Engineer Intern",
+   "company": "Proofpoint",
+   "location": "Draper, UT, Toronto, Canada, Pittsburgh, PA, United States of America",
+   "term": "",
+   "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093",
+   "date": "2026-12-08T03:06:28+00:00",
+   "date_known": true,
+   "ai_terms": "LLMs, generative AI, AI agents, AI features"
+  },
+  {
    "id": "recruitee:huaweicanada:2849665",
    "tier": "strict",
    "title": "Intern Engineer - Research",
@@ -280,18 +292,6 @@
    "ai_terms": ""
   },
   {
-   "id": "workday:myview.wd3.myworkdayjobs.com:R2000695577",
-   "tier": "strict",
-   "title": "Software Development - Co-op Student",
-   "company": "Loblaw Companies",
-   "location": "500 Lake Shore Blvd W, Toronto, ON",
-   "term": "",
-   "url": "https://myview.wd3.myworkdayjobs.com/en-US/paradox_careers/job/500-Lake-Shore-Blvd-W-Toronto-ON/Software-Development---Co-op-Student_R2000695577",
-   "date": "2026-11-24T03:01:14+00:00",
-   "date_known": true,
-   "ai_terms": "machine learning, data science, generative AI, ML engineering, AI features"
-  },
-  {
    "id": "workday:brookfield.wd5.myworkdayjobs.com:/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "tier": "strict",
    "title": "Intern, AI Value Creation Office",
@@ -301,6 +301,54 @@
    "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfieldprivate/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "date": "2026-11-01T17:04:07+00:00",
    "date_known": false,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:cboe.wd1.myworkdayjobs.com:R-4895",
+   "tier": "loose",
+   "title": "Data Analyst Intern, Equities Execution Consulting – Winter 2027 (Co-op/Internship), Toronto",
+   "company": "Cboe",
+   "location": "Toronto, Canada",
+   "term": "Winter 2027",
+   "url": "https://cboe.wd1.myworkdayjobs.com/en-US/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895",
+   "date": "2026-12-08T03:06:46+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "oracle:emit.fa.ca3.oraclecloud.com:100443",
+   "tier": "loose",
+   "title": "Intern, Transmission Line Engineering - Summer 2027 - 8 Months",
+   "company": "WSP",
+   "location": "Toronto, ON, Canada",
+   "term": "Summer 2027",
+   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100443",
+   "date": "2026-12-07T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "successfactors:careers.celestica.com:1464010833",
+   "tier": "loose",
+   "title": "Student Intern, Engineering Project Management",
+   "company": "Celestica",
+   "location": "Newmarket, ON, CA",
+   "term": "",
+   "url": "https://careers.celestica.com/job/Newmarket-Student-Intern%2C-Engineering-Project-Management-ON/1464010833/",
+   "date": "2026-12-07T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b171ba7b9f85466568f341c?utm_campaign=1079&utm_source=git",
+   "tier": "loose",
+   "title": "Confluent Software Engineering Intern 2027",
+   "company": "IBM",
+   "location": "Toronto, ON, Canada",
+   "term": "",
+   "url": "https://jobright.ai/jobs/info/6b171ba7b9f85466568f341c?utm_campaign=1079&utm_source=git",
+   "date": "2026-12-07T00:00:00+00:00",
+   "date_known": true,
    "ai_terms": ""
   },
   {
@@ -828,54 +876,6 @@
    "term": "Summer 2027",
    "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874",
    "date": "2026-12-01T03:58:11+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:0677e206-42f8-49e6-bd12-de648f76bcf7",
-   "tier": "loose",
-   "title": "Data & Analytics Student Intern, Winter 2027",
-   "company": "OLG",
-   "location": "Toronto, ON, Canada, Sault Ste. Marie, ON, Canada",
-   "term": "Winter 2027",
-   "url": "https://olg.wd3.myworkdayjobs.com/Careers-Students/job/Toronto-Ontario-Canada/Data---Analytics-Student_R26_00739",
-   "date": "2026-12-01T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:29787c68-cb6b-407f-bf9a-d727392818d2",
-   "tier": "loose",
-   "title": "Data Analytics Development Student Intern",
-   "company": "Bruce Power",
-   "location": "Ontario, Canada",
-   "term": "",
-   "url": "https://brucepower.wd3.myworkdayjobs.com/BrucePower/job/Bruce-Power/Data-Analytics-Development-Student_10014343",
-   "date": "2026-12-01T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "oracle:hdks.fa.ca2.oraclecloud.com:9345",
-   "tier": "loose",
-   "title": "Technology Business Administration - Winter 2027 Co-op/Intern",
-   "company": "Definity Financial",
-   "location": "Waterloo, ONT, Canada, Toronto, ONT, Canada",
-   "term": "Winter 2027",
-   "url": "https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9345",
-   "date": "2026-12-01T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:b8f62f9d-6b6f-4293-ae2e-6b8f913bc14d",
-   "tier": "loose",
-   "title": "Embedded Software Engineering Intern - Interim Engineering Intern - Systems, Summer 2027",
-   "company": "Qualcomm",
-   "location": "Markham, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446722433802",
-   "date": "2026-11-30T23:09:40+00:00",
    "date_known": true,
    "ai_terms": ""
   },
