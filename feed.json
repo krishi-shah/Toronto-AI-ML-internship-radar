@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 78,
+ "count": 67,
  "jobs": [
   {
    "id": "workday:proofpoint.wd5.myworkdayjobs.com:R15093",
@@ -304,6 +304,18 @@
    "ai_terms": ""
   },
   {
+   "id": "workday:bb.wd3.myworkdayjobs.com:20260347",
+   "tier": "loose",
+   "title": "Network Specialist Student",
+   "company": "Blackberry",
+   "location": "Ottawa, Ontario, Waterloo, Ontario, Canada",
+   "term": "",
+   "url": "https://bb.wd3.myworkdayjobs.com/en-US/Student/job/Ottawa-Ontario/Network-Specialist-Student_20260347",
+   "date": "2026-12-08T15:45:47+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "workday:cboe.wd1.myworkdayjobs.com:R-4895",
    "tier": "loose",
    "title": "Data Analyst Intern, Equities Execution Consulting – Winter 2027 (Co-op/Internship), Toronto",
@@ -312,6 +324,42 @@
    "term": "Winter 2027",
    "url": "https://cboe.wd1.myworkdayjobs.com/en-US/External_Career_CBOE/job/Toronto-Canada/Data-Analyst-Intern--Equities-Execution-Consulting---Winter-2027--Co-op-Internship---Toronto_R-4895",
    "date": "2026-12-08T03:06:46+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "successfactors:jobs.scotiabank.com:608771917",
+   "tier": "loose",
+   "title": "Global Banking and Markets - Global Analytic Financial Engineering (GAFE) Intern/Co-op - Summer 2027",
+   "company": "Scotiabank",
+   "location": "Toronto, ON, CA",
+   "term": "Summer 2027",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-%28GAFE%29-InternCo-op-Summer-2027-ON/608771917/",
+   "date": "2026-12-08T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:mbda.wd3.myworkdayjobs.com:R41169",
+   "tier": "loose",
+   "title": "Software Engineering Level 6 Degree Apprenticeship 2027",
+   "company": "MBDA",
+   "location": "Bolton",
+   "term": "",
+   "url": "https://mbda.wd3.myworkdayjobs.com/en-US/MBDA-UK/job/Bolton/Software-Engineering-Level-6-Degree-Apprenticeship-2027_R41169",
+   "date": "2026-12-08T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6ac74582316e89f61e8af3db?utm_campaign=1079&utm_source=git",
+   "tier": "loose",
+   "title": "Design Verification Engineer Intern (Toronto)",
+   "company": "Astera Labs",
+   "location": "Toronto, ON, Canada",
+   "term": "",
+   "url": "https://jobright.ai/jobs/info/6ac74582316e89f61e8af3db?utm_campaign=1079&utm_source=git",
+   "date": "2026-12-07T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -352,6 +400,30 @@
    "ai_terms": ""
   },
   {
+   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b1774db846376c5e53cb8b3?utm_campaign=1079&utm_source=git",
+   "tier": "loose",
+   "title": "Software Developer Intern - 2027",
+   "company": "Hakkōda, an IBM Company",
+   "location": "Markham, Ontario, Canada",
+   "term": "",
+   "url": "https://jobright.ai/jobs/info/6b1774db846376c5e53cb8b3?utm_campaign=1079&utm_source=git",
+   "date": "2026-12-07T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b177505752291562189e19d?utm_campaign=1079&utm_source=git",
+   "tier": "loose",
+   "title": "Confluent Software Engineering Intern 2027 - Toronto",
+   "company": "Hakkōda, an IBM Company",
+   "location": "Toronto, ON, Canada",
+   "term": "",
+   "url": "https://jobright.ai/jobs/info/6b177505752291562189e19d?utm_campaign=1079&utm_source=git",
+   "date": "2026-12-07T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "bamboohr:kawartha:689",
    "tier": "loose",
    "title": "IT Summer Student",
@@ -384,18 +456,6 @@
    "term": "",
    "url": "https://homedepot.wd5.myworkdayjobs.com/en-US/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--AI-Machine-Learning-Developer_Req195010",
    "date": "2026-12-04T23:24:10+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000184785",
-   "tier": "loose",
-   "title": "2027 Winter Student Opportunities Technology & Operations - Business Support, 8-12 Months",
-   "company": "Royal Bank of Canada",
-   "location": "TORONTO, Ontario, Canada, 745 THURLOW ST:VANCOUVER, Canada",
-   "term": "Winter 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Winter-Student-Opportunities-Technology---Operations---Business-Support--8-12-Months_R-0000184785-3",
-   "date": "2026-12-04T23:20:10+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -472,18 +532,6 @@
    "ai_terms": ""
   },
   {
-   "id": "workday:altera.wd1.myworkdayjobs.com:R03546",
-   "tier": "loose",
-   "title": "Infrastructure and DevOps Engineer- Intern",
-   "company": "Altera",
-   "location": "Toronto, Ontario, Canada",
-   "term": "",
-   "url": "https://altera.wd1.myworkdayjobs.com/en-US/altera/job/Toronto-Ontario-Canada/Infrastructure-and-DevOps-Engineer--Intern_R03546",
-   "date": "2026-12-04T09:17:21+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "workday:manulife.wd3.myworkdayjobs.com:JR26080666",
    "tier": "loose",
    "title": "Summer Intern 2027 - GDE Digital Strategy & Transformation",
@@ -492,18 +540,6 @@
    "term": "",
    "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---GDE-Digital-Strategy---Transformation_JR26080666",
    "date": "2026-12-04T02:04:20+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b13308a64a918e3999f9455?utm_campaign=1066&utm_source=git",
-   "tier": "loose",
-   "title": "BI/Data Analyst Intern",
-   "company": "Kensington",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b13308a64a918e3999f9455?utm_campaign=1066&utm_source=git",
-   "date": "2026-12-04T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -517,18 +553,6 @@
    "url": "https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4",
    "date": "2026-12-03T00:00:00+00:00",
    "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "successfactors:jobsearch.alstom.com:1462708133",
-   "tier": "loose",
-   "title": "Data Analyst Intern (WINTER 2027)",
-   "company": "Alstom",
-   "location": "Toronto, ON, CA",
-   "term": "Winter 2027",
-   "url": "https://jobsearch.alstom.com/job/Toronto-Data-Analyst-Intern-%28WINTER-2027%29-ON/1462708133/",
-   "date": "2026-12-02T22:57:23+00:00",
-   "date_known": false,
    "ai_terms": ""
   },
   {
@@ -720,162 +744,6 @@
    "term": "Winter 2027",
    "url": "https://magna.wd3.myworkdayjobs.com/magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147",
    "date": "2026-12-01T22:38:30+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:olg.wd3.myworkdayjobs.com:R26_00712",
-   "tier": "loose",
-   "title": "Information Governance Specialist Student",
-   "company": "OLG",
-   "location": "Toronto, Ontario, Canada, Sault Ste. Marie, Ontario, Canada, Canada",
-   "term": "",
-   "url": "https://olg.wd3.myworkdayjobs.com/en-US/Careers-Students/job/Toronto-Ontario-Canada/Information-Governance-Specialist-Student_R26_00712",
-   "date": "2026-12-01T04:01:46+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:tmx.wd3.myworkdayjobs.com:R-6769",
-   "tier": "loose",
-   "title": "Student Intern, Business Technology Analyst",
-   "company": "TMX Group",
-   "location": "Toronto - 100 Adelaide St W",
-   "term": "",
-   "url": "https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern--Business-Technology-Analyst_R-6769",
-   "date": "2026-12-01T03:58:42+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:slihrms.wd3.myworkdayjobs.com:R-162444",
-   "tier": "loose",
-   "title": "New Graduate, Process Engineering & Automation Division",
-   "company": "AtkinsRéalis",
-   "location": "CA.ON.Toronto.191 The West Mall",
-   "term": "",
-   "url": "https://slihrms.wd3.myworkdayjobs.com/en-US/careers/job/CAONToronto191-The-West-Mall/New-Graduate--Process-Engineering---Automation-Division_R-162444",
-   "date": "2026-12-01T03:58:38+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:multimatic.wd10.myworkdayjobs.com:JR103757",
-   "tier": "loose",
-   "title": "IT Co-Op Student",
-   "company": "Multimatic",
-   "location": "Newmarket, Ontario",
-   "term": "",
-   "url": "https://multimatic.wd10.myworkdayjobs.com/en-US/MMEC/job/Newmarket-Ontario/IT-Co-Op-Student_JR103757",
-   "date": "2026-12-01T03:58:20+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:bmo.wd3.myworkdayjobs.com:R260031602",
-   "tier": "loose",
-   "title": "Software Developer, Summer 2027 (Co-op/Internship) - 12 Months",
-   "company": "Bank of Montreal",
-   "location": "Toronto, ON, CAN",
-   "term": "Summer 2027",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602",
-   "date": "2026-12-01T03:58:18+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:bmo.wd3.myworkdayjobs.com:R260031565",
-   "tier": "loose",
-   "title": "Junior Software Developer, Summer 2027 (Co-op/Internship) - 8 Months",
-   "company": "Bank of Montreal",
-   "location": "Toronto, ON, CAN",
-   "term": "Summer 2027",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565",
-   "date": "2026-12-01T03:58:18+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:bmo.wd3.myworkdayjobs.com:R260031623",
-   "tier": "loose",
-   "title": "Junior Cybersecurity Intern, Summer 2027 (Co-op/Internship) - 4 Months",
-   "company": "Bank of Montreal",
-   "location": "Toronto, ON, CAN",
-   "term": "Summer 2027",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Junior-Cybersecurity-Intern--Summer-2027--Co-op-Internship----4-Months_R260031623-1",
-   "date": "2026-12-01T03:58:18+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:bmo.wd3.myworkdayjobs.com:R260031547",
-   "tier": "loose",
-   "title": "Database Analyst, Summer 2027 (Co-op/Internship) - 8 Months",
-   "company": "Bank of Montreal",
-   "location": "Toronto, ON, CAN",
-   "term": "Summer 2027",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Database-Analyst--Summer-2027--Co-op-Internship----8-Months_R260031547-1",
-   "date": "2026-12-01T03:58:18+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:bmo.wd3.myworkdayjobs.com:R260031607",
-   "tier": "loose",
-   "title": "Product Control Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-   "company": "Bank of Montreal",
-   "location": "Toronto, ON, CAN",
-   "term": "Summer 2027",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Product-Control-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031607",
-   "date": "2026-12-01T03:58:18+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:bmo.wd3.myworkdayjobs.com:R260031620",
-   "tier": "loose",
-   "title": "Junior Mainframe Developer, Summer 2027 (Co-op/Internship) - 4 Months",
-   "company": "Bank of Montreal",
-   "location": "Toronto, ON, CAN",
-   "term": "Summer 2027",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620",
-   "date": "2026-12-01T03:58:18+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:bmo.wd3.myworkdayjobs.com:R260031621",
-   "tier": "loose",
-   "title": "Cloud Business & Strategy Analytics Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-   "company": "Bank of Montreal",
-   "location": "Toronto, ON, CAN",
-   "term": "Summer 2027",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621",
-   "date": "2026-12-01T03:58:18+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:bmo.wd3.myworkdayjobs.com:R260032930",
-   "tier": "loose",
-   "title": "Data Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
-   "company": "Bank of Montreal",
-   "location": "Toronto, ON, CAN",
-   "term": "Summer 2027",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930",
-   "date": "2026-12-01T03:58:11+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:bmo.wd3.myworkdayjobs.com:R260032874",
-   "tier": "loose",
-   "title": "Valuation Product Controls Analyst, Summer 2027 (Co-op/Internship) - 8 Months",
-   "company": "Bank of Montreal",
-   "location": "Toronto, ON, CAN",
-   "term": "Summer 2027",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Valuation-Product-Controls-Analyst--Summer-2027--Co-op-Internship----8-Months_R260032874",
-   "date": "2026-12-01T03:58:11+00:00",
    "date_known": true,
    "ai_terms": ""
   },
