@@ -1,8 +1,32 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 66,
+ "count": 64,
  "jobs": [
+  {
+   "id": "workday:bb.wd3.myworkdayjobs.com:20260344",
+   "tier": "strict",
+   "title": "Marketing AI & Automation Student Developer - Winter Term",
+   "company": "Blackberry",
+   "location": "Waterloo, Ontario",
+   "term": "",
+   "url": "https://bb.wd3.myworkdayjobs.com/en-US/Student/job/Waterloo-Ontario/Marketing-AI---Automation-Student-Developer---Winter-Term_20260344",
+   "date": "2026-12-09T18:05:39+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "teamtailor:multiversecomputing:1efc8663-6ef4-42ee-9fee-13057fe01cde",
+   "tier": "strict",
+   "title": "Machine Learning Engineer Intern",
+   "company": "Multiverse Computing",
+   "location": "Toronto, CA",
+   "term": "",
+   "url": "https://multiversecomputing.teamtailor.com/jobs/8861826-machine-learning-engineer-intern",
+   "date": "2026-12-09T13:14:44+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
   {
    "id": "workday:proofpoint.wd5.myworkdayjobs.com:R15093",
    "tier": "strict",
@@ -280,6 +304,18 @@
    "ai_terms": ""
   },
   {
+   "id": "workday:magna.wd3.myworkdayjobs.com:R00272904",
+   "tier": "loose",
+   "title": "Co-op, Test Technician",
+   "company": "Magna",
+   "location": "Newmarket, Ontario, CA",
+   "term": "",
+   "url": "https://magna.wd3.myworkdayjobs.com/en-US/Magna/job/Newmarket-Ontario-CA/Co-op--Test-Technician_R00272904",
+   "date": "2026-12-09T18:01:41+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "workday:generac.wd5.myworkdayjobs.com:JR19063",
    "tier": "loose",
    "title": "Software Engineer co-op",
@@ -412,18 +448,6 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6ac74582316e89f61e8af3db?utm_campaign=1079&utm_source=git",
-   "tier": "loose",
-   "title": "Design Verification Engineer Intern (Toronto)",
-   "company": "Astera Labs",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6ac74582316e89f61e8af3db?utm_campaign=1079&utm_source=git",
-   "date": "2026-12-07T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "oracle:emit.fa.ca3.oraclecloud.com:100443",
    "tier": "loose",
    "title": "Intern, Transmission Line Engineering - Summer 2027 - 8 Months",
@@ -443,42 +467,6 @@
    "location": "Newmarket, ON, CA",
    "term": "",
    "url": "https://careers.celestica.com/job/Newmarket-Student-Intern%2C-Engineering-Project-Management-ON/1464010833/",
-   "date": "2026-12-07T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b171ba7b9f85466568f341c?utm_campaign=1079&utm_source=git",
-   "tier": "loose",
-   "title": "Confluent Software Engineering Intern 2027",
-   "company": "IBM",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b171ba7b9f85466568f341c?utm_campaign=1079&utm_source=git",
-   "date": "2026-12-07T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b1774db846376c5e53cb8b3?utm_campaign=1079&utm_source=git",
-   "tier": "loose",
-   "title": "Software Developer Intern - 2027",
-   "company": "Hakkōda, an IBM Company",
-   "location": "Markham, Ontario, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b1774db846376c5e53cb8b3?utm_campaign=1079&utm_source=git",
-   "date": "2026-12-07T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b177505752291562189e19d?utm_campaign=1079&utm_source=git",
-   "tier": "loose",
-   "title": "Confluent Software Engineering Intern 2027 - Toronto",
-   "company": "Hakkōda, an IBM Company",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b177505752291562189e19d?utm_campaign=1079&utm_source=git",
    "date": "2026-12-07T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
@@ -720,18 +708,6 @@
    "term": "Summer 2027",
    "url": "https://eaton.eightfold.ai/careers/job/687240602537",
    "date": "2026-12-02T21:37:29+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "smartrecruiters:VeoliaEnvironnementSA:744000164854277",
-   "tier": "loose",
-   "title": "Project Engineering Co-op",
-   "company": "Veolia",
-   "location": "Oakville, ON, ca",
-   "term": "",
-   "url": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164854277",
-   "date": "2026-12-02T17:47:17+00:00",
    "date_known": true,
    "ai_terms": ""
   },
