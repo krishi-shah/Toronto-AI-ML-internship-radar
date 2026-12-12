@@ -1,8 +1,68 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 96,
+ "count": 103,
  "jobs": [
+  {
+   "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000195011",
+   "tier": "strict",
+   "title": "Summer 2027 Student - Data Analyst, Commercial Banking",
+   "company": "Royal Bank of Canada",
+   "location": "TORONTO, Ontario, Canada",
+   "term": "Summer 2027",
+   "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011",
+   "date": "2026-12-12T06:38:25+00:00",
+   "date_known": true,
+   "ai_terms": "machine learning, data science, feature engineering"
+  },
+  {
+   "id": "recruitee:huaweicanada:2861287",
+   "tier": "strict",
+   "title": "Intern Engineer - ML Infrastructure",
+   "company": "Huawei",
+   "location": "Waterloo, Ontario, Canada, Waterloo, Canada, False",
+   "term": "",
+   "url": "https://huaweicanada.recruitee.com/o/intern-engineer-ml-infrastructure",
+   "date": "2026-12-11T14:02:43+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "recruitee:huaweicanada:2861283",
+   "tier": "strict",
+   "title": "Intern Engineer - Inference Runtime",
+   "company": "Huawei",
+   "location": "Waterloo, Ontario, Canada, Waterloo, Canada, False",
+   "term": "",
+   "url": "https://huaweicanada.recruitee.com/o/intern-engineer-inference-runtime",
+   "date": "2026-12-11T14:02:16+00:00",
+   "date_known": true,
+   "ai_terms": "transformers, LLM APIs, model serving"
+  },
+  {
+   "id": "recruitee:huaweicanada:2861267",
+   "tier": "strict",
+   "title": "Intern Engineer - AI Evaluation",
+   "company": "Huawei",
+   "location": "Waterloo, Ontario, Canada, Waterloo, Canada, False",
+   "term": "",
+   "url": "https://huaweicanada.recruitee.com/o/intern-engineer-ai-evaluation",
+   "date": "2026-12-11T14:01:53+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "recruitee:huaweicanada:2861279",
+   "tier": "strict",
+   "title": "Intern Engineer - GPU Performance",
+   "company": "Huawei",
+   "location": "Waterloo, Ontario, Canada, Waterloo, Canada, False",
+   "term": "",
+   "url": "https://huaweicanada.recruitee.com/o/intern-engineer-gpu-performance",
+   "date": "2026-12-11T14:01:25+00:00",
+   "date_known": true,
+   "ai_terms": "transformers, CUDA, model serving"
+  },
   {
    "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000194764",
    "tier": "strict",
@@ -88,6 +148,18 @@
    "ai_terms": ""
   },
   {
+   "id": "tracker:vanshb03/Summer2027-Internships:852554c9-1a77-4b63-a16b-68fe5c03b735",
+   "tier": "strict",
+   "title": "Analyst Intern, Software Engineering, Innovation CoE, Summer",
+   "company": "Deloitte",
+   "location": "Toronto, Canada",
+   "term": "Summer 2027",
+   "url": "https://careers.deloitte.ca/job/Toronto%2C-ON-Analyst-Intern%2C-Software-Engineering%2C-Innovation-CoE-2027-Toronto-ON-M5H-0A9/1457581600",
+   "date": "2026-12-11T01:08:16+00:00",
+   "date_known": true,
+   "ai_terms": "RAG, generative AI, LLM APIs, AI features"
+  },
+  {
    "id": "icims:careersen-mackenzieinvestments.icims.com:6750",
    "tier": "strict",
    "title": "Summer Intern 2027 - Data Engineering Intern (Pod Data Enablement)",
@@ -121,18 +193,6 @@
    "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6746/summer-intern-2027---data-science-%28toronto-office%29/job",
    "date": "2026-12-10T12:29:00+00:00",
    "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "bamboohr:halyard:171",
-   "tier": "strict",
-   "title": "AI Operator Co-op",
-   "company": "Halyard",
-   "location": "Toronto, Ontario",
-   "term": "",
-   "url": "https://halyard.bamboohr.com/careers/171",
-   "date": "2026-12-10T08:29:14+00:00",
-   "date_known": false,
    "ai_terms": ""
   },
   {
@@ -496,6 +556,102 @@
    "ai_terms": ""
   },
   {
+   "id": "workday:mastercard.wd1.myworkdayjobs.com:R-287619",
+   "tier": "loose",
+   "title": "Software Engineer Intern, Summer 2027 - Toronto, Canada",
+   "company": "Mastercard",
+   "location": "Toronto, Canada",
+   "term": "Summer 2027",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619",
+   "date": "2026-12-12T06:41:31+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:aliaxis.wd3.myworkdayjobs.com:R-59505",
+   "tier": "loose",
+   "title": "Project Engineering Co-Op Student, Winter 2027",
+   "company": "Alliaxis",
+   "location": "CA - Clarkson - Office",
+   "term": "Winter 2027",
+   "url": "https://aliaxis.wd3.myworkdayjobs.com/en-US/aliaxis/job/CA---Clarkson---Office/Project-Engineering-Co-Op-Student--Winter-2027_R-59505-1",
+   "date": "2026-12-12T06:41:09+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000194912",
+   "tier": "loose",
+   "title": "Summer 2027 Student – Researcher Design- Digital Design, Personal Banking",
+   "company": "Royal Bank of Canada",
+   "location": "TORONTO, Ontario, Canada",
+   "term": "Summer 2027",
+   "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Researcher-Design--Digital-Design--Personal-Banking_R-0000194912",
+   "date": "2026-12-12T06:38:28+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000194914",
+   "tier": "loose",
+   "title": "Summer 2027 Student – Product Design (Interaction and Visual)- Digital Design, Personal Banking",
+   "company": "Royal Bank of Canada",
+   "location": "TORONTO, Ontario, Canada",
+   "term": "Summer 2027",
+   "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Design--Interaction-and-Visual---Digital-Design--Personal-Banking_R-0000194914",
+   "date": "2026-12-12T06:38:28+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000195028",
+   "tier": "loose",
+   "title": "Summer 2027 Student - Product Delivery and Growth, Commercial Banking",
+   "company": "Royal Bank of Canada",
+   "location": "TORONTO, Ontario, Canada",
+   "term": "Summer 2027",
+   "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028",
+   "date": "2026-12-12T06:38:25+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000194888",
+   "tier": "loose",
+   "title": "2027 Enterprise, Brand & Creative Analytics Summer Student (4 months)",
+   "company": "Royal Bank of Canada",
+   "location": "TORONTO, Ontario, Canada",
+   "term": "",
+   "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Enterprise--Brand---Creative-Analytics-Summer-Student--4-months-_R-0000194888",
+   "date": "2026-12-12T06:38:25+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "icims:careersen-mackenzieinvestments.icims.com:6780",
+   "tier": "loose",
+   "title": "Summer Intern 2027 - Asset Management Operations, Portfolio Ops & Analytics",
+   "company": "Mackenzie Investments",
+   "location": "Greater Toronto Area, ON, Canada",
+   "term": "",
+   "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6780/summer-intern-2027---asset-management-operations%2c-portfolio-ops-%26-analytics/job",
+   "date": "2026-12-11T15:59:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "smartrecruiters:AECOM2:744000166658030",
+   "tier": "loose",
+   "title": "Water Resources Engineering Intern",
+   "company": "AECOM",
+   "location": "Mississauga, ON, ca",
+   "term": "",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000166658030",
+   "date": "2026-12-11T13:42:06+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000194779",
    "tier": "loose",
    "title": "2027 Wealth Management, Summer UX Designer Intern (4-8 months)",
@@ -628,6 +784,18 @@
    "ai_terms": ""
   },
   {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:dcf16908-e66c-4f4c-b085-9891a9fe7a09",
+   "tier": "loose",
+   "title": "Creditor Insurance Product Analyst Intern, Summer 2027",
+   "company": "Royal Bank of Canada",
+   "location": "Mississauga, ON, Canada",
+   "term": "Summer 2027",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/MISSISSAUGA-Ontario-Canada/XMLNAME-2027-Creditor-Insurance--Summer-Product-Analyst--4-months-_R-0000194819",
+   "date": "2026-12-11T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "tracker:SimplifyJobs/New-Grad-Positions:743f4111-bf0c-4b97-bf1a-7ebd2e8fcc07",
    "tier": "loose",
    "title": "Quant Developer – Early Career",
@@ -696,6 +864,42 @@
    "term": "",
    "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6752/summer-intern-2027---digital-collaboration-pod/job",
    "date": "2026-12-10T14:55:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:medtronic.wd1.myworkdayjobs.com:R83202",
+   "tier": "loose",
+   "title": "Intern: Customer Analytics & Digital Demand Generation",
+   "company": "Medtronic",
+   "location": "Brampton, Ontario, Canada",
+   "term": "",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Brampton-Ontario-Canada/Intern--Customer-Analytics---Digital-Demand-Generation_R83202-1",
+   "date": "2026-12-10T06:38:50+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:medtronic.wd1.myworkdayjobs.com:R82759",
+   "tier": "loose",
+   "title": "Intern: Non-Tech",
+   "company": "Medtronic",
+   "location": "Brampton, Ontario, Canada",
+   "term": "",
+   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Brampton-Ontario-Canada/Intern--Non-Tech_R82759-1",
+   "date": "2026-12-10T06:38:44+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:vanshb03/Summer2027-Internships:26307248-c09c-41b3-831d-9e9fbfcb9abc",
+   "tier": "loose",
+   "title": "Software QA Intern, Winter",
+   "company": "VITALL",
+   "location": "Remote, Canada, Toronto, Canada",
+   "term": "Winter 2027",
+   "url": "https://vitall.applytojobs.ca/technology/52911",
+   "date": "2026-12-10T04:32:08+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -832,30 +1036,6 @@
    "ai_terms": ""
   },
   {
-   "id": "workday:manulife.wd3.myworkdayjobs.com:JR26100761",
-   "tier": "loose",
-   "title": "Technology Risk Metrics – Analytics & Insights Co-op/Intern",
-   "company": "Manulife Financial",
-   "location": "Toronto, Ontario",
-   "term": "",
-   "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Technology-Risk-Metrics---Analytics---Insights-Co-op-Intern_JR26100761",
-   "date": "2026-12-09T02:02:10+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:161d2984-5481-469e-9fba-9cb7217d5181",
-   "tier": "loose",
-   "title": "Marketing AI & Automation Student Developer Intern, Winter 2027",
-   "company": "Blackberry",
-   "location": "Waterloo, ON, Canada",
-   "term": "Winter 2027",
-   "url": "https://bb.wd3.myworkdayjobs.com/Student/job/Waterloo-Ontario/Marketing-AI---Automation-Student-Developer---Winter-Term_20260344",
-   "date": "2026-12-09T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b1afb07e958dcd03488661d?utm_campaign=1066&utm_source=git",
    "tier": "loose",
    "title": "2027 Spring/Summer Data Co-op",
@@ -864,18 +1044,6 @@
    "term": "Spring 2027",
    "url": "https://jobright.ai/jobs/info/6b1afb07e958dcd03488661d?utm_campaign=1066&utm_source=git",
    "date": "2026-12-09T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:bdc60487-2e99-43d9-aaca-3923bf150f75",
-   "tier": "loose",
-   "title": "FPGA Digital Design Engineer Intern, Summer 2027",
-   "company": "Kepler Communications",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://jobs.lever.co/kepler/895582b1-2589-4e68-ab85-9172daf52d8c/apply",
-   "date": "2026-12-08T23:20:39+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -976,6 +1144,18 @@
    "ai_terms": ""
   },
   {
+   "id": "tracker:vanshb03/Summer2027-Internships:52e8d3ea-ef94-4304-b6d3-5f374adb255b",
+   "tier": "loose",
+   "title": "Software Developer Co-op, SharePoint & Automation, Winter",
+   "company": "Hammond Power Solutions",
+   "location": "Guelph, Canada",
+   "term": "Winter 2027",
+   "url": "https://recruiting.ultipro.ca/ham5000hamm/jobboard/d886e470-2a21-498f-9532-54d7b09cb302/opportunitydetail?opportunityid=72642e13-2e86-469b-94dd-c3e226aaf057",
+   "date": "2026-12-05T15:45:39+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "bamboohr:kawartha:689",
    "tier": "loose",
    "title": "IT Summer Student",
@@ -985,102 +1165,6 @@
    "url": "https://kawartha.bamboohr.com/careers/689",
    "date": "2026-12-05T09:20:20+00:00",
    "date_known": false,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:vanshb03/Summer2027-Internships:e152e38f-0595-4dae-82a0-2a5eef6638b4",
-   "tier": "loose",
-   "title": "AI Machine Learning Developer Intern, Winter",
-   "company": "The Home Depot",
-   "location": "Canada",
-   "term": "Winter 2027",
-   "url": "https://homedepot.wd5.myworkdayjobs.com/en-US/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--AI-Machine-Learning-Developer_Req195010",
-   "date": "2026-12-05T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:homedepot.wd5.myworkdayjobs.com:Req195010",
-   "tier": "loose",
-   "title": "Intern, AI Machine Learning Developer",
-   "company": "The Home Depot",
-   "location": "CANADA STORE SUPPORT CENTER - 7000",
-   "term": "",
-   "url": "https://homedepot.wd5.myworkdayjobs.com/en-US/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--AI-Machine-Learning-Developer_Req195010",
-   "date": "2026-12-04T23:24:10+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:e3220795-c4b8-473b-a004-32305ccd99f4",
-   "tier": "loose",
-   "title": "HRIS & Data Analytics Co-op, Winter 2027",
-   "company": "Hammond Power Solutions",
-   "location": "Guelph, ON, Canada",
-   "term": "Winter 2027",
-   "url": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=e30ceaf5-d981-44b4-9348-bd71f8ae6a63",
-   "date": "2026-12-04T15:28:39+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "rippling:4ag:c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
-   "tier": "loose",
-   "title": "Multidisciplinary Data Analyst Co-op Student (Winter 2027)",
-   "company": "4AG Robotics",
-   "location": "BC, Canada, Remote",
-   "term": "Winter 2027",
-   "url": "https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc",
-   "date": "2026-12-04T14:03:35+00:00",
-   "date_known": false,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:JR-202625229",
-   "tier": "loose",
-   "title": "2027 Summer Co-op Environmental Engineering Co-op – Oshawa Assembly Plant MFG",
-   "company": "General Motors",
-   "location": "Oshawa, Ontario, Canada",
-   "term": "Summer 2027",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Oshawa-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering-Co-op---Oshawa-Assembly-Plant-MFG_JR-202625229",
-   "date": "2026-12-04T13:56:06+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:generalmotors.wd5.myworkdayjobs.com:JR-202625232",
-   "tier": "loose",
-   "title": "2027 Summer Co-op Environmental Engineering – Non- Manufacturing Operations Oshawa",
-   "company": "General Motors",
-   "location": "Oshawa, Ontario, Canada",
-   "term": "Summer 2027",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Oshawa-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering---Non--Manufacturing-Operations-Oshawa_JR-202625232",
-   "date": "2026-12-04T13:56:06+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:marmon.wd501.myworkdayjobs.com:JR0000047421",
-   "tier": "loose",
-   "title": "Materials Engineering Intern",
-   "company": "Marmon",
-   "location": "Bolton, ON",
-   "term": "",
-   "url": "https://marmon.wd501.myworkdayjobs.com/en-US/marmon_internships/job/Bolton-ON/Materials-Engineering-Intern_JR0000047421",
-   "date": "2026-12-04T10:00:15+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:slrconsulting.wd103.myworkdayjobs.com:JR102890",
-   "tier": "loose",
-   "title": "Early Career Environmental Data Manager",
-   "company": "SLR Consulting",
-   "location": "Vancouver, Canada, Calgary, Canada, Guelph, Canada, Canada",
-   "term": "",
-   "url": "https://slrconsulting.wd103.myworkdayjobs.com/en-US/SLRCareers/job/Vancouver-Canada/Early-Career-Environmental-Data-Manager_JR102890",
-   "date": "2026-12-04T09:17:37+00:00",
-   "date_known": true,
    "ai_terms": ""
   },
   {
