@@ -256,18 +256,6 @@
    "ai_terms": ""
   },
   {
-   "id": "teamtailor:multiversecomputing:1efc8663-6ef4-42ee-9fee-13057fe01cde",
-   "tier": "strict",
-   "title": "Machine Learning Engineer Intern",
-   "company": "Multiverse Computing",
-   "location": "Toronto, CA",
-   "term": "",
-   "url": "https://multiversecomputing.teamtailor.com/jobs/8861826-machine-learning-engineer-intern",
-   "date": "2026-12-09T13:14:44+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000194713",
    "tier": "strict",
    "title": "Summer 2027 Student – Data Analyst, Personal Banking",
@@ -529,6 +517,42 @@
    "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfieldprivate/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "date": "2026-11-01T17:04:07+00:00",
    "date_known": false,
+   "ai_terms": ""
+  },
+  {
+   "id": "icims:careersen-mackenzieinvestments.icims.com:6811",
+   "tier": "loose",
+   "title": "Summer Intern 2027 - Cybersecurity, Tech Risk & Fulfillment (Toronto Office)",
+   "company": "Mackenzie Investments",
+   "location": "Greater Toronto Area, ON, Canada",
+   "term": "",
+   "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6811/summer-intern-2027---cybersecurity%2c-tech-risk-%26-fulfillment-%28toronto-office%29/job",
+   "date": "2026-12-13T21:09:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "icims:careersen-mackenzieinvestments.icims.com:6809",
+   "tier": "loose",
+   "title": "Summer Intern 2027 - Platform Developer (Toronto Office)",
+   "company": "Mackenzie Investments",
+   "location": "Greater Toronto Area, ON, Canada",
+   "term": "",
+   "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6809/summer-intern-2027---platform-developer-%28toronto-office%29/job",
+   "date": "2026-12-13T20:57:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6ae038599e3e874dbfbb33c1?utm_campaign=1079&utm_source=git",
+   "tier": "loose",
+   "title": "Software Developer Co-op (Winter 2027)",
+   "company": "Magnet Forensics",
+   "location": "Waterloo, ON, Canada",
+   "term": "Winter 2027",
+   "url": "https://jobright.ai/jobs/info/6ae038599e3e874dbfbb33c1?utm_campaign=1079&utm_source=git",
+   "date": "2026-12-13T00:00:00+00:00",
+   "date_known": true,
    "ai_terms": ""
   },
   {
@@ -1036,14 +1060,14 @@
    "ai_terms": ""
   },
   {
-   "id": "lever:kepler:72aed907-091c-4929-9402-f2f27292690d",
+   "id": "jibe:careers.geosyntec.com:5702",
    "tier": "loose",
-   "title": "IT Intern (May 2027) (4 - 8 months)",
-   "company": "Kepler Communications",
-   "location": "Toronto, Ontario, onsite, Intern/Co-op",
+   "title": "Intern / Co-Op - Engineering",
+   "company": "Geosyntec Consultants",
+   "location": "Guelph, Canada, Guelph, Ontario, Canada",
    "term": "",
-   "url": "https://jobs.lever.co/kepler/72aed907-091c-4929-9402-f2f27292690d",
-   "date": "2026-12-08T20:00:06+00:00",
+   "url": "https://careers.geosyntec.com/jobs/5702",
+   "date": "2026-12-08T15:30:00+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -1105,30 +1129,6 @@
    "url": "https://mbda.wd3.myworkdayjobs.com/en-US/MBDA-UK/job/Bolton/Software-Engineering-Level-6-Degree-Apprenticeship-2027_R41169",
    "date": "2026-12-08T00:00:00+00:00",
    "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "successfactors:careers.celestica.com:1464010833",
-   "tier": "loose",
-   "title": "Student Intern, Engineering Project Management",
-   "company": "Celestica",
-   "location": "Newmarket, ON, CA",
-   "term": "",
-   "url": "https://careers.celestica.com/job/Newmarket-Student-Intern%2C-Engineering-Project-Management-ON/1464010833/",
-   "date": "2026-12-07T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "successfactors:jobs.l3harris.com:1426011400",
-   "tier": "loose",
-   "title": "Test & Integration Technician Co-op",
-   "company": "L3Harris Technologies",
-   "location": "Waterdown, ON, CA, L9H 0C5",
-   "term": "",
-   "url": "https://jobs.l3harris.com/job/Waterdown-Test-&-Integration-Technician-Co-op-ON-L9H-0C5/1426011400/",
-   "date": "2026-11-01T17:04:32+00:00",
-   "date_known": false,
    "ai_terms": ""
   },
   {
