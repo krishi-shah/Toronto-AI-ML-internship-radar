@@ -7,6 +7,7 @@ normal run or ``--seed``, never by ``--check``.
 
 AUTO_COMPANIES: list[dict] = [
     {'name': 'Acceldata', 'platform': 'lever', 'token': 'acceldata', 'ai_native': False},
+    {'name': 'Accenture', 'platform': 'workday', 'token': 'https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs', 'ai_native': False},
     {'name': 'AECOM', 'platform': 'smartrecruiters', 'token': 'AECOM2', 'ai_native': False},
     {'name': 'Allstate', 'platform': 'workday', 'token': 'https://allstate.wd5.myworkdayjobs.com/wday/cxs/allstate/allstate_careers/jobs', 'ai_native': False},
     {'name': 'Astera Labs', 'platform': 'greenhouse', 'token': 'asteraearlycareer2027', 'ai_native': False},
@@ -28,14 +29,12 @@ AUTO_COMPANIES: list[dict] = [
     {'name': 'DFX5', 'platform': 'bamboohr', 'token': 'dfx5hq', 'ai_native': False},
     {'name': 'Eaton', 'platform': 'eightfold', 'token': 'eaton.eightfold.ai|eaton.com', 'ai_native': False},
     {'name': 'Gastronomous Technologies', 'platform': 'breezy', 'token': 'gastronomous-technologies-inc', 'ai_native': False},
-    {'name': 'Geek+', 'platform': 'bamboohr', 'token': 'geekplus', 'ai_native': False},
     {'name': 'Georgian Partners Growth', 'platform': 'ashby', 'token': 'georgian', 'ai_native': False},
     {'name': 'GHD', 'platform': 'oracle', 'token': 'https://ejov.fa.ca2.oraclecloud.com|CX', 'ai_native': False},
     {'name': 'Hitachi', 'platform': 'workday', 'token': 'https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs', 'ai_native': False},
     {'name': 'Honeywell Aerospace', 'platform': 'oracle', 'token': 'https://icfcjb.fa.ocs.oraclecloud.com|Aerospace', 'ai_native': False},
     {'name': 'Huawei', 'platform': 'recruitee', 'token': 'huaweicanada', 'ai_native': False},
     {'name': 'Intercept', 'platform': 'bamboohr', 'token': 'intercept', 'ai_native': False},
-    {'name': 'Johnson Controls', 'platform': 'workday', 'token': 'https://jci.wd5.myworkdayjobs.com/wday/cxs/jci/JCI/jobs', 'ai_native': False},
     {'name': 'Kawartha Dairy', 'platform': 'bamboohr', 'token': 'kawartha', 'ai_native': False},
     {'name': 'Kensington', 'platform': 'greenhouse', 'token': 'kensingtontours', 'ai_native': False},
     {'name': 'Klick', 'platform': 'smartrecruiters', 'token': 'Klick1', 'ai_native': False},
@@ -65,5 +64,6 @@ AUTO_COMPANIES: list[dict] = [
     {'name': 'Walmart', 'platform': 'workday', 'token': 'https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs', 'ai_native': False},
     {'name': 'Withum', 'platform': 'workday', 'token': 'https://withum.wd108.myworkdayjobs.com/wday/cxs/withum/CR_Career_Site/jobs', 'ai_native': False},
     {'name': 'Workday', 'platform': 'workday', 'token': 'https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs', 'ai_native': False},
+    {'name': 'WSP', 'platform': 'oracle', 'token': 'https://emit.fa.ca3.oraclecloud.com|CX_2001', 'ai_native': False},
     {'name': 'Yotta Labs', 'platform': 'ashby', 'token': 'yotta', 'ai_native': False},
 ]
