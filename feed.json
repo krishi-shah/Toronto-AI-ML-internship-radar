@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 122,
+ "count": 117,
  "jobs": [
   {
    "id": "icims:careersen-mackenzieinvestments.icims.com:6877",
@@ -158,30 +158,6 @@
    "date": "2026-12-14T10:55:15+00:00",
    "date_known": true,
    "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b201c69b85f755e2216cfc7?utm_campaign=1066&utm_source=git",
-   "tier": "strict",
-   "title": "Summer 2027 Student - Data Analyst, Commercial Banking",
-   "company": "RBC",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://jobright.ai/jobs/info/6b201c69b85f755e2216cfc7?utm_campaign=1066&utm_source=git",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": "machine learning, data science, feature engineering"
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b217684f16ddea9fb4bf1a7?utm_campaign=1066&utm_source=git",
-   "tier": "strict",
-   "title": "Summer 2027 Student – Data Analyst, Personal Banking (4, 8, 12 Months)",
-   "company": "RBC",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://jobright.ai/jobs/info/6b217684f16ddea9fb4bf1a7?utm_campaign=1066&utm_source=git",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": "machine learning, data science, feature engineering, AI features"
   },
   {
    "id": "tracker:vanshb03/Summer2027-Internships:fc35a1ac-f4c0-4cde-b2ef-8eea5fe63e51",
@@ -508,6 +484,18 @@
    "ai_terms": ""
   },
   {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:d5eda5e0-b40f-449a-af19-54b42a1c03f4",
+   "tier": "loose",
+   "title": "Global Markets Analyst Intern - Quantitative, Summer 2027",
+   "company": "Bank of Montreal",
+   "location": "Toronto, ON, Canada",
+   "term": "Summer 2027",
+   "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/BMO-Capital-Markets-Summer-2027-Global-Markets-Analyst---Quantitative-Developer--Toronto_R260002168",
+   "date": "2026-12-17T03:02:30+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "bamboohr:geekplus:407",
    "tier": "loose",
    "title": "System Engineer Intern",
@@ -576,18 +564,6 @@
    "term": "",
    "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Intern-System-Support_R260034112",
    "date": "2026-12-16T06:40:16+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:zapplyjobs/Internships-2027:https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01868902?s=gh-internships-2027",
-   "tier": "loose",
-   "title": "System Engineering Co-op (Remote)",
-   "company": "RTX",
-   "location": "CO-AURORA-S75",
-   "term": "",
-   "url": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01868902?s=gh-internships-2027",
-   "date": "2026-12-16T05:41:28+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -988,18 +964,6 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b202cac22255db1d5b2a2ac?utm_campaign=1066&utm_source=git",
-   "tier": "loose",
-   "title": "2027 Summer - CLAO, Data Analyst Intern (8 Months)",
-   "company": "RBC",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://jobright.ai/jobs/info/6b202cac22255db1d5b2a2ac?utm_campaign=1066&utm_source=git",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "tracker:SimplifyJobs/Summer2027-Internships:0661bc07-65c0-4e1a-9e19-e01b702d9d10",
    "tier": "loose",
    "title": "Technical Operations Co-op - PCO National Office, Summer 2027",
@@ -1380,30 +1344,6 @@
    "term": "",
    "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6752/summer-intern-2027---digital-collaboration-pod/job",
    "date": "2026-12-10T14:55:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:medtronic.wd1.myworkdayjobs.com:R83202",
-   "tier": "loose",
-   "title": "Intern: Customer Analytics & Digital Demand Generation",
-   "company": "Medtronic",
-   "location": "Brampton, Ontario, Canada",
-   "term": "",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Brampton-Ontario-Canada/Intern--Customer-Analytics---Digital-Demand-Generation_R83202-1",
-   "date": "2026-12-10T06:38:50+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:medtronic.wd1.myworkdayjobs.com:R82759",
-   "tier": "loose",
-   "title": "Intern: Non-Tech",
-   "company": "Medtronic",
-   "location": "Brampton, Ontario, Canada",
-   "term": "",
-   "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Brampton-Ontario-Canada/Intern--Non-Tech_R82759-1",
-   "date": "2026-12-10T06:38:44+00:00",
    "date_known": true,
    "ai_terms": ""
   },
