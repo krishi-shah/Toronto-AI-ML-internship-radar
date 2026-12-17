@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 131,
+ "count": 122,
  "jobs": [
   {
    "id": "icims:careersen-mackenzieinvestments.icims.com:6877",
@@ -160,16 +160,16 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b1ff32e22255db1d5b292bd?utm_campaign=1066&utm_source=git",
+   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b201c69b85f755e2216cfc7?utm_campaign=1066&utm_source=git",
    "tier": "strict",
-   "title": "2027 Summer - ECCO, Data Scientist Intern (4 Months)",
+   "title": "Summer 2027 Student - Data Analyst, Commercial Banking",
    "company": "RBC",
    "location": "Toronto, ON, Canada",
    "term": "Summer 2027",
-   "url": "https://jobright.ai/jobs/info/6b1ff32e22255db1d5b292bd?utm_campaign=1066&utm_source=git",
+   "url": "https://jobright.ai/jobs/info/6b201c69b85f755e2216cfc7?utm_campaign=1066&utm_source=git",
    "date": "2026-12-14T00:00:00+00:00",
    "date_known": true,
-   "ai_terms": ""
+   "ai_terms": "machine learning, data science, feature engineering"
   },
   {
    "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b217684f16ddea9fb4bf1a7?utm_campaign=1066&utm_source=git",
@@ -496,42 +496,6 @@
    "ai_terms": "LLMs, AI agents, AI frameworks"
   },
   {
-   "id": "tracker:vanshb03/Summer2027-Internships:aa6eead8-a064-4025-a935-a0c72f9180c3",
-   "tier": "strict",
-   "title": "Data Engineering Intern, AI & Analytics, Summer",
-   "company": "Rivian and Volkswagen Group Technologies",
-   "location": "Toronto, Canada",
-   "term": "Summer 2027",
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083",
-   "date": "2026-12-03T01:07:08+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "ashby:rivianvw.tech:324b1009-ee8c-4d29-a347-b92db6795083",
-   "tier": "strict",
-   "title": "Data Engineering Intern - AI & Analytics (Summer 2027)",
-   "company": "Rivian and Volkswagen Group Technologies",
-   "location": "Toronto, Ontario",
-   "term": "Summer 2027",
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083",
-   "date": "2026-12-03T01:07:08+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:9bd2e02f-60c4-4082-a651-e2c2b25649cb",
-   "tier": "strict",
-   "title": "AI/ML Research Intern - Autonomous Agents, Summer 2027",
-   "company": "Qualcomm",
-   "location": "Markham, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446722470696",
-   "date": "2026-12-03T00:03:39+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "workday:brookfield.wd5.myworkdayjobs.com:/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "tier": "strict",
    "title": "Intern, AI Value Creation Office",
@@ -580,6 +544,18 @@
    "ai_terms": ""
   },
   {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:b0d2486a-524f-4ad0-b5b7-ccdc23e2a5bb",
+   "tier": "loose",
+   "title": "Research & Insights Co-op, Winter 2027, Summer 2027",
+   "company": "FanDuel",
+   "location": "Toronto, ON, Canada",
+   "term": "Winter 2027, Summer 2027",
+   "url": "https://boards.greenhouse.io/embed/job_app?token=8496320",
+   "date": "2026-12-16T20:41:39+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "bamboohr:csmc:66",
    "tier": "loose",
    "title": "Engineering Intern",
@@ -616,6 +592,18 @@
    "ai_terms": ""
   },
   {
+   "id": "tracker:vanshb03/Summer2027-Internships:08d73baf-984e-463a-8f8c-2430cdca4c82",
+   "tier": "loose",
+   "title": "AI Program Intern, Summer",
+   "company": "Mackenzie Investments",
+   "location": "Canada",
+   "term": "Summer 2027",
+   "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6877/job?mobile=true&needsRedirect=false",
+   "date": "2026-12-16T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b22ca4b93b485be54340e38?utm_campaign=1066&utm_source=git",
    "tier": "loose",
    "title": "Intern Environmental Data Analytics and Dashboards - Indigenous",
@@ -623,6 +611,18 @@
    "location": "Toronto, ON, Canada",
    "term": "",
    "url": "https://jobright.ai/jobs/info/6b22ca4b93b485be54340e38?utm_campaign=1066&utm_source=git",
+   "date": "2026-12-16T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b22fae2714c4b0694cf0f02?utm_campaign=1066&utm_source=git",
+   "tier": "loose",
+   "title": "Canada Research & Insights Co-Op - Winter/Summer 2027",
+   "company": "FanDuel",
+   "location": "Toronto, ON, Canada",
+   "term": "Summer 2027",
+   "url": "https://jobright.ai/jobs/info/6b22fae2714c4b0694cf0f02?utm_campaign=1066&utm_source=git",
    "date": "2026-12-16T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
@@ -647,6 +647,18 @@
    "location": "Toronto, ON, Canada",
    "term": "Summer 2027",
    "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027--PH-N--Summer-Data-Analyst--8-months-_R-0000195115",
+   "date": "2026-12-16T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:93e3c7c4-4fba-4f2d-844e-81e1b7699418",
+   "tier": "loose",
+   "title": "Summer Markets Data Analyst Intern, Summer 2027",
+   "company": "Royal Bank of Canada",
+   "location": "Toronto, ON, Canada",
+   "term": "Summer 2027",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326",
    "date": "2026-12-16T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
@@ -748,18 +760,6 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b206f64999440b862fdc643?utm_campaign=1079&utm_source=git",
-   "tier": "loose",
-   "title": "Summer 2027 Intern, Software Engineering",
-   "company": "Ryan",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://jobright.ai/jobs/info/6b206f64999440b862fdc643?utm_campaign=1079&utm_source=git",
-   "date": "2026-12-15T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "tracker:SimplifyJobs/Summer2027-Internships:2520e8e9-1972-4b2b-be72-60daaa9843db",
    "tier": "loose",
    "title": "Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE, Summer 2027",
@@ -767,6 +767,18 @@
    "location": "Toronto, ON, Canada",
    "term": "Summer 2027",
    "url": "https://jobs.scotiabank.com/job/Toronto-Global-Banking-and-Markets-Global-Analytic-Financial-Engineering-(GAFE)-InternCo-op-Summer-2027-ON/608771917/?ats=successfactors",
+   "date": "2026-12-14T18:29:25+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:852584a7-4915-4e9e-903a-c75f3865ab32",
+   "tier": "loose",
+   "title": "Wealth Management Data Analytics Internship/Co-op, Summer 2027",
+   "company": "Scotiabank",
+   "location": "Toronto, ON, Canada",
+   "term": "Summer 2027",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/?ats=successfactors",
    "date": "2026-12-14T18:29:25+00:00",
    "date_known": true,
    "ai_terms": ""
@@ -964,37 +976,13 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b1ff3254ae9a950287baf01?utm_campaign=1066&utm_source=git",
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:3dc2d754-9edb-425c-b6c3-08a38713e5ad",
    "tier": "loose",
-   "title": "2027 Summer - ECCO, Data Intern (4 Months)",
-   "company": "RBC",
+   "title": "Technology Intern - Developer, Summer 2027",
+   "company": "Royal Bank of Canada",
    "location": "Toronto, ON, Canada",
    "term": "Summer 2027",
-   "url": "https://jobright.ai/jobs/info/6b1ff3254ae9a950287baf01?utm_campaign=1066&utm_source=git",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b200e6ab60c288f0739ad96?utm_campaign=1066&utm_source=git",
-   "tier": "loose",
-   "title": "Summer 2027 Student – Data Analyst, Personal Banking",
-   "company": "RBC",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://jobright.ai/jobs/info/6b200e6ab60c288f0739ad96?utm_campaign=1066&utm_source=git",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b201c69b85f755e2216cfc7?utm_campaign=1066&utm_source=git",
-   "tier": "loose",
-   "title": "Summer 2027 Student - Data Analyst, Commercial Banking",
-   "company": "RBC",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://jobright.ai/jobs/info/6b201c69b85f755e2216cfc7?utm_campaign=1066&utm_source=git",
+   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-1",
    "date": "2026-12-14T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
@@ -1019,6 +1007,18 @@
    "location": "Montreal, QC, Canada, Toronto, ON, Canada, Mississauga, ON, Canada, Vancouver, BC, Canada",
    "term": "Summer 2027",
    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027--PCO-National-Office---Technical-Operations_R-0000190455-2",
+   "date": "2026-12-14T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:47ce0804-1fc3-4a82-a128-e164f7a67789",
+   "tier": "loose",
+   "title": "Wealth Management Data Analyst Intern, Summer 2027",
+   "company": "Royal Bank of Canada",
+   "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
+   "term": "Summer 2027",
+   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-1",
    "date": "2026-12-14T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
@@ -1404,114 +1404,6 @@
    "term": "",
    "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Brampton-Ontario-Canada/Intern--Non-Tech_R82759-1",
    "date": "2026-12-10T06:38:44+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:vanshb03/Summer2027-Internships:26307248-c09c-41b3-831d-9e9fbfcb9abc",
-   "tier": "loose",
-   "title": "Software QA Intern, Winter",
-   "company": "VITALL",
-   "location": "Remote, Canada, Toronto, Canada",
-   "term": "Winter 2027",
-   "url": "https://vitall.applytojobs.ca/technology/52911",
-   "date": "2026-12-10T04:32:08+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:e04552c3-e7b9-4f1c-b30f-985fd4bf7839",
-   "tier": "loose",
-   "title": "AWS Developer Intern",
-   "company": "DFX5",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://dfx5hq.bamboohr.com/careers/69/",
-   "date": "2026-12-10T00:06:47+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:vanshb03/Summer2027-Internships:28c88916-dc2d-4d1e-a0d6-7481015fc20a",
-   "tier": "loose",
-   "title": "AWS Developer Intern, Summer",
-   "company": "DFX5",
-   "location": "Toronto, Canada",
-   "term": "Summer 2027",
-   "url": "https://dfx5hq.bamboohr.com/careers/69",
-   "date": "2026-12-10T00:06:47+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:vanshb03/Summer2027-Internships:224464ec-951e-4918-b7ae-7c10f4d5b784",
-   "tier": "loose",
-   "title": "Data Science Intern, Winter",
-   "company": "Mackenzie Investments",
-   "location": "Toronto, Canada",
-   "term": "Winter 2027",
-   "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6746/job?mobile=true&needsRedirect=false",
-   "date": "2026-12-10T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "successfactors:careers.celestica.com:1465228233",
-   "tier": "loose",
-   "title": "Student Intern, Engineering Project Management (Technology Accelerators)",
-   "company": "Celestica",
-   "location": "Toronto, ON, CA",
-   "term": "",
-   "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Engineering-Project-Management-%28Technology-Accelerators%29-ON/1465228233/",
-   "date": "2026-12-10T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "successfactors:jobs.scotiabank.com:608855217",
-   "tier": "loose",
-   "title": "Wealth Management - Data Analytics Internship/Co-op - Summer 2027",
-   "company": "Scotiabank",
-   "location": "Toronto, ON, CA",
-   "term": "Summer 2027",
-   "url": "https://jobs.scotiabank.com/job/Toronto-Wealth-Management-Data-Analytics-InternshipCo-op-Summer-2027-ON/608855217/",
-   "date": "2026-12-10T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:76fb01b5-3efd-46dc-9a74-2111ad2b30b1",
-   "tier": "loose",
-   "title": "Wealth Management Technology/Developer Intern, Summer 2027",
-   "company": "Royal Bank of Canada",
-   "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752",
-   "date": "2026-12-10T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:3a86732d-0760-4bd6-87f0-0f63ecff786f",
-   "tier": "loose",
-   "title": "Wealth Management Data Analyst Intern, Summer 2027",
-   "company": "Royal Bank of Canada",
-   "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759",
-   "date": "2026-12-10T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:vanshb03/Summer2027-Internships:6431fc56-309b-4c9f-be58-ee52ad5732e2",
-   "tier": "loose",
-   "title": "AI Operator Co-op, Winter",
-   "company": "Halyard",
-   "location": "Toronto, Canada",
-   "term": "Winter 2027",
-   "url": "https://halyard.bamboohr.com/careers/171",
-   "date": "2026-12-09T23:47:40+00:00",
    "date_known": true,
    "ai_terms": ""
   },
