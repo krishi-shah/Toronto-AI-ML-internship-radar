@@ -1,8 +1,20 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 109,
+ "count": 108,
  "jobs": [
+  {
+   "id": "workday:proofpoint.wd5.myworkdayjobs.com:R15172",
+   "tier": "strict",
+   "title": "AI Engineer Intern",
+   "company": "Proofpoint",
+   "location": "California, Florida, New York, Texas, Illinois, Toronto, Canada, Washington, United States of America",
+   "term": "",
+   "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1",
+   "date": "2026-12-18T18:14:23+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
   {
    "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000194718",
    "tier": "strict",
@@ -26,18 +38,6 @@
    "date": "2026-12-17T06:46:11+00:00",
    "date_known": true,
    "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6a6cf37c57120971bf3ae29c?utm_campaign=1079&utm_source=git",
-   "tier": "strict",
-   "title": "Software Engineer I, Toronto Co-op",
-   "company": "InstaLILY AI",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6a6cf37c57120971bf3ae29c?utm_campaign=1079&utm_source=git",
-   "date": "2026-12-17T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": "LLMs, fine-tuning, RAG"
   },
   {
    "id": "icims:careersen-mackenzieinvestments.icims.com:6877",
@@ -86,18 +86,6 @@
    "date": "2026-12-16T06:44:37+00:00",
    "date_known": true,
    "ai_terms": "data science, AI agents, AI frameworks, conversational AI"
-  },
-  {
-   "id": "workday:sunlife.wd3.myworkdayjobs.com:JR00130654",
-   "tier": "strict",
-   "title": "Student, Junior Strategy Analyst (AI Strategy) (Summer 2027)",
-   "company": "Sun Life",
-   "location": "Toronto, Ontario, Sun Life Waterloo King, Ontario Telecommuters, Canada",
-   "term": "Summer 2027",
-   "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Toronto-Ontario/Student--Junior-Strategy-Analyst--AI-Strategy---Summer-2027-_JR00130654",
-   "date": "2026-12-16T06:39:23+00:00",
-   "date_known": true,
-   "ai_terms": ""
   },
   {
    "id": "tracker:SimplifyJobs/Summer2027-Internships:2867802e-39c2-4901-8fbf-db5ecb9edf66",
@@ -304,18 +292,6 @@
    "ai_terms": ""
   },
   {
-   "id": "workday:rockwellautomation.wd1.myworkdayjobs.com:R26-9443",
-   "tier": "strict",
-   "title": "Co-op, Robotics Integration & Development (May - Aug 2027)",
-   "company": "Rockwell Automation",
-   "location": "Waterloo, Ontario, Canada",
-   "term": "",
-   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443",
-   "date": "2026-12-11T06:45:57+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "workday:rockwellautomation.wd1.myworkdayjobs.com:R26-9111",
    "tier": "strict",
    "title": "Co-op, Robotics Research – Computer Vision (Summer 2027)",
@@ -496,18 +472,6 @@
    "ai_terms": "LLMs, generative AI, AI agents, AI features"
   },
   {
-   "id": "recruitee:huaweicanada:2849665",
-   "tier": "strict",
-   "title": "Intern Engineer - Research",
-   "company": "Huawei",
-   "location": "Markham, Ontario, Canada, Markham, Canada, False",
-   "term": "",
-   "url": "https://huaweicanada.recruitee.com/o/intern-engineer-research",
-   "date": "2026-12-04T17:02:18+00:00",
-   "date_known": true,
-   "ai_terms": "LLMs, AI agents, AI frameworks"
-  },
-  {
    "id": "workday:brookfield.wd5.myworkdayjobs.com:/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "tier": "strict",
    "title": "Intern, AI Value Creation Office",
@@ -520,6 +484,42 @@
    "ai_terms": ""
   },
   {
+   "id": "html:ecobee:https://www.ecobee.com/en/jobs/jr18960/intern-engineering/",
+   "tier": "loose",
+   "title": "Intern Engineering",
+   "company": "ecobee",
+   "location": "Toronto, ON",
+   "term": "",
+   "url": "https://www.ecobee.com/en/jobs/jr18960/intern-engineering/",
+   "date": "2026-12-18T18:22:22+00:00",
+   "date_known": false,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:generac.wd5.myworkdayjobs.com:JR18960",
+   "tier": "loose",
+   "title": "Intern Engineering",
+   "company": "Generac",
+   "location": "Toronto, Canada",
+   "term": "",
+   "url": "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Intern-Engineering_JR18960",
+   "date": "2026-12-18T18:21:25+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:sunlife.wd3.myworkdayjobs.com:JR00127614",
+   "tier": "loose",
+   "title": "Student, Associate Software Engineer (Mainframe) (Winter 2027)",
+   "company": "Sun Life",
+   "location": "Waterloo, Ontario",
+   "term": "Winter 2027",
+   "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
+   "date": "2026-12-18T18:12:34+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "workday:labcorp.wd1.myworkdayjobs.com:2644382",
    "tier": "loose",
    "title": "Intern - IT Business Analyst",
@@ -528,6 +528,18 @@
    "term": "",
    "url": "https://labcorp.wd1.myworkdayjobs.com/en-US/external/job/Burlington-NC/Intern---IT-Business-Analyst_2644382",
    "date": "2026-12-18T06:54:17+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "amazon:10633466",
+   "tier": "loose",
+   "title": "Software Development Engineer, ROBOTICS, Early Career - 2027",
+   "company": "Amazon",
+   "location": "Toronto, Ontario, CAN, CA, ON, Toronto",
+   "term": "",
+   "url": "https://www.amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027",
+   "date": "2026-12-18T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -664,18 +676,6 @@
    "ai_terms": ""
   },
   {
-   "id": "workday:bmo.wd3.myworkdayjobs.com:R260034112",
-   "tier": "loose",
-   "title": "Intern System Support",
-   "company": "Bank of Montreal",
-   "location": "Toronto, ON, CAN",
-   "term": "",
-   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Intern-System-Support_R260034112",
-   "date": "2026-12-16T06:40:16+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "tracker:vanshb03/Summer2027-Internships:08d73baf-984e-463a-8f8c-2430cdca4c82",
    "tier": "loose",
    "title": "AI Program Intern, Summer",
@@ -695,18 +695,6 @@
    "location": "Toronto, ON, Canada",
    "term": "Summer 2027",
    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1",
-   "date": "2026-12-16T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b22ca4b93b485be54340e38?utm_campaign=1066&utm_source=git",
-   "tier": "loose",
-   "title": "Intern Environmental Data Analytics and Dashboards - Indigenous",
-   "company": "CN",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b22ca4b93b485be54340e38?utm_campaign=1066&utm_source=git",
    "date": "2026-12-16T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
@@ -792,6 +780,18 @@
    "term": "Summer 2027",
    "url": "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-(12-16-Months)-ON/605898017/?ats=successfactors",
    "date": "2026-12-15T19:21:05+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "smartrecruiters:AECOM2:744000167282849",
+   "tier": "loose",
+   "title": "Water Resources Engineering Intern",
+   "company": "AECOM",
+   "location": "Mississauga, ON, ca",
+   "term": "",
+   "url": "https://jobs.smartrecruiters.com/AECOM2/744000167282849",
+   "date": "2026-12-15T18:19:17+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -1236,18 +1236,6 @@
    "term": "",
    "url": "https://bostonscientific.eightfold.ai/careers/job/563602814061948",
    "date": "2026-12-11T22:30:19+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "icims:careersen-mackenzieinvestments.icims.com:6780",
-   "tier": "loose",
-   "title": "Summer Intern 2027 - Asset Management Operations, Portfolio Ops & Analytics",
-   "company": "Mackenzie Investments",
-   "location": "Greater Toronto Area, ON, Canada",
-   "term": "",
-   "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6780/summer-intern-2027---asset-management-operations%2c-portfolio-ops-%26-analytics/job",
-   "date": "2026-12-11T15:59:00+00:00",
    "date_known": true,
    "ai_terms": ""
   },
