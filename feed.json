@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 108,
+ "count": 113,
  "jobs": [
   {
    "id": "workday:proofpoint.wd5.myworkdayjobs.com:R15172",
@@ -12,6 +12,30 @@
    "term": "",
    "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1",
    "date": "2026-12-18T18:14:23+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6a8c016625fc4e7ae3db6b5f?utm_campaign=1066&utm_source=git",
+   "tier": "strict",
+   "title": "Research Intern, PhD, Summer 2027",
+   "company": "Google",
+   "location": "Toronto, ON, Canada",
+   "term": "Summer 2027",
+   "url": "https://jobright.ai/jobs/info/6a8c016625fc4e7ae3db6b5f?utm_campaign=1066&utm_source=git",
+   "date": "2026-12-18T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": "machine learning, deep learning, computer vision, data science"
+  },
+  {
+   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b2560db8adab3bec560883a?utm_campaign=1066&utm_source=git",
+   "tier": "strict",
+   "title": "AI & Automation Data Scientist Intern (May 2027 - 4 months)",
+   "company": "IBM",
+   "location": "Toronto, ON, Canada",
+   "term": "",
+   "url": "https://jobright.ai/jobs/info/6b2560db8adab3bec560883a?utm_campaign=1066&utm_source=git",
+   "date": "2026-12-18T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -400,13 +424,13 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:49213335-4138-4e8d-9660-958315bf5f91",
+   "id": "tracker:negarprh/Canadian-Tech-Internships-2027:https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443-1",
    "tier": "strict",
-   "title": "Robotics Integration & Development Co-op, Spring 2027",
+   "title": "Robotics Integration & Development Co-op (Summer 2027)",
    "company": "Rockwell Automation",
-   "location": "Waterloo, ON, Canada",
-   "term": "Spring 2027",
-   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443",
+   "location": "Waterloo, ON",
+   "term": "Summer 2027",
+   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Integration---Development--May---Aug-2027-_R26-9443-1",
    "date": "2026-12-10T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
@@ -484,6 +508,18 @@
    "ai_terms": ""
   },
   {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:5096b88f-8496-4dc0-ba23-0c5f777945ac",
+   "tier": "loose",
+   "title": "Software Engineering Intern - Research & Development Engineering, Summer 2027",
+   "company": "Eaton",
+   "location": "Burlington, ON, Canada",
+   "term": "Summer 2027",
+   "url": "https://eaton.eightfold.ai/careers/job/687240420337",
+   "date": "2026-12-18T19:46:55+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "html:ecobee:https://www.ecobee.com/en/jobs/jr18960/intern-engineering/",
    "tier": "loose",
    "title": "Intern Engineering",
@@ -504,6 +540,18 @@
    "term": "",
    "url": "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Intern-Engineering_JR18960",
    "date": "2026-12-18T18:21:25+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "eightfold:eaton.eightfold.ai:687240420337",
+   "tier": "loose",
+   "title": "Intern, Software Engineering (12-month) - Burlington, ON",
+   "company": "Eaton",
+   "location": "Burlington, Ontario, CAN, L7L 5Z1",
+   "term": "",
+   "url": "https://eaton.eightfold.ai/careers/job/687240420337",
+   "date": "2026-12-18T18:19:51+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -544,6 +592,30 @@
    "ai_terms": ""
   },
   {
+   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b2586d5095adb9185285c7f?utm_campaign=1079&utm_source=git",
+   "tier": "loose",
+   "title": "Application Modernization Developer Intern",
+   "company": "IBM",
+   "location": "Toronto, Ontario, Canada",
+   "term": "",
+   "url": "https://jobright.ai/jobs/info/6b2586d5095adb9185285c7f?utm_campaign=1079&utm_source=git",
+   "date": "2026-12-18T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:73ae11ee-ad0a-4b79-9c65-0026805a206c",
+   "tier": "loose",
+   "title": "Wealth Management Summer Data Analyst Intern, Summer 2027",
+   "company": "Royal Bank of Canada",
+   "location": "Richmond Hill, ON, Canada",
+   "term": "Summer 2027",
+   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332",
+   "date": "2026-12-18T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "workday:manulife.wd3.myworkdayjobs.com:JR26080567",
    "tier": "loose",
    "title": "Product Intern",
@@ -552,6 +624,18 @@
    "term": "",
    "url": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Product-Intern_JR26080567",
    "date": "2026-12-17T23:00:22+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:vanshb03/Summer2027-Internships:7a836e29-ab7c-48fd-88ef-d015f9985e7e",
+   "tier": "loose",
+   "title": "AI Intern, Summer",
+   "company": "IGM Financial",
+   "location": "Canada",
+   "term": "Summer 2027",
+   "url": "https://career17.sapsf.com/career?career_ns=job_listing&company=investorsgP&career_job_req_id=14438",
+   "date": "2026-12-17T21:01:42+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -695,18 +779,6 @@
    "location": "Toronto, ON, Canada",
    "term": "Summer 2027",
    "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1",
-   "date": "2026-12-16T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b22fae2714c4b0694cf0f02?utm_campaign=1066&utm_source=git",
-   "tier": "loose",
-   "title": "Canada Research & Insights Co-Op - Winter/Summer 2027",
-   "company": "FanDuel",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://jobright.ai/jobs/info/6b22fae2714c4b0694cf0f02?utm_campaign=1066&utm_source=git",
    "date": "2026-12-16T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
@@ -1224,18 +1296,6 @@
    "term": "",
    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Enterprise--Brand---Creative-Analytics-Summer-Student--4-months-_R-0000194888",
    "date": "2026-12-12T06:38:25+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "eightfold:bostonscientific.eightfold.ai:563602814061948",
-   "tier": "loose",
-   "title": "Product Performance Engineering Intern/Co-op",
-   "company": "Boston Scientific",
-   "location": "Mississauga CA-ON, Canada |  N/A",
-   "term": "",
-   "url": "https://bostonscientific.eightfold.ai/careers/job/563602814061948",
-   "date": "2026-12-11T22:30:19+00:00",
    "date_known": true,
    "ai_terms": ""
   },

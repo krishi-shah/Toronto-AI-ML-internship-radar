@@ -7,6 +7,7 @@ normal run or ``--seed``, never by ``--check``.
 
 AUTO_COMPANIES: list[dict] = [
     {'name': 'Acceldata', 'platform': 'lever', 'token': 'acceldata', 'ai_native': False},
+    {'name': 'Accenture', 'platform': 'workday', 'token': 'https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs', 'ai_native': False},
     {'name': 'AECOM', 'platform': 'smartrecruiters', 'token': 'AECOM2', 'ai_native': False},
     {'name': 'Allstate', 'platform': 'workday', 'token': 'https://allstate.wd5.myworkdayjobs.com/wday/cxs/allstate/allstate_careers/jobs', 'ai_native': False},
     {'name': 'Astera Labs', 'platform': 'greenhouse', 'token': 'asteraearlycareer2027', 'ai_native': False},
@@ -28,7 +29,6 @@ AUTO_COMPANIES: list[dict] = [
     {'name': 'DFX5', 'platform': 'bamboohr', 'token': 'dfx5hq', 'ai_native': False},
     {'name': 'Eaton', 'platform': 'eightfold', 'token': 'eaton.eightfold.ai|eaton.com', 'ai_native': False},
     {'name': 'Gastronomous Technologies', 'platform': 'breezy', 'token': 'gastronomous-technologies-inc', 'ai_native': False},
-    {'name': 'Geek+', 'platform': 'bamboohr', 'token': 'geekplus', 'ai_native': False},
     {'name': 'Georgian Partners Growth', 'platform': 'ashby', 'token': 'georgian', 'ai_native': False},
     {'name': 'GHD', 'platform': 'oracle', 'token': 'https://ejov.fa.ca2.oraclecloud.com|CX', 'ai_native': False},
     {'name': 'Hitachi', 'platform': 'workday', 'token': 'https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs', 'ai_native': False},
