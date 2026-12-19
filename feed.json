@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 113,
+ "count": 117,
  "jobs": [
   {
    "id": "workday:proofpoint.wd5.myworkdayjobs.com:R15172",
@@ -35,6 +35,18 @@
    "location": "Toronto, ON, Canada",
    "term": "",
    "url": "https://jobright.ai/jobs/info/6b2560db8adab3bec560883a?utm_campaign=1066&utm_source=git",
+   "date": "2026-12-18T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b25ee7314df4cb6e63c803d?utm_campaign=1066&utm_source=git",
+   "tier": "strict",
+   "title": "AI & Automation Data Scientist Intern (May 2027 - 4 months)",
+   "company": "Hakkōda, an IBM Company",
+   "location": "Toronto, ON, Canada",
+   "term": "",
+   "url": "https://jobright.ai/jobs/info/6b25ee7314df4cb6e63c803d?utm_campaign=1066&utm_source=git",
    "date": "2026-12-18T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
@@ -158,6 +170,18 @@
    "date": "2026-12-15T00:00:00+00:00",
    "date_known": true,
    "ai_terms": "data science, AI agents, AI frameworks, conversational AI"
+  },
+  {
+   "id": "tracker:negarprh/Canadian-Tech-Internships-2027:https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors",
+   "tier": "strict",
+   "title": "AI Agent Developer and Sales Enablement Intern (Summer 2027)",
+   "company": "Celestica",
+   "location": "Remote, Canada",
+   "term": "Summer 2027",
+   "url": "https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors",
+   "date": "2026-12-15T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
   },
   {
    "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000194133",
@@ -676,18 +700,6 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b23e752d32cd76f641e45c5?utm_campaign=1066&utm_source=git",
-   "tier": "loose",
-   "title": "Data Analyst Intern",
-   "company": "Ededge Groups",
-   "location": "Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b23e752d32cd76f641e45c5?utm_campaign=1066&utm_source=git",
-   "date": "2026-12-17T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b240d8579cb96bfd8befba9?utm_campaign=1079&utm_source=git",
    "tier": "loose",
    "title": "Software Developer Intern (Coming Soon!)",
@@ -928,6 +940,18 @@
    "ai_terms": ""
   },
   {
+   "id": "tracker:negarprh/Canadian-Tech-Internships-2027:https://csmc.bamboohr.com/careers/66/",
+   "tier": "loose",
+   "title": "Engineering Intern",
+   "company": "CSMC",
+   "location": "Waterloo, ON",
+   "term": "",
+   "url": "https://csmc.bamboohr.com/careers/66/",
+   "date": "2026-12-15T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "tracker:SimplifyJobs/Summer2027-Internships:2520e8e9-1972-4b2b-be72-60daaa9843db",
    "tier": "loose",
    "title": "Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE, Summer 2027",
@@ -1163,6 +1187,30 @@
    "location": "Toronto, ON, Canada",
    "term": "Summer 2027",
    "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-1",
+   "date": "2026-12-14T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:negarprh/Canadian-Tech-Internships-2027:https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1",
+   "tier": "loose",
+   "title": "Quantitative Technology Services Co-op (Summer 2027)",
+   "company": "Royal Bank of Canada",
+   "location": "Toronto, ON",
+   "term": "Summer 2027",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1",
+   "date": "2026-12-14T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:negarprh/Canadian-Tech-Internships-2027:https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors",
+   "tier": "loose",
+   "title": "Technology & Analysis Co-op Intern (Summer 2027)",
+   "company": "Scotiabank",
+   "location": "Toronto, ON",
+   "term": "Summer 2027",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors",
    "date": "2026-12-14T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
