@@ -40,18 +40,6 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b25ee7314df4cb6e63c803d?utm_campaign=1066&utm_source=git",
-   "tier": "strict",
-   "title": "AI & Automation Data Scientist Intern (May 2027 - 4 months)",
-   "company": "Hakkōda, an IBM Company",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b25ee7314df4cb6e63c803d?utm_campaign=1066&utm_source=git",
-   "date": "2026-12-18T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000194718",
    "tier": "strict",
    "title": "2027 CFO, Summer AI & Data Scientist Intern (12 Months)",
@@ -527,6 +515,18 @@
    "location": "Brampton, ON, Canada",
    "term": "",
    "url": "https://jobright.ai/jobs/info/6b20866de8907145b65b75e0?utm_campaign=1066&utm_source=git",
+   "date": "2026-12-19T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b275ebf14df4cb6e63caf96?utm_campaign=1079&utm_source=git",
+   "tier": "loose",
+   "title": "Intern - Technology",
+   "company": "Virtusa",
+   "location": "Toronto, ON, Canada",
+   "term": "",
+   "url": "https://jobright.ai/jobs/info/6b275ebf14df4cb6e63caf96?utm_campaign=1079&utm_source=git",
    "date": "2026-12-19T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
