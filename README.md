@@ -64,7 +64,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Saturday 19 December, 17:27 Toronto &middot; 246/260 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
+_Updated Saturday 19 December, 20:20 Toronto &middot; 252/260 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
 
 ### Strict &middot; 43 AI/ML matches &middot; last 14 days
 
@@ -337,17 +337,11 @@ _Updated Saturday 19 December, 17:27 Toronto &middot; 246/260 sources healthy &m
 | Source | Postings | Status |
 |---|---|---|
 | AMD \[jibe\] | 78 | **FAIL** ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceede |
-| Bank of Montreal \[workday\] | 91 | **FAIL** HTTPError: HTTP 429 for https://bmo.wd3.myworkdayjobs.com/wday/cxs/bmo/Privileged/jobs |
-| Barclays \[workday\] | 400 | **FAIL** HTTPError: HTTP 429 for https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External\_ |
-| CIBC \[workday\] | 375 | **FAIL** HTTPError: HTTP 429 for https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/search/jobs |
 | Canada Rocket Company \[rippling\] | 15 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/cana |
-| Intact \[workday\] | 146 | **FAIL** HTTPError: HTTP 429 for https://intactfc.wd3.myworkdayjobs.com/wday/cxs/intactfc/intactfc/ |
 | KPMG \[jibe\] | 133 | **FAIL** ConnectTimeout: HTTPSConnectionPool(host='careers.kpmg.ca', port=443): Max retries exceede |
 | Kinaxis \[icims\] | 71 | **FAIL** HTTPError: HTTP 504 for https://careers-kinaxis.icims.com/jobs/search |
 | Mackenzie Investments \[icims\] | 53 | **FAIL** HTTPError: HTTP 504 for https://careersen-mackenzieinvestments.icims.com/jobs/search |
 | Real Ventures \[getro\] | 963 | **FAIL** ConnectionError: HTTPSConnectionPool(host='jobs.realventures.com', port=443): Max retries |
-| Royal Bank of Canada \[workday:rbcglobal1\] | 458 | **FAIL** HTTPError: HTTP 429 for https://rbc.wd3.myworkdayjobs.com/wday/cxs/rbc/rbcglobal1/jobs |
-| Royal Bank of Canada \[workday\] | 168 | **FAIL** HTTPError: HTTP 429 for https://rbc.wd3.myworkdayjobs.com/wday/cxs/rbc/RBCEARLYTALENT1/job |
 | Uber \[icims\] | - | **FAIL** HTTPError: HTTP 504 for https://university-uber.icims.com/jobs/search |
 | Vector Institute \[html\] | 31 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | 1Password \[ashby\] | 62 | ok |
@@ -375,6 +369,8 @@ _Updated Saturday 19 December, 17:27 Toronto &middot; 246/260 sources healthy &m
 | BMO \[workday\] | 415 | ok |
 | Baker Hughes \[workday\] | 480 | ok |
 | Bank of Montreal \[workday:Privileged\] | 37 | ok |
+| Bank of Montreal \[workday\] | 91 | ok |
+| Barclays \[workday\] | 398 | ok |
 | BenchSci \[lever\] | - | **empty** |
 | BiblioCommons \[workday\] | 5 | ok |
 | Bird Construction \[workday\] | 181 | ok |
@@ -386,6 +382,7 @@ _Updated Saturday 19 December, 17:27 Toronto &middot; 246/260 sources healthy &m
 | Brookfield \[workday\] | 6 | ok |
 | Burlington Stores \[workday\] | 296 | ok |
 | CIBC \[workday:campus\] | 10 | ok |
+| CIBC \[workday\] | 375 | ok |
 | CPP Investments \[smartrecruiters\] | - | **empty** |
 | CVS Health \[workday\] | 770 | ok |
 | Canadian Solar \[workday\] | 32 | ok |
@@ -398,7 +395,7 @@ _Updated Saturday 19 December, 17:27 Toronto &middot; 246/260 sources healthy &m
 | Ciena \[workday\] | 73 | ok |
 | Cintas \[successfactors\] | 109 | ok |
 | Cisco \[html\] | 48 | ok |
-| Cisco \[workday\] | 481 | ok |
+| Cisco \[workday\] | 482 | ok |
 | City of Woodstock \[jazzhr\] | 19 | ok |
 | Clearco \[ashby\] | 3 | ok |
 | Clio \[workday\] | 148 | ok |
@@ -438,7 +435,7 @@ _Updated Saturday 19 December, 17:27 Toronto &middot; 246/260 sources healthy &m
 | Halyard \[bamboohr\] | 5 | ok |
 | Hitachi Energy \[workday\] | 156 | ok |
 | Hitachi \[workday\] | 134 | ok |
-| Honeywell Aerospace \[oracle\] | 387 | ok |
+| Honeywell Aerospace \[oracle\] | 386 | ok |
 | Honeywell \[oracle\] | 443 | ok |
 | Hootsuite \[greenhouse\] | 18 | ok |
 | Hopper \[ashby\] | 49 | ok |
@@ -449,6 +446,7 @@ _Updated Saturday 19 December, 17:27 Toronto &middot; 246/260 sources healthy &m
 | Ideogram \[ashby\] | 2 | ok |
 | Inovia \[getro\] | 390 | ok |
 | Instacart \[greenhouse\] | 82 | ok |
+| Intact \[workday\] | 146 | ok |
 | Intel \[workday\] | 603 | ok |
 | Intercept \[bamboohr\] | 7 | ok |
 | Jobber \[ashby\] | 42 | ok |
@@ -492,7 +490,7 @@ _Updated Saturday 19 December, 17:27 Toronto &middot; 246/260 sources healthy &m
 | Multimatic \[workday\] | 53 | ok |
 | Multiverse Computing \[teamtailor\] | 12 | ok |
 | Neo Financial \[ashby\] | 51 | ok |
-| New-Grad-Positions \[tracker\] | 3052 | ok |
+| New-Grad-Positions \[tracker\] | 3051 | ok |
 | Nokia \[oracle\] | 23 | ok |
 | Nuclear Promise X \[ashby\] | 26 | ok |
 | Nvidia \[workday\] | 18 | ok |
@@ -526,13 +524,15 @@ _Updated Saturday 19 December, 17:27 Toronto &middot; 246/260 sources healthy &m
 | Rockwell Automation \[workday\] | 4 | ok |
 | Rodan Energy Solutions \[jazzhr\] | 17 | ok |
 | Rogers \[successfactors:co-op\] | - | **empty** |
-| Rogers \[successfactors\] | 95 | ok |
+| Rogers \[successfactors\] | 94 | ok |
 | Royal Bank of Canada \[workday:ExternalPrivatePostingStudents\] | 75 | ok |
+| Royal Bank of Canada \[workday:rbcglobal1\] | 458 | ok |
+| Royal Bank of Canada \[workday\] | 168 | ok |
 | Ryan \[workday\] | 16 | ok |
 | S&amp;P Global \[workday\] | 12 | ok |
 | SLR Consulting \[workday\] | 213 | ok |
 | SOTI \[workday\] | 17 | ok |
-| Samsara \[greenhouse\] | 313 | ok |
+| Samsara \[greenhouse\] | 312 | ok |
 | Sanofi \[workday\] | 19 | ok |
 | Saputo \[workday\] | 144 | ok |
 | Scale AI \[greenhouse\] | 152 | ok |
@@ -552,7 +552,7 @@ _Updated Saturday 19 December, 17:27 Toronto &middot; 246/260 sources healthy &m
 | Stantec \[oracle\] | 276 | ok |
 | Steel \[ashby\] | 1 | ok |
 | Stripe \[greenhouse\] | 741 | ok |
-| Summer2027-Internships \[tracker\] | 5155 | ok |
+| Summer2027-Internships \[tracker\] | 5154 | ok |
 | Sun Life \[workday:Campus\] | 2 | ok |
 | Sun Life \[workday:experienced\] | 90 | ok |
 | Sun Life \[workday\] | 92 | ok |
@@ -581,7 +581,7 @@ _Updated Saturday 19 December, 17:27 Toronto &middot; 246/260 sources healthy &m
 | WSP \[oracle\] | 360 | ok |
 | WTW \[oracle\] | 358 | ok |
 | Waabi \[lever\] | 68 | ok |
-| Walmart \[workday\] | 964 | ok |
+| Walmart \[workday\] | 979 | ok |
 | Wattpad \[lever\] | 17 | ok |
 | Wealthsimple \[ashby\] | 21 | ok |
 | Withum \[workday\] | 12 | ok |
@@ -597,7 +597,7 @@ _Updated Saturday 19 December, 17:27 Toronto &middot; 246/260 sources healthy &m
 | vansh-Summer2027 \[tracker\] | 2944 | ok |
 | zapply-Internships-2027 \[tracker\] | 600 | ok |
 
-_Plus 367 boards discovered from Canadian postings: 353 ok, 14 failing, 60 promoted, 274 demoted._
+_Plus 363 boards discovered from Canadian postings: 353 ok, 10 failing, 60 promoted, 274 demoted._
 
 <!-- radar:listings:end -->
 
