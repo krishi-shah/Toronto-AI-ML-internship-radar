@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 107,
+ "count": 99,
  "jobs": [
   {
    "id": "workday:proofpoint.wd5.myworkdayjobs.com:R15172",
@@ -48,6 +48,18 @@
    "term": "",
    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718",
    "date": "2026-12-17T22:55:38+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:zapplyjobs/Internships-2027:https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277?utm_source=zapply",
+   "tier": "strict",
+   "title": "Agentic AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
+   "company": "State Street",
+   "location": "Burlington Massachusetts",
+   "term": "",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277?utm_source=zapply",
+   "date": "2026-12-17T06:46:11+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -928,6 +940,18 @@
    "ai_terms": ""
   },
   {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:90f29caa-5f81-4c72-a164-0f8ece4f696e",
+   "tier": "loose",
+   "title": "Canadian Banking – Technology & Analysis Co-op Intern, Summer 2027",
+   "company": "Scotiabank",
+   "location": "Toronto, ON, Canada",
+   "term": "Summer 2027",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors",
+   "date": "2026-12-14T23:13:01+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "tracker:SimplifyJobs/Summer2027-Internships:2520e8e9-1972-4b2b-be72-60daaa9843db",
    "tier": "loose",
    "title": "Global Banking and Markets Intern Co-op - Global Analytic Financial Engineering - GAFE, Summer 2027",
@@ -1104,126 +1128,6 @@
    "term": "Summer 2027",
    "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Tachyon-One---Summer-2027_R1007273",
    "date": "2026-12-14T10:54:47+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "successfactors:jobs.scotiabank.com:608957617",
-   "tier": "loose",
-   "title": "Canadian Banking - Technology & Analysis Internship/Co-op - Summer 2027",
-   "company": "Scotiabank",
-   "location": "Toronto, ON, CA",
-   "term": "Summer 2027",
-   "url": "https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "successfactors:jobs.scotiabank.com:608959217",
-   "tier": "loose",
-   "title": "Canadian Banking - UX/Product Design Internship/Co-op - Summer 2027",
-   "company": "Scotiabank",
-   "location": "Toronto, ON, CA",
-   "term": "Summer 2027",
-   "url": "https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-UXProduct-Design-InternshipCo-op-Summer-2027-ON/608959217/",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "successfactors:jobs.scotiabank.com:608970317",
-   "tier": "loose",
-   "title": "Velocity - Tangerine Client Solutions (Product) Internship/Co-op - Summer 2027",
-   "company": "Scotiabank",
-   "location": "Toronto, ON, CA",
-   "term": "Summer 2027",
-   "url": "https://jobs.scotiabank.com/Tangerine/job/Toronto-Velocity-Tangerine-Client-Solutions-%28Product%29-InternshipCo-op-Summer-2027-ON/608970317/",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:f5bdf702-20cc-40d9-b711-978e3dc12884",
-   "tier": "loose",
-   "title": "Developer Co-op - Software Developer, Summer 2027",
-   "company": "Royal Bank of Canada",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Software-Developer--4-8-Months_R-0000194849-1",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:b3e4ba2e-0099-45d4-8226-1e11c157581f",
-   "tier": "loose",
-   "title": "Student Intern - Product Delivery and Growth - Commercial Banking, Summer 2027",
-   "company": "Royal Bank of Canada",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Delivery-and-Growth--Commercial-Banking_R-0000195028-1",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:3dc2d754-9edb-425c-b6c3-08a38713e5ad",
-   "tier": "loose",
-   "title": "Technology Intern - Developer, Summer 2027",
-   "company": "Royal Bank of Canada",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Technology-Developer--4-16-months-_R-0000194752-1",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:negarprh/Canadian-Tech-Internships-2027:https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1",
-   "tier": "loose",
-   "title": "Quantitative Technology Services Co-op (Summer 2027)",
-   "company": "Royal Bank of Canada",
-   "location": "Toronto, ON",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Capital-Markets--QTS---Software-Developer--4-months_R-0000195035-1",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:negarprh/Canadian-Tech-Internships-2027:https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors",
-   "tier": "loose",
-   "title": "Technology & Analysis Co-op Intern (Summer 2027)",
-   "company": "Scotiabank",
-   "location": "Toronto, ON",
-   "term": "Summer 2027",
-   "url": "https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-Technology-&-Analysis-InternshipCo-op-Summer-2027-ON/608957617/?ats=successfactors",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:0661bc07-65c0-4e1a-9e19-e01b702d9d10",
-   "tier": "loose",
-   "title": "Technical Operations Co-op - PCO National Office, Summer 2027",
-   "company": "Royal Bank of Canada",
-   "location": "Montreal, QC, Canada, Toronto, ON, Canada, Mississauga, ON, Canada, Vancouver, BC, Canada",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027--PCO-National-Office---Technical-Operations_R-0000190455-2",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:47ce0804-1fc3-4a82-a128-e164f7a67789",
-   "tier": "loose",
-   "title": "Wealth Management Data Analyst Intern, Summer 2027",
-   "company": "Royal Bank of Canada",
-   "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management-Summer-Data-Analyst--4-16-months-_R-0000194759-1",
-   "date": "2026-12-14T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
   },
