@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 98,
+ "count": 92,
  "jobs": [
   {
    "id": "workday:talentmanagementsolution.wd3.myworkdayjobs.com:R55999",
@@ -604,18 +604,6 @@
    "ai_terms": ""
   },
   {
-   "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000195361",
-   "tier": "loose",
-   "title": "Application Support Analyst - New Grad",
-   "company": "Royal Bank of Canada",
-   "location": "TORONTO, Ontario, Canada",
-   "term": "",
-   "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Application-Support-Analyst---New-Grad_R-0000195361",
-   "date": "2026-12-21T21:44:34+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000195391",
    "tier": "loose",
    "title": "Data Engineer - New Grad",
@@ -624,18 +612,6 @@
    "term": "",
    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391",
    "date": "2026-12-21T21:44:34+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/New-Grad-Positions:798f3950-6df1-439f-a2a4-ed815c89e2b3",
-   "tier": "loose",
-   "title": "Software Engineer New Grad",
-   "company": "Royal Bank of Canada",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Software-Engineer---New-Grad_R-0000195493",
-   "date": "2026-12-21T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -712,6 +688,18 @@
    "ai_terms": ""
   },
   {
+   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b28b3be14df4cb6e63cdd0c?utm_campaign=1079&utm_source=git",
+   "tier": "loose",
+   "title": "Intern - Technology",
+   "company": "Virtusa",
+   "location": "Toronto, ON, Canada",
+   "term": "",
+   "url": "https://jobright.ai/jobs/info/6b28b3be14df4cb6e63cdd0c?utm_campaign=1079&utm_source=git",
+   "date": "2026-12-20T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b2956fab389ac6326acc3a1?utm_campaign=1079&utm_source=git",
    "tier": "loose",
    "title": "Software Development & Digital Transformation Intern/Student",
@@ -731,18 +719,6 @@
    "location": "Brampton, ON, Canada",
    "term": "",
    "url": "https://jobright.ai/jobs/info/6b20866de8907145b65b75e0?utm_campaign=1066&utm_source=git",
-   "date": "2026-12-19T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b275ebf14df4cb6e63caf96?utm_campaign=1079&utm_source=git",
-   "tier": "loose",
-   "title": "Intern - Technology",
-   "company": "Virtusa",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b275ebf14df4cb6e63caf96?utm_campaign=1079&utm_source=git",
    "date": "2026-12-19T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
@@ -1069,54 +1045,6 @@
    "url": "https://jobs.smartrecruiters.com/AECOM2/744000167282849",
    "date": "2026-12-15T18:19:17+00:00",
    "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "smartrecruiters:Veolia:744000167179360",
-   "tier": "loose",
-   "title": "Field Engineering Co-op",
-   "company": "Veolia",
-   "location": "Hamilton, ON, ca",
-   "term": "",
-   "url": "https://jobs.smartrecruiters.com/Veolia/744000167179360",
-   "date": "2026-12-15T11:33:03+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "bamboohr:lumeto:67",
-   "tier": "loose",
-   "title": "Intern - Quality Assurance (QA)",
-   "company": "Lumeto",
-   "location": "Toronto, Ontario",
-   "term": "",
-   "url": "https://lumeto.bamboohr.com/careers/67",
-   "date": "2026-12-15T11:02:29+00:00",
-   "date_known": false,
-   "ai_terms": ""
-  },
-  {
-   "id": "jazzhr:cityofwoodstock:CXjqL8YrxD",
-   "tier": "loose",
-   "title": "GIS Co-op Student (up to 2 vacancies)",
-   "company": "City of Woodstock",
-   "location": "Woodstock, ON, Canada",
-   "term": "",
-   "url": "https://cityofwoodstock.applytojob.com/apply/CXjqL8YrxD/GIS-Coop-Student-up-To-2-Vacancies",
-   "date": "2026-12-15T11:02:29+00:00",
-   "date_known": false,
-   "ai_terms": ""
-  },
-  {
-   "id": "jazzhr:cityofwoodstock:JitXLzydEK",
-   "tier": "loose",
-   "title": "Engineering Co-op Student (up to 2 vacancies)",
-   "company": "City of Woodstock",
-   "location": "Woodstock, ON, Canada",
-   "term": "",
-   "url": "https://cityofwoodstock.applytojob.com/apply/JitXLzydEK/Engineering-Coop-Student-up-To-2-Vacancies",
-   "date": "2026-12-15T11:02:29+00:00",
-   "date_known": false,
    "ai_terms": ""
   },
   {
