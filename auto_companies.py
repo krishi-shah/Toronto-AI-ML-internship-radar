@@ -17,6 +17,7 @@ AUTO_COMPANIES: list[dict] = [
     {'name': 'BDO Canada', 'platform': 'workday', 'token': 'https://bdo.wd3.myworkdayjobs.com/wday/cxs/bdo/BDO/jobs', 'ai_native': False},
     {'name': 'Bird Construction', 'platform': 'workday', 'token': 'https://bird.wd3.myworkdayjobs.com/wday/cxs/bird/BirdConstructionCareers/jobs', 'ai_native': False},
     {'name': 'Brookfield', 'platform': 'workday', 'token': 'https://brookfield.wd5.myworkdayjobs.com/wday/cxs/brookfield/brookfieldprivate/jobs', 'ai_native': False},
+    {'name': 'Burlington Stores', 'platform': 'workday', 'token': 'https://burlington.wd5.myworkdayjobs.com/wday/cxs/burlington/BurlingtonCareers/jobs', 'ai_native': False},
     {'name': 'Canadian Solar', 'platform': 'workday', 'token': 'https://canadiansolar.wd5.myworkdayjobs.com/wday/cxs/canadiansolar/CanadianSolar/jobs', 'ai_native': False},
     {'name': 'Capital One', 'platform': 'workday', 'token': 'https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs', 'ai_native': False},
     {'name': 'Cardinal Health', 'platform': 'workday', 'token': 'https://cardinalhealth.wd1.myworkdayjobs.com/wday/cxs/cardinalhealth/EXT/jobs', 'ai_native': False},
@@ -63,7 +64,6 @@ AUTO_COMPANIES: list[dict] = [
     {'name': 'W.W. Grainger', 'platform': 'successfactors', 'token': 'https://jobs.grainger.com/search/?q=&locationsearch=Ontario', 'ai_native': False},
     {'name': 'Walmart', 'platform': 'workday', 'token': 'https://walmart.wd504.myworkdayjobs.com/wday/cxs/walmart/WalmartExternal/jobs', 'ai_native': False},
     {'name': 'Withum', 'platform': 'workday', 'token': 'https://withum.wd108.myworkdayjobs.com/wday/cxs/withum/CR_Career_Site/jobs', 'ai_native': False},
-    {'name': 'Workday', 'platform': 'workday', 'token': 'https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday_Early_Career/jobs', 'ai_native': False},
     {'name': 'WSP', 'platform': 'oracle', 'token': 'https://emit.fa.ca3.oraclecloud.com|CX_2001', 'ai_native': False},
     {'name': 'Yotta Labs', 'platform': 'ashby', 'token': 'yotta', 'ai_native': False},
 ]
