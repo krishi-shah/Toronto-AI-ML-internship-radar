@@ -16,6 +16,18 @@
    "ai_terms": "LLMs, NLP, computer vision, reinforcement learning, AI agents"
   },
   {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:74651b20-caaf-4d61-ac8a-71779b880bc4",
+   "tier": "strict",
+   "title": "Data Analyst Co-op - AI Analytics, Automation, Summer 2027",
+   "company": "Royal Bank of Canada",
+   "location": "Toronto, ON, Canada",
+   "term": "Summer 2027",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931",
+   "date": "2026-12-22T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "workday:talentmanagementsolution.wd3.myworkdayjobs.com:R55999",
    "tier": "strict",
    "title": "AI Software Engineering Intern",
@@ -84,18 +96,6 @@
    "term": "",
    "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1",
    "date": "2026-12-18T18:14:23+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b2560db8adab3bec560883a?utm_campaign=1066&utm_source=git",
-   "tier": "strict",
-   "title": "AI & Automation Data Scientist Intern (May 2027 - 4 months)",
-   "company": "IBM",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b2560db8adab3bec560883a?utm_campaign=1066&utm_source=git",
-   "date": "2026-12-18T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -278,6 +278,18 @@
    "date": "2026-12-14T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
+  },
+  {
+   "id": "tracker:negarprh/Canadian-Tech-Internships-2027:https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713-1",
+   "tier": "strict",
+   "title": "Data Analyst Intern (Summer 2027)",
+   "company": "Royal Bank of Canada",
+   "location": "Toronto, ON",
+   "term": "Summer 2027",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713-1",
+   "date": "2026-12-14T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": "machine learning, data science, feature engineering, AI features"
   },
   {
    "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000195011",
@@ -508,18 +520,6 @@
    "ai_terms": "machine learning, data science, feature engineering, AI features"
   },
   {
-   "id": "tracker:negarprh/Canadian-Tech-Internships-2027:https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713",
-   "tier": "strict",
-   "title": "Data Analyst Intern (Summer 2027)",
-   "company": "Royal Bank of Canada",
-   "location": "Toronto, ON",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713",
-   "date": "2026-12-09T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": "machine learning, data science, feature engineering, AI features"
-  },
-  {
    "id": "workday:brookfield.wd5.myworkdayjobs.com:/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "tier": "strict",
    "title": "Intern, AI Value Creation Office",
@@ -529,6 +529,66 @@
    "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfieldprivate/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "date": "2026-11-01T17:04:07+00:00",
    "date_known": false,
+   "ai_terms": ""
+  },
+  {
+   "id": "bamboohr:rallyassets:76",
+   "tier": "loose",
+   "title": "Intern, Public Investment Research",
+   "company": "Rally Assets",
+   "location": "Toronto, Ontario",
+   "term": "",
+   "url": "https://rallyassets.bamboohr.com/careers/76",
+   "date": "2026-12-23T02:47:10+00:00",
+   "date_known": false,
+   "ai_terms": ""
+  },
+  {
+   "id": "bamboohr:rallyassets:75",
+   "tier": "loose",
+   "title": "Intern, Private Investment Research",
+   "company": "Rally Assets",
+   "location": "Toronto, Ontario",
+   "term": "",
+   "url": "https://rallyassets.bamboohr.com/careers/75",
+   "date": "2026-12-23T02:47:09+00:00",
+   "date_known": false,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:semtech.wd1.myworkdayjobs.com:REQ3767",
+   "tier": "loose",
+   "title": "Salesforce QA & Data Analyst Co-Op",
+   "company": "Semtech",
+   "location": "CAN - Burlington, ON",
+   "term": "",
+   "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767",
+   "date": "2026-12-23T02:42:16+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:300e0479-d9e4-4c27-b902-647afef87bfd",
+   "tier": "loose",
+   "title": "Embedded Software Engineer Intern, Spring 2027",
+   "company": "Kepler Communications",
+   "location": "Toronto, ON, Canada",
+   "term": "Spring 2027",
+   "url": "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply",
+   "date": "2026-12-22T23:31:38+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "lever:kepler:a21a7ac3-806d-43c8-9429-e88b4bdeb4e7",
+   "tier": "loose",
+   "title": "Embedded Software Engineering Intern (May 2027) (4 - 12 months)",
+   "company": "Kepler Communications",
+   "location": "Toronto, Ontario, hybrid, Intern/Co-op",
+   "term": "",
+   "url": "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7",
+   "date": "2026-12-22T21:48:39+00:00",
+   "date_known": true,
    "ai_terms": ""
   },
   {
@@ -552,6 +612,30 @@
    "term": "Fall 2027",
    "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313",
    "date": "2026-12-22T19:57:31+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "oracle:fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com:39746",
+   "tier": "loose",
+   "title": "Summer Intern, Analytics",
+   "company": "Chubb",
+   "location": "Markham, ON, Canada",
+   "term": "",
+   "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746",
+   "date": "2026-12-22T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b2aff3490afa188b0bd01ce?utm_campaign=1079&utm_source=git",
+   "tier": "loose",
+   "title": "Intern, IT & Software Engineering - Summer 2027",
+   "company": "MaRS Discovery District",
+   "location": "Toronto, ON, Canada",
+   "term": "Summer 2027",
+   "url": "https://jobright.ai/jobs/info/6b2aff3490afa188b0bd01ce?utm_campaign=1079&utm_source=git",
+   "date": "2026-12-22T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -616,14 +700,14 @@
    "ai_terms": ""
   },
   {
-   "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000195391",
+   "id": "tracker:vanshb03/Summer2027-Internships:b966f098-d1df-448e-a0f2-8da1b730b239",
    "tier": "loose",
-   "title": "Data Engineer - New Grad",
-   "company": "Royal Bank of Canada",
-   "location": "TORONTO, Ontario, Canada",
-   "term": "",
-   "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Data-Engineer---New-Grad_R-0000195391",
-   "date": "2026-12-21T21:44:34+00:00",
+   "title": "Software Engineering Intern, Summer",
+   "company": "Precision Drilling Corporation",
+   "location": "Nisku, Canada",
+   "term": "Summer 2027",
+   "url": "https://career4.successfactors.com/career?career_ns=job_listing&company=precisiondril&career_job_req_id=34002",
+   "date": "2026-12-21T20:18:46+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -695,30 +779,6 @@
    "location": "AB, Canada",
    "term": "Summer 2027",
    "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100111",
-   "date": "2026-12-20T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b28b3be14df4cb6e63cdd0c?utm_campaign=1079&utm_source=git",
-   "tier": "loose",
-   "title": "Intern - Technology",
-   "company": "Virtusa",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b28b3be14df4cb6e63cdd0c?utm_campaign=1079&utm_source=git",
-   "date": "2026-12-20T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b2956fab389ac6326acc3a1?utm_campaign=1079&utm_source=git",
-   "tier": "loose",
-   "title": "Software Development & Digital Transformation Intern/Student",
-   "company": "Voith Group",
-   "location": "Hawkesbury, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b2956fab389ac6326acc3a1?utm_campaign=1079&utm_source=git",
    "date": "2026-12-20T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
@@ -940,6 +1000,18 @@
    "ai_terms": ""
   },
   {
+   "id": "lever:kepler:ec6697a7-745e-4ed0-90cc-4a812ef50f31",
+   "tier": "loose",
+   "title": "RF Engineering Intern (May 2027) (8-16 months)",
+   "company": "Kepler Communications",
+   "location": "Toronto, Ontario, hybrid, Intern/Co-op",
+   "term": "",
+   "url": "https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31",
+   "date": "2026-12-16T15:58:06+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "bamboohr:csmc:66",
    "tier": "loose",
    "title": "Engineering Intern",
@@ -949,78 +1021,6 @@
    "url": "https://csmc.bamboohr.com/careers/66",
    "date": "2026-12-16T06:48:48+00:00",
    "date_known": false,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:vanshb03/Summer2027-Internships:08d73baf-984e-463a-8f8c-2430cdca4c82",
-   "tier": "loose",
-   "title": "AI Program Intern, Summer",
-   "company": "Mackenzie Investments",
-   "location": "Canada",
-   "term": "Summer 2027",
-   "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6877/job?mobile=true&needsRedirect=false",
-   "date": "2026-12-16T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:bf509bba-fb9c-49b6-bb7b-5554cd10c3bc",
-   "tier": "loose",
-   "title": "Technical Systems Analyst Co-op, Summer 2027",
-   "company": "Royal Bank of Canada",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Technical-Systems-Analyst--8-12-Months_R-0000194814-1",
-   "date": "2026-12-16T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "oracle:emit.fa.ca3.oraclecloud.com:100301",
-   "tier": "loose",
-   "title": "Intern, Construction Engineering - Summer 2027 - 8 Months",
-   "company": "WSP",
-   "location": "Richmond Hill, ON, Canada, Mississauga, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100301",
-   "date": "2026-12-16T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:f920e814-514e-44e6-bb74-9609e664623b",
-   "tier": "loose",
-   "title": "Data Analyst Intern, Summer 2027",
-   "company": "Royal Bank of Canada",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027--PH-N--Summer-Data-Analyst--8-months-_R-0000195115",
-   "date": "2026-12-16T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:93e3c7c4-4fba-4f2d-844e-81e1b7699418",
-   "tier": "loose",
-   "title": "Summer Markets Data Analyst Intern, Summer 2027",
-   "company": "Royal Bank of Canada",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Markets-Data-Analyst--4-months-_R-0000195326",
-   "date": "2026-12-16T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "greenhouse:tenstorrent:5327994007",
-   "tier": "loose",
-   "title": "Senior Recruiter, Early Talent",
-   "company": "Tenstorrent",
-   "location": "Austin, Texas, United States; Boston, Massachusetts, United States; Santa Clara, California, United States; Toronto, Ontario, Canada",
-   "term": "",
-   "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5327994007",
-   "date": "2026-12-15T23:18:49+00:00",
-   "date_known": true,
    "ai_terms": ""
   },
   {
