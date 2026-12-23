@@ -1,8 +1,32 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 86,
+ "count": 93,
  "jobs": [
+  {
+   "id": "workday:bdo.wd3.myworkdayjobs.com:JR7558",
+   "tier": "strict",
+   "title": "Co-op or Intern, Technical Consulting (Data Engineering, DevOps Engineering, Full Stack Development) - May 2027",
+   "company": "BDO Canada",
+   "location": "Toronto - Bay St, Calgary - 8th Ave SW, Halifax - Mumford Rd, Vancouver, Ottawa - Kent St, Oakville, Canada",
+   "term": "",
+   "url": "https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558",
+   "date": "2026-12-23T19:39:39+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:5016b58f-e28c-4dd6-8cdb-aad8b7a6778b",
+   "tier": "strict",
+   "title": "Research Engineer Intern, Spring 2027",
+   "company": "Thomson Reuters",
+   "location": "Toronto, ON, Canada",
+   "term": "Spring 2027",
+   "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059",
+   "date": "2026-12-23T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
   {
    "id": "recruitee:huaweicanada:2876955",
    "tier": "strict",
@@ -508,18 +532,6 @@
    "ai_terms": ""
   },
   {
-   "id": "workday:bb.wd3.myworkdayjobs.com:20260344",
-   "tier": "strict",
-   "title": "Marketing AI & Automation Student Developer - Winter Term",
-   "company": "Blackberry",
-   "location": "Waterloo, Ontario",
-   "term": "",
-   "url": "https://bb.wd3.myworkdayjobs.com/en-US/Student/job/Waterloo-Ontario/Marketing-AI---Automation-Student-Developer---Winter-Term_20260344",
-   "date": "2026-12-09T18:05:39+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "workday:brookfield.wd5.myworkdayjobs.com:/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "tier": "strict",
    "title": "Intern, AI Value Creation Office",
@@ -529,6 +541,66 @@
    "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfieldprivate/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "date": "2026-11-01T17:04:07+00:00",
    "date_known": false,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:soti.wd3.myworkdayjobs.com:R10823",
+   "tier": "loose",
+   "title": "Performance Engineer Intern - (May 2027 ,12 Months)",
+   "company": "SOTI",
+   "location": "Mississauga, Canada – Meadowvale Office (HQ)",
+   "term": "",
+   "url": "https://soti.wd3.myworkdayjobs.com/en-US/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Performance-Engineer-Intern----May-2027--12-months-_R10823",
+   "date": "2026-12-23T19:40:13+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:bdo.wd3.myworkdayjobs.com:JR7560",
+   "tier": "loose",
+   "title": "Business Analyst, Data & Analytics (New Grad) - May 2027",
+   "company": "BDO Canada",
+   "location": "Toronto - Bay St, Calgary - 8th Ave SW, Halifax - Mumford Rd, Vancouver, Ottawa - Kent St, Oakville, Canada",
+   "term": "",
+   "url": "https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Toronto---Bay-St/Business-Analyst--Data---Analytics--New-Grad----May-2027_JR7560",
+   "date": "2026-12-23T19:40:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:bdo.wd3.myworkdayjobs.com:JR7556",
+   "tier": "loose",
+   "title": "Co-op or Intern, Cybersecurity - May 2027",
+   "company": "BDO Canada",
+   "location": "Toronto - Wellington St",
+   "term": "",
+   "url": "https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Toronto---Wellington-St/Co-op-or-Intern--Cybersecurity---May-2027_JR7556",
+   "date": "2026-12-23T19:39:39+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:bdo.wd3.myworkdayjobs.com:JR7557",
+   "tier": "loose",
+   "title": "Co-op or Intern, Functional Consulting (Business Applications & Application Engineering) - May 2027",
+   "company": "BDO Canada",
+   "location": "Toronto - Bay St, Calgary - 8th Ave SW, Ottawa - Kent St, Oakville, Canada",
+   "term": "",
+   "url": "https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Functional-Consulting--Business-Applications---Application-Engineering----May-2027_JR7557",
+   "date": "2026-12-23T19:39:39+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "lever:kepler:d1c514de-bfb2-463b-a87d-f110ba3a8f25",
+   "tier": "loose",
+   "title": "Systems Verification and Validation Intern (May 2027) (8-16 months)",
+   "company": "Kepler Communications",
+   "location": "Toronto, Ontario, hybrid, Intern/Co-op",
+   "term": "",
+   "url": "https://jobs.lever.co/kepler/d1c514de-bfb2-463b-a87d-f110ba3a8f25",
+   "date": "2026-12-23T19:39:37+00:00",
+   "date_known": true,
    "ai_terms": ""
   },
   {
@@ -564,6 +636,42 @@
    "term": "",
    "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767",
    "date": "2026-12-23T02:42:16+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b2beac07906d2159fe4726b?utm_campaign=1079&utm_source=git",
+   "tier": "loose",
+   "title": "Flight Software Engineering Intern (May 2027) (4 months)",
+   "company": "Kepler Communications Inc.",
+   "location": "Toronto, ON, Canada",
+   "term": "",
+   "url": "https://jobright.ai/jobs/info/6b2beac07906d2159fe4726b?utm_campaign=1079&utm_source=git",
+   "date": "2026-12-23T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b2bfee4c59bb841665faa07?utm_campaign=1079&utm_source=git",
+   "tier": "loose",
+   "title": "Full-Stack Developer Co-op",
+   "company": "Co-operators",
+   "location": "Kitchener, ON, Canada",
+   "term": "",
+   "url": "https://jobright.ai/jobs/info/6b2bfee4c59bb841665faa07?utm_campaign=1079&utm_source=git",
+   "date": "2026-12-23T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:f317928d-d840-4656-9f49-bd05e31ea766",
+   "tier": "loose",
+   "title": "Technical Consulting Co-op Intern - Multiple Teams, Summer 2027",
+   "company": "BDO Canada",
+   "location": "Toronto, ON, Canada, Calgary, AB, Canada, Oakville, ON, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada",
+   "term": "Summer 2027",
+   "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558",
+   "date": "2026-12-23T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -612,6 +720,30 @@
    "term": "Fall 2027",
    "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313",
    "date": "2026-12-22T19:57:31+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:riotinto.wd3.myworkdayjobs.com:R73056",
+   "tier": "loose",
+   "title": "Intern-Data",
+   "company": "Rio Tinto",
+   "location": "Labrador City",
+   "term": "",
+   "url": "https://riotinto.wd3.myworkdayjobs.com/en-US/riotinto_careers/job/Labrador-City/Intern-Data_R73056",
+   "date": "2026-12-22T19:40:20+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:riotinto.wd3.myworkdayjobs.com:R73061",
+   "tier": "loose",
+   "title": "Intern-Engineering",
+   "company": "Rio Tinto",
+   "location": "Labrador City",
+   "term": "",
+   "url": "https://riotinto.wd3.myworkdayjobs.com/en-US/riotinto_careers/job/Labrador-City/Intern-Engineering_R73061",
+   "date": "2026-12-22T19:40:20+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -724,30 +856,6 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b2956e3b389ac6326acc37c?utm_campaign=1066&utm_source=git",
-   "tier": "loose",
-   "title": "Data Analyst Intern",
-   "company": "Ededge Groups",
-   "location": "Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b2956e3b389ac6326acc37c?utm_campaign=1066&utm_source=git",
-   "date": "2026-12-21T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b29995e095adb9185292df9?utm_campaign=1079&utm_source=git",
-   "tier": "loose",
-   "title": "QA Coordinator Co-op (JG Loyalty Platform)",
-   "company": "NRT Technology Corp.",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b29995e095adb9185292df9?utm_campaign=1079&utm_source=git",
-   "date": "2026-12-21T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "oracle:emit.fa.ca3.oraclecloud.com:100111",
    "tier": "loose",
    "title": "Environmental Engineering Co-op Student - Summer 2027",
@@ -804,18 +912,6 @@
    "term": "",
    "url": "https://eaton.eightfold.ai/careers/job/687240420337",
    "date": "2026-12-18T18:19:51+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:sunlife.wd3.myworkdayjobs.com:JR00127614",
-   "tier": "loose",
-   "title": "Student, Associate Software Engineer (Mainframe) (Winter 2027)",
-   "company": "Sun Life",
-   "location": "Waterloo, Ontario",
-   "term": "Winter 2027",
-   "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
-   "date": "2026-12-18T18:12:34+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -961,18 +1057,6 @@
    "url": "https://geekplus.bamboohr.com/careers/406",
    "date": "2026-12-16T21:58:11+00:00",
    "date_known": false,
-   "ai_terms": ""
-  },
-  {
-   "id": "lever:kepler:ec6697a7-745e-4ed0-90cc-4a812ef50f31",
-   "tier": "loose",
-   "title": "RF Engineering Intern (May 2027) (8-16 months)",
-   "company": "Kepler Communications",
-   "location": "Toronto, Ontario, hybrid, Intern/Co-op",
-   "term": "",
-   "url": "https://jobs.lever.co/kepler/ec6697a7-745e-4ed0-90cc-4a812ef50f31",
-   "date": "2026-12-16T15:58:06+00:00",
-   "date_known": true,
    "ai_terms": ""
   },
   {
