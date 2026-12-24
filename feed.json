@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 89,
+ "count": 87,
  "jobs": [
   {
    "id": "workday:bdo.wd3.myworkdayjobs.com:JR7558",
@@ -628,6 +628,18 @@
    "ai_terms": ""
   },
   {
+   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b2c6a3d8933287d37339f86?utm_campaign=1066&utm_source=git",
+   "tier": "loose",
+   "title": "GIS Analyst Co-op",
+   "company": "Aecon Group Inc.",
+   "location": "Toronto, Ontario, Canada",
+   "term": "",
+   "url": "https://jobright.ai/jobs/info/6b2c6a3d8933287d37339f86?utm_campaign=1066&utm_source=git",
+   "date": "2026-12-23T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b2beac07906d2159fe4726b?utm_campaign=1079&utm_source=git",
    "tier": "loose",
    "title": "Flight Software Engineering Intern (May 2027) (4 months)",
@@ -660,18 +672,6 @@
    "term": "Summer 2027",
    "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558",
    "date": "2026-12-23T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "lever:kepler:a21a7ac3-806d-43c8-9429-e88b4bdeb4e7",
-   "tier": "loose",
-   "title": "Embedded Software Engineering Intern (May 2027) (4 - 12 months)",
-   "company": "Kepler Communications",
-   "location": "Toronto, Ontario, hybrid, Intern/Co-op",
-   "term": "",
-   "url": "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7",
-   "date": "2026-12-22T21:48:39+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -744,18 +744,6 @@
    "term": "Summer 2027",
    "url": "https://jobright.ai/jobs/info/6b2aff3490afa188b0bd01ce?utm_campaign=1079&utm_source=git",
    "date": "2026-12-22T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:7892f7af-6ba3-4020-966b-f205da662447",
-   "tier": "loose",
-   "title": "Software Engineer Intern, Summer 2027",
-   "company": "Bessemer Trust",
-   "location": "Woodbridge Township, NJ",
-   "term": "Summer 2027",
-   "url": "https://myjobs.adp.com/bessemer/job/5001244571500",
-   "date": "2026-12-21T23:35:39+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -996,18 +984,6 @@
    "term": "",
    "url": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply",
    "date": "2026-12-17T15:06:56+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:zapplyjobs/Internships-2027:https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/UX-UI-Design-Intern---Full-time-Internship--Jan---June-2027-_R-801275-1?utm_source=zapply",
-   "tier": "loose",
-   "title": "UX/UI Design Intern - Full-time Internship (Jan - June 2027)",
-   "company": "State Street",
-   "location": "Burlington Massachusetts",
-   "term": "",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/UX-UI-Design-Intern---Full-time-Internship--Jan---June-2027-_R-801275-1?utm_source=zapply",
-   "date": "2026-12-17T06:46:11+00:00",
    "date_known": true,
    "ai_terms": ""
   },
