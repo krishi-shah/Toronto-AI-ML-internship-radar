@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 87,
+ "count": 89,
  "jobs": [
   {
    "id": "workday:bdo.wd3.myworkdayjobs.com:JR7558",
@@ -100,18 +100,6 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b295eb7b389ac6326acc945?utm_campaign=1066&utm_source=git",
-   "tier": "strict",
-   "title": "Future in Progress: Data Science Internship",
-   "company": "Philip Morris International U.S.",
-   "location": "Toronto, Ontario, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b295eb7b389ac6326acc945?utm_campaign=1066&utm_source=git",
-   "date": "2026-12-21T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000194718",
    "tier": "strict",
    "title": "2027 CFO, Summer AI & Data Scientist Intern (12 Months)",
@@ -148,18 +136,6 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:93be7dbd-8e23-4a31-9929-c0e21ad1e52d",
-   "tier": "strict",
-   "title": "AI Engineering Intern, Summer 2027",
-   "company": "Synopsys",
-   "location": "Mississauga, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://synopsys.avature.net/careers/JobDetail/20043",
-   "date": "2026-12-16T15:32:29+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "tracker:vanshb03/Summer2027-Internships:cd1fc64a-3fa2-4c01-ba47-7ae353d291a4",
    "tier": "strict",
    "title": "AI Engineering Intern, Summer",
@@ -191,6 +167,18 @@
    "location": "Toronto, ON, Canada, NYC",
    "term": "",
    "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true",
+   "date": "2026-12-16T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:negarprh/Canadian-Tech-Internships-2027:https://synopsys.avature.net/careers/JobDetail/20043",
+   "tier": "strict",
+   "title": "AI Engineering Intern (Summer 2027)",
+   "company": "Synopsys",
+   "location": "Mississauga, ON",
+   "term": "Summer 2027",
+   "url": "https://synopsys.avature.net/careers/JobDetail/20043",
    "date": "2026-12-16T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
@@ -436,6 +424,18 @@
    "ai_terms": ""
   },
   {
+   "id": "tracker:vanshb03/Summer2027-Internships:0edc421d-eabf-404a-a424-1c604aefe599",
+   "tier": "strict",
+   "title": "Data Engineering Intern, Pod Data Enablement, Summer",
+   "company": "Mackenzie Investments",
+   "location": "Toronto, Canada",
+   "term": "Summer 2027",
+   "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6750/summer-intern-2027---data-engineering-intern-%28pod-data-enablement%29/job?in_iframe=1",
+   "date": "2026-12-11T01:08:16+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "tracker:vanshb03/Summer2027-Internships:852554c9-1a77-4b63-a16b-68fe5c03b735",
    "tier": "strict",
    "title": "Analyst Intern, Software Engineering, Innovation CoE, Summer",
@@ -446,42 +446,6 @@
    "date": "2026-12-11T01:08:16+00:00",
    "date_known": true,
    "ai_terms": "RAG, generative AI, LLM APIs, AI features"
-  },
-  {
-   "id": "icims:careersen-mackenzieinvestments.icims.com:6750",
-   "tier": "strict",
-   "title": "Summer Intern 2027 - Data Engineering Intern (Pod Data Enablement)",
-   "company": "Mackenzie Investments",
-   "location": "Greater Toronto Area, ON, Canada",
-   "term": "",
-   "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6750/summer-intern-2027---data-engineering-intern-%28pod-data-enablement%29/job",
-   "date": "2026-12-10T12:53:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "icims:careersen-mackenzieinvestments.icims.com:6748",
-   "tier": "strict",
-   "title": "Summer Intern 2027 - Data Engineering",
-   "company": "Mackenzie Investments",
-   "location": "Greater Toronto Area, ON, Canada",
-   "term": "",
-   "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6748/summer-intern-2027---data-engineering/job",
-   "date": "2026-12-10T12:43:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "icims:careersen-mackenzieinvestments.icims.com:6746",
-   "tier": "strict",
-   "title": "Summer Intern 2027 - Data Science (Toronto Office)",
-   "company": "Mackenzie Investments",
-   "location": "Greater Toronto Area, ON, Canada",
-   "term": "",
-   "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6746/summer-intern-2027---data-science-%28toronto-office%29/job",
-   "date": "2026-12-10T12:29:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
   },
   {
    "id": "workday:brookfield.wd5.myworkdayjobs.com:/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
@@ -496,6 +460,42 @@
    "ai_terms": ""
   },
   {
+   "id": "html:Ontario Power Generation:https://jobs.opg.com/job/Summer-2027-Co-Op-Engineering-Durham-Region/60531-en_GB",
+   "tier": "loose",
+   "title": "Summer 2027 - Co-Op - Engineering - Durham Region",
+   "company": "Ontario Power Generation",
+   "location": "Ontario, Canada",
+   "term": "Summer 2027",
+   "url": "https://jobs.opg.com/job/Summer-2027-Co-Op-Engineering-Durham-Region/60531-en_GB",
+   "date": "2026-12-24T19:48:01+00:00",
+   "date_known": false,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:soti.wd3.myworkdayjobs.com:R10826",
+   "tier": "loose",
+   "title": "Software Developer Intern (DevOps) (May 2027 12 Months)",
+   "company": "SOTI",
+   "location": "Mississauga, Canada – Meadowvale Office (HQ)",
+   "term": "",
+   "url": "https://soti.wd3.myworkdayjobs.com/en-US/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1",
+   "date": "2026-12-24T19:36:59+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "greenhouse:kensingtontours:5323877007",
+   "tier": "loose",
+   "title": "Intern - QA & Support",
+   "company": "Kensington",
+   "location": "Toronto, ON, Canada",
+   "term": "",
+   "url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5323877007",
+   "date": "2026-12-24T14:18:38+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "workday:sunlife.wd3.myworkdayjobs.com:JR00131083",
    "tier": "loose",
    "title": "Student, Operational Support and Analytics (Summer 2027)",
@@ -504,6 +504,54 @@
    "term": "Summer 2027",
    "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Toronto-Ontario/Student--Operational-Support-and-Analytics--Summer-2027-_JR00131083",
    "date": "2026-12-24T02:44:34+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b2c3584b9c5ea21ace0c1d2?utm_campaign=1079&utm_source=git",
+   "tier": "loose",
+   "title": "Software Developer, Co-op",
+   "company": "Clio",
+   "location": "Toronto, ON, Canada",
+   "term": "",
+   "url": "https://jobright.ai/jobs/info/6b2c3584b9c5ea21ace0c1d2?utm_campaign=1079&utm_source=git",
+   "date": "2026-12-24T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b2d3226c470f06583e481e6?utm_campaign=1066&utm_source=git",
+   "tier": "loose",
+   "title": "Research Analyst CO OP, Channel Performance",
+   "company": "Ipsos in US",
+   "location": "Toronto, ON, Canada",
+   "term": "",
+   "url": "https://jobright.ai/jobs/info/6b2d3226c470f06583e481e6?utm_campaign=1066&utm_source=git",
+   "date": "2026-12-24T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b2d40f7c470f06583e4848c?utm_campaign=1066&utm_source=git",
+   "tier": "loose",
+   "title": "Research Analyst CO OP, Channel Performance",
+   "company": "Ipsos",
+   "location": "Toronto, ON, Canada",
+   "term": "",
+   "url": "https://jobright.ai/jobs/info/6b2d40f7c470f06583e4848c?utm_campaign=1066&utm_source=git",
+   "date": "2026-12-24T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b1077ff0e58d1ef57a43005?utm_campaign=1079&utm_source=git",
+   "tier": "loose",
+   "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
+   "company": "NVIDIA",
+   "location": "Canada",
+   "term": "Summer 2027",
+   "url": "https://jobright.ai/jobs/info/6b1077ff0e58d1ef57a43005?utm_campaign=1079&utm_source=git",
+   "date": "2026-12-24T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -635,18 +683,6 @@
    "location": "Toronto, Ontario, Canada",
    "term": "",
    "url": "https://jobright.ai/jobs/info/6b2c6a3d8933287d37339f86?utm_campaign=1066&utm_source=git",
-   "date": "2026-12-23T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b2beac07906d2159fe4726b?utm_campaign=1079&utm_source=git",
-   "tier": "loose",
-   "title": "Flight Software Engineering Intern (May 2027) (4 months)",
-   "company": "Kepler Communications Inc.",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b2beac07906d2159fe4726b?utm_campaign=1079&utm_source=git",
    "date": "2026-12-23T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
@@ -892,6 +928,18 @@
    "ai_terms": ""
   },
   {
+   "id": "workday:sunlife.wd3.myworkdayjobs.com:JR00127614",
+   "tier": "loose",
+   "title": "Student, Associate Software Engineer (Mainframe) (Winter 2027)",
+   "company": "Sun Life",
+   "location": "Waterloo, Ontario",
+   "term": "Winter 2027",
+   "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
+   "date": "2026-12-18T18:12:34+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "workday:labcorp.wd1.myworkdayjobs.com:2644382",
    "tier": "loose",
    "title": "Intern - IT Business Analyst",
@@ -960,30 +1008,6 @@
    "term": "Summer 2027",
    "url": "https://career17.sapsf.com/career?career_ns=job_listing&company=investorsgP&career_job_req_id=14438",
    "date": "2026-12-17T21:01:42+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "rippling:canada-rocket-company:c7d80ef1-93aa-4f58-8b7b-3e1107ed989a",
-   "tier": "loose",
-   "title": "Engineering Student Internship, Avionics (Spring 2027)",
-   "company": "Canada Rocket Company",
-   "location": "Toronto, ON, Canada",
-   "term": "Spring 2027",
-   "url": "https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a",
-   "date": "2026-12-17T18:43:28+00:00",
-   "date_known": false,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/New-Grad-Positions:81fd4aa4-8dc3-46fd-986a-9b247deedee5",
-   "tier": "loose",
-   "title": "Software Engineer – Early Career",
-   "company": "Gauntlet Networks",
-   "location": "SF, LA, Remote in USA, NYC, Remote in Canada",
-   "term": "",
-   "url": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply",
-   "date": "2026-12-17T15:06:56+00:00",
    "date_known": true,
    "ai_terms": ""
   },

@@ -64,9 +64,9 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
+_Updated Thursday 24 December, 14:48 Toronto &middot; 259/267 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
 
-### Strict &middot; 41 AI/ML matches &middot; last 14 days
+### Strict &middot; 38 AI/ML matches &middot; last 14 days
 
 | Role | Company | Location | Term | Posted |
 |---|---|---|---|---|
@@ -78,14 +78,13 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 | [Data Analyst Co-op - AI Analytics, Automation, Summer 2027](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Data-Analyst-Treasury-Data--AI-Analytics--and-Automation--8-Months-_R-0000195931) | Royal Bank of Canada | Toronto, ON, Canada | Summer 2027 | 3 days ago |
 | [AI Software Engineering Intern](https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1) | Jonas Software | Canada - Markham - Ontario | - | 3 days ago |
 | [2027 CAE, Summer GenAI Engineer Co-op (4 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701) | Royal Bank of Canada | TORONTO, Ontario, Canada | - | 3 days ago |
-| [Future in Progress: Data Science Internship](https://jobright.ai/jobs/info/6b295eb7b389ac6326acc945?utm_campaign=1066&utm_source=git) | Philip Morris International U.S. | Toronto, Ontario, Canada | - | 4 days ago |
 | [2027 CFO, Summer AI &amp; Data Scientist Intern (12 Months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718) | Royal Bank of Canada | TORONTO, Ontario, Canada | - | 7 days ago |
 | [Agentic AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/Agentic-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801277?utm_source=zapply) | State Street | Burlington Massachusetts | - | 7 days ago |
 | [Summer 2027 Intern – AI Program](https://careersen-mackenzieinvestments.icims.com/jobs/6877/summer-2027-intern-%e2%80%93-ai-program/job) | Mackenzie Investments | Greater Toronto Area, ON, Canada | Summer 2027 | 8 days ago |
-| [AI Engineering Intern, Summer 2027](https://synopsys.avature.net/careers/JobDetail/20043) | Synopsys | Mississauga, ON, Canada | Summer 2027 | 8 days ago |
 | [AI Engineering Intern, Summer](https://synopsys.avature.net/careers/JobDetail/20043) | Synopsys | Mississauga, Canada | Summer 2027 | 8 days ago |
 | [May 2027 - Tax Technology Enabled Delivery (Non-CPA) - 4 month Co-op - Toronto](https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) <br><sub>AI in description: data science, AI agents, AI frameworks, conversational AI</sub> | PricewaterhouseCoopers (PwC) | Toronto | - | 8 days ago |
 | [Machine Learning Research Intern](https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/51d219e3-94fa-469e-a47a-5b5e485b9f81/application?embed=true) | Superhuman | Toronto, ON, Canada, NYC | - | 9 days ago |
+| [AI Engineering Intern (Summer 2027)](https://synopsys.avature.net/careers/JobDetail/20043) | Synopsys | Mississauga, ON | Summer 2027 | 9 days ago |
 | [Engineering AI Development Intern, Spring 2027](https://careers.celestica.com/job/Toronto-Student-Intern,-Engineering-AI-Development-ON/1460691233/?ats=successfactors) | Celestica | Toronto, ON, Canada | Spring 2027 | 10 days ago |
 | [AI Agent Developer and Sales Enablement Intern - Growth Enablement / Commercial Excellence, Summer 2027](https://careers.celestica.com/job/Remote-Employee-Canada-Student-Intern,-AI-Agent-Developer-and-Sales-Enablement-ON/1460765233/?ats=successfactors) | Celestica | Ontario, Canada | Summer 2027 | 10 days ago |
 | [Tax Technology Enabled Delivery Co-op - Non-Cpa, Summer 2027](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD) <br><sub>AI in description: data science, AI agents, AI frameworks, conversational AI</sub> | PricewaterhouseCoopers (PwC) | Toronto, ON, Canada | Summer 2027 | 10 days ago |
@@ -106,17 +105,22 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 | [Intern – Tax, Treasury &amp; Risk Management Data Science &amp; Analytics](https://labcorp.wd1.myworkdayjobs.com/en-US/external/job/Burlington-NC/Intern---Tax--Treasury---Risk-Management-Data-Science---Analytics_2643722) | LabCorp | Burlington NC | - | 13 days ago |
 | [Intern, Data Scientist - Summer 2027](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1) | Capital One | Toronto, ON | Summer 2027 | 13 days ago |
 | [AI Integration Intern](https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131) | Proofpoint | Toronto, Canada | - | 13 days ago |
+| [Data Engineering Intern, Pod Data Enablement, Summer](https://careersen-mackenzieinvestments.icims.com/jobs/6750/summer-intern-2027---data-engineering-intern-%28pod-data-enablement%29/job?in_iframe=1) | Mackenzie Investments | Toronto, Canada | Summer 2027 | 14 days ago |
 | [Analyst Intern, Software Engineering, Innovation CoE, Summer](https://careers.deloitte.ca/job/Toronto%2C-ON-Analyst-Intern%2C-Software-Engineering%2C-Innovation-CoE-2027-Toronto-ON-M5H-0A9/1457581600) <br><sub>AI in description: RAG, generative AI, LLM APIs, AI features</sub> | Deloitte | Toronto, Canada | Summer 2027 | 14 days ago |
-| [Summer Intern 2027 - Data Engineering Intern (Pod Data Enablement)](https://careersen-mackenzieinvestments.icims.com/jobs/6750/summer-intern-2027---data-engineering-intern-%28pod-data-enablement%29/job) | Mackenzie Investments | Greater Toronto Area, ON, Canada | - | 14 days ago |
-| [Summer Intern 2027 - Data Engineering](https://careersen-mackenzieinvestments.icims.com/jobs/6748/summer-intern-2027---data-engineering/job) | Mackenzie Investments | Greater Toronto Area, ON, Canada | - | 14 days ago |
-| [Summer Intern 2027 - Data Science (Toronto Office)](https://careersen-mackenzieinvestments.icims.com/jobs/6746/summer-intern-2027---data-science-%28toronto-office%29/job) | Mackenzie Investments | Greater Toronto Area, ON, Canada | - | 14 days ago |
 | [Intern, AI Value Creation Office](https://brookfield.wd5.myworkdayjobs.com/en-US/brookfieldprivate/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790) | Brookfield | Toronto, Ontario | - | date unknown |
 
-### Loose &middot; 46 to review
+### Loose &middot; 51 to review
 
 | Role | Company | Location | Term | Posted |
 |---|---|---|---|---|
+| [Summer 2027 - Co-Op - Engineering - Durham Region](https://jobs.opg.com/job/Summer-2027-Co-Op-Engineering-Durham-Region/60531-en_GB) | Ontario Power Generation | Ontario, Canada | Summer 2027 | **found today** |
+| [Software Developer Intern (DevOps) (May 2027 12 Months)](https://soti.wd3.myworkdayjobs.com/en-US/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1) | SOTI | Mississauga, Canada – Meadowvale Office (HQ) | - | **Today** |
+| [Intern - QA &amp; Support](https://job-boards.greenhouse.io/kensingtontours/jobs/5323877007) | Kensington | Toronto, ON, Canada | - | **Today** |
 | [Student, Operational Support and Analytics (Summer 2027)](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Toronto-Ontario/Student--Operational-Support-and-Analytics--Summer-2027-_JR00131083) | Sun Life | Toronto, Ontario | Summer 2027 | Yesterday |
+| [Software Developer, Co-op](https://jobright.ai/jobs/info/6b2c3584b9c5ea21ace0c1d2?utm_campaign=1079&utm_source=git) | Clio | Toronto, ON, Canada | - | Yesterday |
+| [Research Analyst CO OP, Channel Performance](https://jobright.ai/jobs/info/6b2d3226c470f06583e481e6?utm_campaign=1066&utm_source=git) | Ipsos in US | Toronto, ON, Canada | - | Yesterday |
+| [Research Analyst CO OP, Channel Performance](https://jobright.ai/jobs/info/6b2d40f7c470f06583e4848c?utm_campaign=1066&utm_source=git) | Ipsos | Toronto, ON, Canada | - | Yesterday |
+| [Software Engineering Intern, AI Inference Systems - Summer 2027](https://jobright.ai/jobs/info/6b1077ff0e58d1ef57a43005?utm_campaign=1079&utm_source=git) | NVIDIA | Canada | Summer 2027 | Yesterday |
 | [Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months)](https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307) | Kepler Communications | Toronto, Ontario, hybrid, Intern/Co-op | - | Yesterday |
 | [Performance Engineer Intern - (May 2027 ,12 Months)](https://soti.wd3.myworkdayjobs.com/en-US/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Performance-Engineer-Intern----May-2027--12-months-_R10823) | SOTI | Mississauga, Canada – Meadowvale Office (HQ) | - | Yesterday |
 | [Business Analyst, Data &amp; Analytics (New Grad) - May 2027](https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Toronto---Bay-St/Business-Analyst--Data---Analytics--New-Grad----May-2027_JR7560) | BDO Canada | Toronto - Bay St, Calgary - 8th Ave SW, Halifax - Mumford Rd, Vancouver, Ottawa - Kent St, Oakville, Canada | - | Yesterday |
@@ -128,7 +132,6 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 | [Salesforce QA &amp; Data Analyst Co-Op](https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767) | Semtech | CAN - Burlington, ON | - | 2 days ago |
 | [Data Analyst Intern](https://jobright.ai/jobs/info/6b2c1951c59bb841665fb74a?utm_campaign=1066&utm_source=git) | Ededge Groups | Canada | - | 2 days ago |
 | [GIS Analyst Co-op](https://jobright.ai/jobs/info/6b2c6a3d8933287d37339f86?utm_campaign=1066&utm_source=git) | Aecon Group Inc. | Toronto, Ontario, Canada | - | 2 days ago |
-| [Flight Software Engineering Intern (May 2027) (4 months)](https://jobright.ai/jobs/info/6b2beac07906d2159fe4726b?utm_campaign=1079&utm_source=git) | Kepler Communications Inc. | Toronto, ON, Canada | - | 2 days ago |
 | [Full-Stack Developer Co-op](https://jobright.ai/jobs/info/6b2bfee4c59bb841665faa07?utm_campaign=1079&utm_source=git) | Co-operators | Kitchener, ON, Canada | - | 2 days ago |
 | [Technical Consulting Co-op Intern - Multiple Teams, Summer 2027](https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Technical-Consulting--Data-Engineering--DevOps-Engineering--Full-Stack-Development----May-2027_JR7558) | BDO Canada | Toronto, ON, Canada, Calgary, AB, Canada, Oakville, ON, Canada, Ottawa, ON, Canada, Vancouver, BC, Canada, Halifax Regional Municipality, NS, Canada | Summer 2027 | 2 days ago |
 | [2027 Summer - ECCO, Strategic Execution Program Data &amp; Analytics Intern (4 Months)](https://rbc.wd3.myworkdayjobs.com/en-US/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer----ECCO--Strategic-Execution-Program-Data---Analytics-Intern--4-Months-_R-0000195673) | Royal Bank of Canada | TORONTO, Ontario, Canada | Summer 2027 | 2 days ago |
@@ -149,24 +152,32 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 | [Intern Engineering](https://www.ecobee.com/en/jobs/jr18960/intern-engineering/) | ecobee | Toronto, ON | - | found 6 days ago |
 | [Intern Engineering](https://generac.wd5.myworkdayjobs.com/en-US/external/job/Toronto-Canada/Intern-Engineering_JR18960) | Generac | Toronto, Canada | - | 6 days ago |
 | [Intern, Software Engineering (12-month) - Burlington, ON](https://eaton.eightfold.ai/careers/job/687240420337) | Eaton | Burlington, Ontario, CAN, L7L 5Z1 | - | 6 days ago |
+| [Student, Associate Software Engineer (Mainframe) (Winter 2027)](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614) | Sun Life | Waterloo, Ontario | Winter 2027 | 6 days ago |
 | [Intern - IT Business Analyst](https://labcorp.wd1.myworkdayjobs.com/en-US/external/job/Burlington-NC/Intern---IT-Business-Analyst_2644382) | LabCorp | Burlington NC, Durham NC, United States of America | - | 6 days ago |
 | [Software Development Engineer, ROBOTICS, Early Career - 2027](https://www.amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027) | Amazon | Toronto, Ontario, CAN, CA, ON, Toronto | - | 7 days ago |
 | [Backend Software Engineer Intern, Customer Acquisitions App Experience (Summer 2027)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201) | Capital One | Toronto, ON | Summer 2027 | 7 days ago |
 | [Full Stack Software Engineer Intern, Team Integrated Storefront (Summer 2027)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266) | Capital One | Toronto, ON | Summer 2027 | 7 days ago |
 | [Wealth Management Summer Data Analyst Intern, Summer 2027](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332) | Royal Bank of Canada | Richmond Hill, ON, Canada | Summer 2027 | 7 days ago |
 | [AI Intern, Summer](https://career17.sapsf.com/career?career_ns=job_listing&company=investorsgP&career_job_req_id=14438) | IGM Financial | Canada | Summer 2027 | 7 days ago |
-| [Engineering Student Internship, Avionics (Spring 2027)](https://ats.rippling.com/canada-rocket-company/jobs/c7d80ef1-93aa-4f58-8b7b-3e1107ed989a) | Canada Rocket Company | Toronto, ON, Canada | Spring 2027 | found 7 days ago |
-| [Software Engineer – Early Career](https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565/apply) | Gauntlet Networks | SF, LA, Remote in USA, NYC, Remote in Canada | - | 7 days ago |
 | [Quality Systems Co-op (Waterdown, CAN)](https://jobs.l3harris.com/job/Waterdown-Quality-Systems-Co-op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1428471600/) | L3Harris Technologies | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 | [Manufacturing Engineering Intern - Service Co-op](https://jobs.l3harris.com/job/Waterdown-Manufacturing-Engineering-Intern-Service-Co-op-ON-L9H-0C5/1430126700/) | L3Harris Technologies | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 | [Software Engineering Co-Op (Waterdown, CAN)](https://jobs.l3harris.com/job/Waterdown-Software-Engineering-Co-Op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1430130200/) | L3Harris Technologies | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 | [Systems Engineering (R&amp;A) Co-Op (Waterdown, CAN)](https://jobs.l3harris.com/job/Waterdown-Systems-Engineering-%28R&A%29-Co-Op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1435257600/) | L3Harris Technologies | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 | [Manufacturing Engineering Co-op (Waterdown, CAN)](https://jobs.l3harris.com/job/Waterdown-Manufacturing-Engineering-Co-op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1435254600/) | L3Harris Technologies | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 
-<details><summary>Other fields &middot; 104 outside AI/ML</summary>
+<details><summary>Other fields &middot; 106 outside AI/ML</summary>
 
 | Role | Company | Location | Term | Posted |
 |---|---|---|---|---|
+| [Summer 2027 - Co-Op - Business Administration - Tiverton](https://jobs.opg.com/job/Summer-2027-Co-Op-Business-Administration-Tiverton/60534-en_GB) | Ontario Power Generation | Ontario, Canada | Summer 2027 | **found today** |
+| [Summer 2027 - Co-Op - Communications &amp; Graphic Design - Durham Region](https://jobs.opg.com/job/Summer-2027-Co-Op-Communications-&amp;-Graphic-Design-Durham-Region/60509-en_GB) | Ontario Power Generation | Ontario, Canada | Summer 2027 | **found today** |
+| [Summer 2027 - Co-Op - Science &amp; Environment - Durham Region](https://jobs.opg.com/job/Summer-2027-Co-Op-Science-&amp;-Environment-Durham-Region/60533-en_GB) | Ontario Power Generation | Ontario, Canada | Summer 2027 | **found today** |
+| [Summer 2027 - Skilled Trades Co-Op - Chemical - Durham Region](https://jobs.opg.com/job/Summer-2027-Skilled-Trades-Co-Op-Chemical-Durham-Region/60537-en_GB) | Ontario Power Generation | Ontario, Canada | Summer 2027 | **found today** |
+| [Summer 2027 - Skilled Trades Co-Op - Drafting - Darlington](https://jobs.opg.com/job/Summer-2027-Skilled-Trades-Co-Op-Drafting-Darlington/60543-en_GB) | Ontario Power Generation | Ontario, Canada | Summer 2027 | **found today** |
+| [Summer 2027 - Skilled Trades Co-Op - Electrical &amp; Control - Durham Region](https://jobs.opg.com/job/Summer-2027-Skilled-Trades-Co-Op-Electrical-&amp;-Control-Durham-Region/60508-en_GB) | Ontario Power Generation | Ontario, Canada | Summer 2027 | **found today** |
+| [Summer 2027 - Skilled Trades Co-Op - Non-Destructive - Durham Region](https://jobs.opg.com/job/Summer-2027-Skilled-Trades-Co-Op-Non-Destructive-Durham-Region/60540-en_GB) | Ontario Power Generation | Ontario, Canada | Summer 2027 | **found today** |
+| [Sales Consultant Trainee](https://sysco.wd5.myworkdayjobs.com/en-US/syscocareers/job/Sysco-Southwestern-Ontario/Sales-Consultant-Trainee_R263313) | Sysco | Sysco Southwestern Ontario | - | **Today** |
+| [2027 CAE, Summer Global Credit Intern (4 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-Global-Credit-Intern--4-months-_R-0000195912) | Royal Bank of Canada | TORONTO, Ontario, Canada | - | **Today** |
 | [Student, Product and Channel Marketing (Summer 2027)](https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Toronto-Ontario/Student--Product-and-Channel-Marketing--Summer-2027-_JR00131069) | Sun Life | Toronto, Ontario | Summer 2027 | **Today** |
 | [Mortgage Operations Analyst (Co-op)](https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Toronto-Ontario/Mortgage-Operations-Analyst--Co-op-_JR26091423) | Manulife Financial | Toronto, Ontario | - | Yesterday |
 | [Summer Law Student - Investment Management](https://osc.wd3.myworkdayjobs.com/en-US/OSCCareers/job/CA-ON-Toronto/Summer-Law-Student---Investment-Management_JR101037-1) | Ontario Securities Commission | CA ON Toronto | - | Yesterday |
@@ -233,6 +244,7 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 | [Student Intern, Global Real Estate and Facilities](https://careers.celestica.com/job/Toronto-Student-Intern%2C-Global-Real-Estate-and-Facilities-ON/1468331733/) | Celestica | Toronto, ON, CA | - | 4 days ago |
 | [Intern, Civil Engineering - Summer 2027 - 4 Months](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101384) | WSP | Thornhill, ON, Canada | Summer 2027 | 4 days ago |
 | [2027 CFO, Summer Enablement Intern (4 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-Enablement-Intern--4-months-_R-0000195318-1) | Royal Bank of Canada | TORONTO, Ontario, Canada | - | 6 days ago |
+| [Personal Banking Associate Trainee](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Markham-Ontario/Personal-Banking-Associate-Trainee_R_1528237) | TD | Markham, Ontario | - | 6 days ago |
 | [2027 Enterprise Strategic Client Group, Sports Advisory &amp; Global Investment Office Summer Intern (3 months)](https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Enterprise-Strategic-Client-Group--Sports-Advisory---Global-Investment-Office-Summer-Intern--3-months-_R-0000195696) | Royal Bank of Canada | TORONTO, Ontario, Canada | - | 6 days ago |
 | [Process Innovation Co-op](https://jobs.smartrecruiters.com/Veolia/744000167957834) | Veolia | Oakville, ON, ca | - | 6 days ago |
 | [Sales Trainee - Contract](https://jobs.smartrecruiters.com/RedBull/744000167948803) | Red Bull | Scarborough, ca | - | 6 days ago |
@@ -250,14 +262,6 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 | [Analyst, Business Management (New or Recent Graduate) - 8-Month Contract](https://bmo.wd3.myworkdayjobs.com/en-US/Privileged/job/Toronto-ON-CAN/Analyst--Business-Management--New-or-Recent-Graduate----8-Month-Contract_R260033351) | Bank of Montreal | Toronto, ON, CAN | - | 7 days ago |
 | [Actuarial Analyst - 4 Month Co-Op/Internship (Summer 2027 &amp; Fall 2027)](https://intactfc.wd3.myworkdayjobs.com/en-US/intactfc/job/Toronto-Ontario-CAN/Actuarial-Analyst---4-Month-Co-Op-Internship--Summer-2027---Fall-2027-_R157082-1) | Intact | Toronto, Ontario, CAN | Summer 2027, Fall 2027 | 7 days ago |
 | [Intern/Co-op – TDS CIB](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Intern---Co-Op-I_R_1528484) | TD | Toronto, Ontario | - | 7 days ago |
-| [Engineering Student Internship, Mechanical (Spring 2027)](https://ats.rippling.com/canada-rocket-company/jobs/ce3bbf39-c797-42fe-bc8b-874d4098ca7b) | Canada Rocket Company | Toronto, ON, Canada | Spring 2027 | found 7 days ago |
-| [Strategy &amp; Operations MBA Intern (Summer 2027)](https://ats.rippling.com/canada-rocket-company/jobs/ce4d6684-b5d9-42f7-90f4-2085cc67311d) | Canada Rocket Company | Toronto, ON, Canada | Summer 2027 | found 7 days ago |
-| [2027 Treasury Summer Intern, Term Funding and Securitization (4 Months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Treasury-Summer-Intern--Term-Funding-and-Securitization--4-Months-_R-0000195061) | Royal Bank of Canada | TORONTO, Ontario, Canada | - | 7 days ago |
-| [High Speed SerDes Logic Design PEY](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Canada-Toronto/High-Speed-SerDes-Logic-Design-PEY_JR0290103) | Intel | Canada, Toronto | - | 7 days ago |
-| [2027 PH&amp;N Institutional, RBC GAM, Summer Institutional Analyst-Intern (8 months)](https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-PH-N-Institutional--RBC-GAM--Summer-Institutional-Analyst-Intern--8-months-_R-0000195442) | Royal Bank of Canada | TORONTO, Ontario, Canada | - | 7 days ago |
-| [2027 PH&amp;N Institutional, RBC GAM, Summer Institutional Analyst-Intern (WAM)](https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-PH-N-Institutional--RBC-GAM--Summer-Institutional-Analyst-Intern--WAM-_R-0000195478) | Royal Bank of Canada | TORONTO, Ontario, Canada | - | 7 days ago |
-| [Personal Banking Associate Trainee](https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Brampton-Ontario/Personal-Banking-Associate-Trainee_R_1528443) | TD | Brampton, Ontario | - | 7 days ago |
-| [Summer 2027 Direct Applicant Portal](https://cibc.wd3.myworkdayjobs.com/en-US/campus/job/Toronto-ON/Summer-2027-Direct-Applicant-Portal_2626431) | CIBC | Toronto, ON | Summer 2027 | 7 days ago |
 | [Logistics Co-op](https://jobs.l3harris.com/job/Waterdown-Logistics-Co-op-ON-L9H-0C5/1428471300/) | L3Harris Technologies | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 | [Production Planning Co-Op (Waterdown, CAN)](https://jobs.l3harris.com/job/Waterdown-Production-Planning-Co-Op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1428472400/) | L3Harris Technologies | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 | [Intern, Environmental Health &amp; Safety (Waterdown, CAN)](https://jobs.l3harris.com/job/Waterdown-Intern%2C-Environmental-Health-&-Safety-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1430125700/) | L3Harris Technologies | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
@@ -280,7 +284,6 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 |---|---|---|
 | AMD \[jibe\] | 78 | **FAIL** ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceede |
 | Canada Rocket Company \[rippling\] | 15 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/cana |
-| Intact \[workday\] | 143 | **FAIL** HTTPError: HTTP 429 for https://intactfc.wd3.myworkdayjobs.com/wday/cxs/intactfc/intactfc/ |
 | KPMG \[jibe\] | 133 | **FAIL** ConnectTimeout: HTTPSConnectionPool(host='careers.kpmg.ca', port=443): Max retries exceede |
 | Kinaxis \[icims\] | 71 | **FAIL** ConnectionError: HTTPSConnectionPool(host='careers-kinaxis.icims.com', port=443): Max retr |
 | Mackenzie Investments \[icims\] | 53 | **FAIL** ConnectionError: HTTPSConnectionPool(host='careersen-mackenzieinvestments.icims.com', port |
@@ -289,14 +292,14 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 | Vector Institute \[html\] | 31 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | 1Password \[ashby\] | 61 | ok |
 | AB InBev \[workday\] | 65 | ok |
-| AECOM \[smartrecruiters\] | 319 | ok |
+| AECOM \[smartrecruiters\] | 318 | ok |
 | Acceldata \[lever\] | 41 | ok |
 | Accenture \[workday\] | 183 | ok |
 | Ada \[greenhouse\] | 7 | ok |
-| Affirm \[greenhouse\] | 203 | ok |
+| Affirm \[greenhouse\] | 202 | ok |
 | Airbnb \[greenhouse\] | 198 | ok |
 | Alexion \[workday\] | 124 | ok |
-| Allstate \[workday\] | 73 | ok |
+| Allstate \[workday\] | 74 | ok |
 | Alstom \[successfactors\] | 114 | ok |
 | Altera \[workday\] | 179 | ok |
 | Amazon \[amazon\] | 152 | ok |
@@ -309,14 +312,14 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 | Autodesk \[workday\] | 3 | ok |
 | BDO Canada \[workday\] | 190 | ok |
 | BGIS \[oracle\] | 273 | ok |
-| BMO \[workday\] | 422 | ok |
+| BMO \[workday\] | 421 | ok |
 | Baker Hughes \[workday\] | 480 | ok |
 | Bank of Montreal \[workday:Privileged\] | 37 | ok |
-| Bank of Montreal \[workday\] | 84 | ok |
+| Bank of Montreal \[workday\] | 85 | ok |
 | Barclays \[workday\] | 370 | ok |
 | BenchSci \[lever\] | - | **empty** |
 | BiblioCommons \[workday\] | 5 | ok |
-| Bird Construction \[workday\] | 179 | ok |
+| Bird Construction \[workday\] | 182 | ok |
 | Birdseye Security Solutions \[bamboohr\] | 36 | ok |
 | BitGo \[greenhouse\] | 2 | ok |
 | Blackberry \[workday\] | 1 | ok |
@@ -325,34 +328,34 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 | Brookfield \[workday\] | 6 | ok |
 | Burlington Stores \[workday\] | 311 | ok |
 | CIBC \[workday:campus\] | 10 | ok |
-| CIBC \[workday\] | 384 | ok |
+| CIBC \[workday\] | 400 | ok |
 | CPP Investments \[smartrecruiters\] | - | **empty** |
-| CVS Health \[workday\] | 843 | ok |
+| CVS Health \[workday\] | 842 | ok |
 | Canadian Solar \[workday\] | 31 | ok |
 | Canadian Tire \[workday\] | 102 | ok |
-| Canadian-Tech-Internships-2027 \[tracker\] | 225 | ok |
-| Capital One \[workday\] | 509 | ok |
-| Cardinal Health \[workday\] | 31 | ok |
+| Canadian-Tech-Internships-2027 \[tracker\] | 222 | ok |
+| Capital One \[workday\] | 507 | ok |
+| Cardinal Health \[workday\] | 28 | ok |
 | Celestica \[successfactors\] | 74 | ok |
 | Cerebras \[ashby\] | 109 | ok |
-| Chubb \[oracle\] | 350 | ok |
+| Chubb \[oracle\] | 351 | ok |
 | Ciena \[workday\] | 68 | ok |
 | Cintas \[successfactors\] | 101 | ok |
 | Cisco \[html\] | 48 | ok |
-| Cisco \[workday\] | 483 | ok |
+| Cisco \[workday\] | 481 | ok |
 | City of Woodstock \[jazzhr\] | 20 | ok |
 | Clearco \[ashby\] | 3 | ok |
-| Clio \[workday\] | 140 | ok |
+| Clio \[workday\] | 139 | ok |
 | Clutch Canada \[greenhouse\] | 74 | ok |
-| Cohere \[ashby\] | 139 | ok |
-| Coinbase \[greenhouse\] | 215 | ok |
+| Cohere \[ashby\] | 140 | ok |
+| Coinbase \[greenhouse\] | 214 | ok |
 | Confluent \[ashby\] | - | **empty** |
-| Crowe \[workday\] | 160 | ok |
+| Crowe \[workday\] | 161 | ok |
 | D2L \[greenhouse\] | 27 | ok |
 | DFX5 \[bamboohr\] | 17 | ok |
-| Databricks \[greenhouse\] | 725 | ok |
+| Databricks \[greenhouse\] | 720 | ok |
 | Deep Genomics \[lever\] | 1 | ok |
-| Definity Financial \[oracle\] | 31 | ok |
+| Definity Financial \[oracle\] | 32 | ok |
 | DoorDash \[greenhouse\] | 46 | ok |
 | Dropbox \[greenhouse\] | 82 | ok |
 | EUNA Solutions \[bamboohr\] | 40 | ok |
@@ -373,9 +376,9 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 | General Magic \[ashby\] | 3 | ok |
 | General Motors \[workday\] | 30 | ok |
 | Georgian Partners Growth \[ashby\] | 3 | ok |
-| Geotab \[greenhouse\] | 59 | ok |
-| GitLab \[greenhouse\] | 245 | ok |
-| Golden Ventures \[consider\] | 639 | ok |
+| Geotab \[greenhouse\] | 65 | ok |
+| GitLab \[greenhouse\] | 246 | ok |
+| Golden Ventures \[consider\] | 638 | ok |
 | Halyard \[bamboohr\] | 5 | ok |
 | Hitachi Energy \[workday\] | 156 | ok |
 | Hitachi \[workday\] | 135 | ok |
@@ -388,19 +391,20 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 | Human Computer Lab \[ashby\] | 2 | ok |
 | Hydro One \[successfactors\] | 1 | ok |
 | Ideogram \[ashby\] | 2 | ok |
-| Inovia \[getro\] | 387 | ok |
+| Inovia \[getro\] | 382 | ok |
 | Instacart \[greenhouse\] | 67 | ok |
-| Intel \[workday\] | 598 | ok |
+| Intact \[workday\] | 143 | ok |
+| Intel \[workday\] | 597 | ok |
 | Intercept \[bamboohr\] | 7 | ok |
 | Jobber \[ashby\] | 45 | ok |
 | Jobright Data Internships \[tracker\] | 100 | ok |
 | Jobright SWE Internships \[tracker\] | 100 | ok |
 | Johnson &amp; Johnson \[workday\] | 578 | ok |
 | Johnson Controls \[workday\] | 557 | ok |
-| Jonas Software \[workday\] | 58 | ok |
+| Jonas Software \[workday\] | 59 | ok |
 | Kawartha Dairy \[bamboohr\] | 19 | ok |
 | Kensington \[greenhouse\] | 22 | ok |
-| Kepler Communications \[lever\] | 20 | ok |
+| Kepler Communications \[lever\] | 25 | ok |
 | Kinaxis \[jibe\] | 79 | ok |
 | Kindred AI \[ashby\] | 3 | ok |
 | Klick \[smartrecruiters\] | 51 | ok |
@@ -416,10 +420,10 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 | Loopio \[ashby\] | 7 | ok |
 | Lyft \[greenhouse\] | 154 | ok |
 | MBDA \[workday\] | 240 | ok |
-| Magna \[workday\] | 176 | ok |
+| Magna \[workday\] | 177 | ok |
 | Magnet Forensics \[lever\] | 34 | ok |
 | Manulife Financial \[workday:MFCJH\_adminJobs\] | 10 | ok |
-| Manulife Financial \[workday\] | 174 | ok |
+| Manulife Financial \[workday\] | 180 | ok |
 | Maple Leaf Sports &amp; Entertainment Partnership (MLSE) \[workday\] | 89 | ok |
 | Marvell \[workday:MarvellCareers2\] | 5 | ok |
 | Marvell \[workday\] | 22 | ok |
@@ -429,30 +433,30 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 | Member Solutions \[workday\] | 21 | ok |
 | Method \[greenhouse\] | 12 | ok |
 | Microsoft \[eightfold\] | 44 | ok |
-| Miovision \[ashby\] | 10 | ok |
-| MongoDB \[greenhouse\] | 444 | ok |
-| Multimatic \[workday\] | 53 | ok |
+| Miovision \[ashby\] | 9 | ok |
+| MongoDB \[greenhouse\] | 441 | ok |
+| Multimatic \[workday\] | 54 | ok |
 | Multiverse Computing \[teamtailor\] | 12 | ok |
-| Neo Financial \[ashby\] | 52 | ok |
+| Neo Financial \[ashby\] | 53 | ok |
 | New-Grad-Positions \[tracker\] | 3020 | ok |
 | Nokia \[oracle\] | 25 | ok |
 | Nuclear Promise X \[ashby\] | 26 | ok |
 | Nvidia \[workday\] | 18 | ok |
 | OLG \[workday\] | 2 | ok |
 | OMERS \[workday\] | 37 | ok |
-| Okta \[greenhouse\] | 323 | ok |
+| Okta \[greenhouse\] | 318 | ok |
 | Ontario Power Generation \[html\] | 15 | ok |
-| Ontario Securities Commission \[workday\] | 12 | ok |
+| Ontario Securities Commission \[workday\] | 13 | ok |
 | Ontario Teachers' Pension Plan \[workday\] | 26 | ok |
-| OpenAI \[ashby\] | 885 | ok |
+| OpenAI \[ashby\] | 877 | ok |
 | PagerDuty \[greenhouse\] | 47 | ok |
 | Picton Mahoney Asset Management \[bamboohr\] | 24 | ok |
-| Pinterest \[greenhouse\] | 130 | ok |
+| Pinterest \[greenhouse\] | 134 | ok |
 | PlayStation Waterloo Co-Op \[greenhouse\] | 3 | ok |
 | Plusgrade \[workday\] | 19 | ok |
-| PointClickCare \[lever\] | 72 | ok |
-| PricewaterhouseCoopers (PwC) \[workday\] | 509 | ok |
-| Procter &amp; Gamble \[workday\] | 24 | ok |
+| PointClickCare \[lever\] | 73 | ok |
+| PricewaterhouseCoopers (PwC) \[workday\] | 510 | ok |
+| Procter &amp; Gamble \[workday\] | 23 | ok |
 | Prologis \[workday\] | 4 | ok |
 | Proofpoint \[workday\] | 6 | ok |
 | Qualcomm \[eightfold\] | 30 | ok |
@@ -463,7 +467,7 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 | Red Bull \[smartrecruiters\] | 87 | ok |
 | Reddit \[greenhouse\] | 170 | ok |
 | Revvity \[workday\] | 2 | ok |
-| Rio Tinto \[workday\] | 49 | ok |
+| Rio Tinto \[workday\] | 50 | ok |
 | Rivian and Volkswagen Group Technologies \[ashby\] | 163 | ok |
 | Robinhood \[greenhouse\] | 218 | ok |
 | Rocket Lab Corporation \[greenhouse\] | 571 | ok |
@@ -473,16 +477,16 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 | Rogers \[successfactors:co-op\] | - | **empty** |
 | Rogers \[successfactors\] | 102 | ok |
 | Royal Bank of Canada \[workday:ExternalPrivatePostingStudents\] | 62 | ok |
-| Royal Bank of Canada \[workday:rbcglobal1\] | 426 | ok |
-| Royal Bank of Canada \[workday\] | 203 | ok |
+| Royal Bank of Canada \[workday:rbcglobal1\] | 439 | ok |
+| Royal Bank of Canada \[workday\] | 204 | ok |
 | Ryan \[workday\] | 14 | ok |
-| Ryder System \[workday\] | 64 | ok |
+| Ryder System \[workday\] | 63 | ok |
 | S&amp;P Global \[workday\] | 12 | ok |
 | SLR Consulting \[workday\] | 213 | ok |
-| SOTI \[workday\] | 18 | ok |
-| Samsara \[greenhouse\] | 316 | ok |
+| SOTI \[workday\] | 19 | ok |
+| Samsara \[greenhouse\] | 308 | ok |
 | Sanofi \[workday\] | 19 | ok |
-| Saputo \[workday\] | 137 | ok |
+| Saputo \[workday\] | 136 | ok |
 | Scale AI \[greenhouse\] | 145 | ok |
 | Scotiabank \[successfactors:co-op\] | 39 | ok |
 | Scotiabank \[successfactors\] | 39 | ok |
@@ -499,14 +503,14 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 | Stanley Black &amp; Decker \[workday\] | 33 | ok |
 | Stantec \[oracle\] | 272 | ok |
 | Steel \[ashby\] | 1 | ok |
-| Stripe \[greenhouse\] | 725 | ok |
-| Summer2027-Internships \[tracker\] | 5140 | ok |
-| Sun Life \[workday:Campus\] | 9 | ok |
-| Sun Life \[workday:experienced\] | 94 | ok |
-| Sun Life \[workday\] | 96 | ok |
+| Stripe \[greenhouse\] | 724 | ok |
+| Summer2027-Internships \[tracker\] | 5146 | ok |
+| Sun Life \[workday:Campus\] | 10 | ok |
+| Sun Life \[workday:experienced\] | 96 | ok |
+| Sun Life \[workday\] | 98 | ok |
 | Super.com \[ashby\] | 12 | ok |
 | TD Synnex \[workday\] | 16 | ok |
-| TD \[workday\] | 585 | ok |
+| TD \[workday\] | 590 | ok |
 | TELUS \[successfactors:co-op\] | - | **empty** |
 | TELUS \[successfactors\] | 11 | ok |
 | TMX Group \[workday\] | 77 | ok |
@@ -514,25 +518,25 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 | Tailscale \[greenhouse\] | 102 | ok |
 | Telus Digital \[ashby\] | 42 | ok |
 | Tenstorrent \[greenhouse:tenstorrentuniversity\] | 12 | ok |
-| Tenstorrent \[greenhouse\] | 139 | ok |
+| Tenstorrent \[greenhouse\] | 140 | ok |
 | Thermo Fisher Scientific \[workday\] | 600 | ok |
 | Thinkific \[ashby\] | 3 | ok |
 | Thomson Reuters \[workday\] | 23 | ok |
 | Trimble \[workday\] | 4 | ok |
-| Twilio \[greenhouse\] | 110 | ok |
+| Twilio \[greenhouse\] | 111 | ok |
 | Ubisoft \[smartrecruiters\] | 101 | ok |
 | Uline \[workday\] | 29 | ok |
 | Varian \[workday\] | 19 | ok |
 | Veeda AI \[ashby\] | 10 | ok |
 | Veolia \[smartrecruiters\] | 40 | ok |
 | Volga Partners \[workable\] | 72 | ok |
-| W.W. Grainger \[successfactors\] | 22 | ok |
-| WSP \[oracle\] | 377 | ok |
+| W.W. Grainger \[successfactors\] | 21 | ok |
+| WSP \[oracle\] | 379 | ok |
 | WTW \[oracle\] | 358 | ok |
 | Waabi \[lever\] | 69 | ok |
-| Walmart \[workday\] | 962 | ok |
+| Walmart \[workday\] | 957 | ok |
 | Wattpad \[lever\] | 17 | ok |
-| Wealthsimple \[ashby\] | 24 | ok |
+| Wealthsimple \[ashby\] | 26 | ok |
 | Withum \[workday\] | 11 | ok |
 | Workday \[workday\] | 1 | ok |
 | Xanadu \[jazzhr\] | 1 | ok |
@@ -541,12 +545,12 @@ _Updated Thursday 24 December, 06:51 Toronto &middot; 258/267 sources healthy &m
 | Zynga \[greenhouse\] | 11 | ok |
 | ecobee \[html\] | 26 | ok |
 | exacare ai \[rippling\] | 32 | ok |
-| speedyapply-AI-2027 \[tracker\] | 792 | ok |
-| speedyapply-SWE-2027 \[tracker\] | 658 | ok |
-| vansh-Summer2027 \[tracker\] | 2990 | ok |
+| speedyapply-AI-2027 \[tracker\] | 795 | ok |
+| speedyapply-SWE-2027 \[tracker\] | 659 | ok |
+| vansh-Summer2027 \[tracker\] | 2997 | ok |
 | zapply-Internships-2027 \[tracker\] | 600 | ok |
 
-_Plus 360 boards discovered from Canadian postings: 360 ok, 60 promoted, 283 demoted._
+_Plus 359 boards discovered from Canadian postings: 352 ok, 7 failing, 60 promoted, 284 demoted._
 
 <!-- radar:listings:end -->
 
