@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 82,
+ "count": 80,
  "jobs": [
   {
    "id": "workday:bdo.wd3.myworkdayjobs.com:JR7558",
@@ -268,6 +268,18 @@
    "ai_terms": ""
   },
   {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:3b06f559-ae47-4d1c-b9ca-3ddfb6b3a469",
+   "tier": "strict",
+   "title": "Data Specialist Intern, Summer 2027",
+   "company": "Royal Bank of Canada",
+   "location": "Toronto, ON, Canada, Halifax Regional Municipality, NS, Canada",
+   "term": "Summer 2027",
+   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764-2",
+   "date": "2026-12-14T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": "machine learning, deep learning, NLP, data science"
+  },
+  {
    "id": "tracker:vanshb03/Summer2027-Internships:fc35a1ac-f4c0-4cde-b2ef-8eea5fe63e51",
    "tier": "strict",
    "title": "Robotics Research Co-op, Physical AI, Summer",
@@ -290,6 +302,18 @@
    "date": "2026-12-14T00:00:00+00:00",
    "date_known": true,
    "ai_terms": "machine learning, data science, feature engineering, AI features"
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:83f0cf09-1cb3-4f30-aa6f-d64cd4e6b636",
+   "tier": "strict",
+   "title": "Machine Learning Software Engineer Co-op - Machine Learning Software Engineer, Summer 2027",
+   "company": "Royal Bank of Canada",
+   "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
+   "term": "Summer 2027",
+   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1",
+   "date": "2026-12-14T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": ""
   },
   {
    "id": "tracker:SimplifyJobs/Summer2027-Internships:4b4c78f3-193b-4171-972d-3d7dfec8a032",
@@ -364,66 +388,6 @@
    "ai_terms": "transformers, CUDA, model serving"
   },
   {
-   "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000194764",
-   "tier": "strict",
-   "title": "2027 Summer Student Opportunities Technology & Operations - Data Specialists, 4-12 months",
-   "company": "Royal Bank of Canada",
-   "location": "TORONTO, Ontario, Canada, HALIFAX, Nova Scotia, Canada, Canada",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764",
-   "date": "2026-12-11T06:48:01+00:00",
-   "date_known": true,
-   "ai_terms": "machine learning, deep learning, NLP, data science"
-  },
-  {
-   "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000194837",
-   "tier": "strict",
-   "title": "2027 Summer Student Opportunities RBC Borealis - Machine Learning Software Engineer, 4-8 Months",
-   "company": "Royal Bank of Canada",
-   "location": "TORONTO, Ontario, Canada, VANCOUVER, British Columbia, Canada, Canada",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837",
-   "date": "2026-12-11T06:48:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:labcorp.wd1.myworkdayjobs.com:2643722",
-   "tier": "strict",
-   "title": "Intern – Tax, Treasury & Risk Management Data Science & Analytics",
-   "company": "LabCorp",
-   "location": "Burlington NC",
-   "term": "",
-   "url": "https://labcorp.wd1.myworkdayjobs.com/en-US/external/job/Burlington-NC/Intern---Tax--Treasury---Risk-Management-Data-Science---Analytics_2643722",
-   "date": "2026-12-11T06:47:01+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:capitalone.wd12.myworkdayjobs.com:R1002165",
-   "tier": "strict",
-   "title": "Intern, Data Scientist - Summer 2027",
-   "company": "Capital One",
-   "location": "Toronto, ON",
-   "term": "Summer 2027",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/Toronto-ON/Intern--Data-Scientist---Summer-2027_R1002165-1",
-   "date": "2026-12-11T06:45:20+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:proofpoint.wd5.myworkdayjobs.com:R15131",
-   "tier": "strict",
-   "title": "AI Integration Intern",
-   "company": "Proofpoint",
-   "location": "Toronto, Canada",
-   "term": "",
-   "url": "https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Toronto-Canada/AI-Integration-Intern_R15131",
-   "date": "2026-12-11T06:45:11+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "workday:brookfield.wd5.myworkdayjobs.com:/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "tier": "strict",
    "title": "Intern, AI Value Creation Office",
@@ -433,6 +397,30 @@
    "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfieldprivate/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "date": "2026-11-01T17:04:07+00:00",
    "date_known": false,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:a8cbcefd-b8b3-4300-8de8-cfffbbfec180",
+   "tier": "loose",
+   "title": "Student – Information Technology/GIS Intern, Summer 2027",
+   "company": "Township of Springwater",
+   "location": "Minesing, ON, Canada",
+   "term": "Summer 2027",
+   "url": "https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad",
+   "date": "2026-12-25T11:17:49+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:0a589856-9fe1-4c54-9987-6bdeffceebe3",
+   "tier": "loose",
+   "title": "Full-Stack Developer Co-op",
+   "company": "Co-operators",
+   "location": "Kitchener, ON, Canada",
+   "term": "",
+   "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e",
+   "date": "2026-12-25T10:58:29+00:00",
+   "date_known": true,
    "ai_terms": ""
   },
   {
@@ -912,18 +900,6 @@
    "term": "Winter 2027",
    "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
    "date": "2026-12-18T18:12:34+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:labcorp.wd1.myworkdayjobs.com:2644382",
-   "tier": "loose",
-   "title": "Intern - IT Business Analyst",
-   "company": "LabCorp",
-   "location": "Burlington NC, Durham NC, United States of America",
-   "term": "",
-   "url": "https://labcorp.wd1.myworkdayjobs.com/en-US/external/job/Burlington-NC/Intern---IT-Business-Analyst_2644382",
-   "date": "2026-12-18T06:54:17+00:00",
    "date_known": true,
    "ai_terms": ""
   },
