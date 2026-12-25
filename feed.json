@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 89,
+ "count": 82,
  "jobs": [
   {
    "id": "workday:bdo.wd3.myworkdayjobs.com:JR7558",
@@ -424,30 +424,6 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:vanshb03/Summer2027-Internships:0edc421d-eabf-404a-a424-1c604aefe599",
-   "tier": "strict",
-   "title": "Data Engineering Intern, Pod Data Enablement, Summer",
-   "company": "Mackenzie Investments",
-   "location": "Toronto, Canada",
-   "term": "Summer 2027",
-   "url": "https://careersen-mackenzieinvestments.icims.com/jobs/6750/summer-intern-2027---data-engineering-intern-%28pod-data-enablement%29/job?in_iframe=1",
-   "date": "2026-12-11T01:08:16+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:vanshb03/Summer2027-Internships:852554c9-1a77-4b63-a16b-68fe5c03b735",
-   "tier": "strict",
-   "title": "Analyst Intern, Software Engineering, Innovation CoE, Summer",
-   "company": "Deloitte",
-   "location": "Toronto, Canada",
-   "term": "Summer 2027",
-   "url": "https://careers.deloitte.ca/job/Toronto%2C-ON-Analyst-Intern%2C-Software-Engineering%2C-Innovation-CoE-2027-Toronto-ON-M5H-0A9/1457581600",
-   "date": "2026-12-11T01:08:16+00:00",
-   "date_known": true,
-   "ai_terms": "RAG, generative AI, LLM APIs, AI features"
-  },
-  {
    "id": "workday:brookfield.wd5.myworkdayjobs.com:/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "tier": "strict",
    "title": "Intern, AI Value Creation Office",
@@ -688,18 +664,6 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b2bfee4c59bb841665faa07?utm_campaign=1079&utm_source=git",
-   "tier": "loose",
-   "title": "Full-Stack Developer Co-op",
-   "company": "Co-operators",
-   "location": "Kitchener, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b2bfee4c59bb841665faa07?utm_campaign=1079&utm_source=git",
-   "date": "2026-12-23T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "tracker:SimplifyJobs/Summer2027-Internships:f317928d-d840-4656-9f49-bd05e31ea766",
    "tier": "loose",
    "title": "Technical Consulting Co-op Intern - Multiple Teams, Summer 2027",
@@ -892,6 +856,18 @@
    "ai_terms": ""
   },
   {
+   "id": "tracker:SimplifyJobs/New-Grad-Positions:3f2fd482-75b3-4a39-b1b8-d7e3568107e5",
+   "tier": "loose",
+   "title": "Software Development Engineer – Early Career - Robotics",
+   "company": "Amazon",
+   "location": "Toronto, ON, Canada",
+   "term": "",
+   "url": "https://amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027",
+   "date": "2026-12-18T19:46:33+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
    "id": "html:ecobee:https://www.ecobee.com/en/jobs/jr18960/intern-engineering/",
    "tier": "loose",
    "title": "Intern Engineering",
@@ -948,66 +924,6 @@
    "term": "",
    "url": "https://labcorp.wd1.myworkdayjobs.com/en-US/external/job/Burlington-NC/Intern---IT-Business-Analyst_2644382",
    "date": "2026-12-18T06:54:17+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "amazon:10633466",
-   "tier": "loose",
-   "title": "Software Development Engineer, ROBOTICS, Early Career - 2027",
-   "company": "Amazon",
-   "location": "Toronto, Ontario, CAN, CA, ON, Toronto",
-   "term": "",
-   "url": "https://www.amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027",
-   "date": "2026-12-18T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:negarprh/Canadian-Tech-Internships-2027:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
-   "tier": "loose",
-   "title": "Backend Software Engineer Intern, Customer Acquisitions App Experience (Summer 2027)",
-   "company": "Capital One",
-   "location": "Toronto, ON",
-   "term": "Summer 2027",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Backend-Software-Engineer---Team-Customer-Acquisitions-App-Experience---Summer-2027_R1007201",
-   "date": "2026-12-18T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:negarprh/Canadian-Tech-Internships-2027:https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
-   "tier": "loose",
-   "title": "Full Stack Software Engineer Intern, Team Integrated Storefront (Summer 2027)",
-   "company": "Capital One",
-   "location": "Toronto, ON",
-   "term": "Summer 2027",
-   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Intern--Full-Stack-Software-Engineer---Team-Integrated-Storefront---Summer-2027_R1007266",
-   "date": "2026-12-18T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:73ae11ee-ad0a-4b79-9c65-0026805a206c",
-   "tier": "loose",
-   "title": "Wealth Management Summer Data Analyst Intern, Summer 2027",
-   "company": "Royal Bank of Canada",
-   "location": "Richmond Hill, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/RICHMOND-HILL-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Data-Analyst--4-months-_R-0000195332",
-   "date": "2026-12-18T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:vanshb03/Summer2027-Internships:7a836e29-ab7c-48fd-88ef-d015f9985e7e",
-   "tier": "loose",
-   "title": "AI Intern, Summer",
-   "company": "IGM Financial",
-   "location": "Canada",
-   "term": "Summer 2027",
-   "url": "https://career17.sapsf.com/career?career_ns=job_listing&company=investorsgP&career_job_req_id=14438",
-   "date": "2026-12-17T21:01:42+00:00",
    "date_known": true,
    "ai_terms": ""
   },
