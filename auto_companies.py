@@ -6,9 +6,9 @@ normal run or ``--seed``, never by ``--check``.
 """
 
 AUTO_COMPANIES: list[dict] = [
-    {'name': 'Acceldata', 'platform': 'lever', 'token': 'acceldata', 'ai_native': False},
     {'name': 'Accenture', 'platform': 'workday', 'token': 'https://accenture.wd103.myworkdayjobs.com/wday/cxs/accenture/AccentureCareers/jobs', 'ai_native': False},
     {'name': 'AECOM', 'platform': 'smartrecruiters', 'token': 'AECOM2', 'ai_native': False},
+    {'name': 'Aecon Group', 'platform': 'successfactors', 'token': 'https://jobs.aecon.com/search/?q=&locationsearch=Ontario', 'ai_native': False},
     {'name': 'Allstate', 'platform': 'workday', 'token': 'https://allstate.wd5.myworkdayjobs.com/wday/cxs/allstate/allstate_careers/jobs', 'ai_native': False},
     {'name': 'Astera Labs', 'platform': 'greenhouse', 'token': 'asteraearlycareer2027', 'ai_native': False},
     {'name': 'AtkinsRéalis', 'platform': 'workday', 'token': 'https://slihrms.wd3.myworkdayjobs.com/wday/cxs/slihrms/careers/jobs', 'ai_native': False},
@@ -34,10 +34,10 @@ AUTO_COMPANIES: list[dict] = [
     {'name': 'Huawei', 'platform': 'recruitee', 'token': 'huaweicanada', 'ai_native': False},
     {'name': 'Jonas Software', 'platform': 'workday', 'token': 'https://talentmanagementsolution.wd3.myworkdayjobs.com/wday/cxs/talentmanagementsolution/JonasSoftwareCanada/jobs', 'ai_native': False},
     {'name': 'Kawartha Dairy', 'platform': 'bamboohr', 'token': 'kawartha', 'ai_native': False},
-    {'name': 'Kensington', 'platform': 'greenhouse', 'token': 'kensingtontours', 'ai_native': False},
     {'name': 'Kepler Communications', 'platform': 'lever', 'token': 'kepler', 'ai_native': False},
     {'name': 'Klick', 'platform': 'smartrecruiters', 'token': 'Klick1', 'ai_native': False},
     {'name': 'L3Harris Technologies', 'platform': 'successfactors', 'token': 'https://jobs.l3harris.com/search/?q=&locationsearch=Ontario', 'ai_native': False},
+    {'name': 'Lincoln Electric', 'platform': 'successfactors', 'token': 'https://jobs.lincolnelectric.com/search/?q=&locationsearch=Ontario', 'ai_native': False},
     {'name': 'Marvell', 'platform': 'workday', 'token': 'https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs', 'ai_native': False},
     {'name': 'MBDA', 'platform': 'workday', 'token': 'https://mbda.wd3.myworkdayjobs.com/wday/cxs/mbda/MBDA-UK/jobs', 'ai_native': False},
     {'name': 'Medtronic', 'platform': 'workday', 'token': 'https://medtronic.wd1.myworkdayjobs.com/wday/cxs/medtronic/MedtronicCareers/jobs', 'ai_native': False},

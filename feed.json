@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 92,
+ "count": 102,
  "jobs": [
   {
    "id": "tracker:SimplifyJobs/Summer2027-Internships:7d6e9110-7cf6-4f30-816b-44dfca432e34",
@@ -364,6 +364,18 @@
    "ai_terms": "machine learning, deep learning, NLP, data science"
   },
   {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:6c72edff-d0b6-4163-8f2e-885f61ae07bf",
+   "tier": "strict",
+   "title": "Data Analyst Student Intern - Commercial Banking, Summer 2027",
+   "company": "Royal Bank of Canada",
+   "location": "Toronto, ON, Canada",
+   "term": "Summer 2027",
+   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011-1",
+   "date": "2026-12-14T00:00:00+00:00",
+   "date_known": true,
+   "ai_terms": "machine learning, data science, feature engineering"
+  },
+  {
    "id": "tracker:vanshb03/Summer2027-Internships:fc35a1ac-f4c0-4cde-b2ef-8eea5fe63e51",
    "tier": "strict",
    "title": "Robotics Research Co-op, Physical AI, Summer",
@@ -412,18 +424,6 @@
    "ai_terms": "machine learning, data science, feature engineering, AI features"
   },
   {
-   "id": "workday:rbc.wd3.myworkdayjobs.com:R-0000195011",
-   "tier": "strict",
-   "title": "Summer 2027 Student - Data Analyst, Commercial Banking",
-   "company": "Royal Bank of Canada",
-   "location": "TORONTO, Ontario, Canada",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/en-US/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011",
-   "date": "2026-12-12T06:38:25+00:00",
-   "date_known": true,
-   "ai_terms": "machine learning, data science, feature engineering"
-  },
-  {
    "id": "workday:brookfield.wd5.myworkdayjobs.com:/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "tier": "strict",
    "title": "Intern, AI Value Creation Office",
@@ -433,6 +433,138 @@
    "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfieldprivate/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "date": "2026-11-01T17:04:07+00:00",
    "date_known": false,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:5f2e1f48-2ade-4a1d-b725-08e4db5d0b69",
+   "tier": "loose",
+   "title": "Software Engineering Intern, Summer 2027",
+   "company": "Canadian National Railway",
+   "location": "Canada",
+   "term": "Summer 2027",
+   "url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/?ats=successfactors",
+   "date": "2026-12-26T10:39:05+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:6266ca59-3ebb-442c-b8cb-c72c82d7d2c3",
+   "tier": "loose",
+   "title": "Software Engineer Intern",
+   "company": "Canadian National Railway",
+   "location": "Canada",
+   "term": "",
+   "url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608952517/?ats=successfactors",
+   "date": "2026-12-26T10:39:04+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:7aba8d7a-0735-43a0-aac8-5fff21858673",
+   "tier": "loose",
+   "title": "Onboard and Network Developer Intern, Summer 2027",
+   "company": "Canadian National Railway",
+   "location": "Canada",
+   "term": "Summer 2027",
+   "url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau-Qu%C3%A9b-H3B-2M9/608482517/?ats=successfactors",
+   "date": "2026-12-26T10:39:04+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:b807461b-1bbc-4abd-87a3-8cc93271675a",
+   "tier": "loose",
+   "title": "Software Engineering Developer Intern, Summer 2027",
+   "company": "Canadian National Railway",
+   "location": "Canada",
+   "term": "Summer 2027",
+   "url": "https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Queb-H3B-2M9/608484617/?ats=successfactors",
+   "date": "2026-12-26T10:39:04+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:08747b47-6ead-4c71-bc6a-b9135465d887",
+   "tier": "loose",
+   "title": "Environmental Data Analytics and Dashboards Intern",
+   "company": "Canadian National Railway",
+   "location": "Canada",
+   "term": "",
+   "url": "https://careers.cn.ca/job/Toronto-Intern-Environmental-Data-Analytics-and-Dashboards-Indigenous-ON-L7J-2E6/609035917/?ats=successfactors",
+   "date": "2026-12-26T10:39:03+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:804531a5-d61a-4eaf-8193-074dc14fd49c",
+   "tier": "loose",
+   "title": "Energy Management Intern - Network Operations",
+   "company": "Canadian National Railway",
+   "location": "Canada",
+   "term": "",
+   "url": "https://careers.cn.ca/job/Edmonton-Stage-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau-Autochtone-AB-T5L-4X7/609080417/?ats=successfactors",
+   "date": "2026-12-26T10:39:03+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:d4727025-d3f1-4fbf-a1b7-9645e312c4dc",
+   "tier": "loose",
+   "title": "Advanced Technology Engineering Intern",
+   "company": "Canadian National Railway",
+   "location": "Canada",
+   "term": "",
+   "url": "https://careers.cn.ca/job/Edmonton-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-AB-T5L-4X7/609217617/?ats=successfactors",
+   "date": "2026-12-26T10:39:02+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:ebb320a4-e4f4-4993-b2a2-b7f67e89628d",
+   "tier": "loose",
+   "title": "Engineering Intern",
+   "company": "Canadian National Railway",
+   "location": "Canada",
+   "term": "",
+   "url": "https://careers.cn.ca/job/Edmonton-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-AB-T5L-4X7/609217517/?ats=successfactors",
+   "date": "2026-12-26T10:39:02+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:5c4c61ac-cc2b-4b82-85b7-8e0b3608d8c7",
+   "tier": "loose",
+   "title": "Railcar Productivity Intern - Network Operations, Summer 2027",
+   "company": "Canadian National Railway",
+   "location": "Canada",
+   "term": "Summer 2027",
+   "url": "https://careers.cn.ca/job/Edmonton-Intern-Productivit%C3%A9-des-wagons-Exploitation-du-r%C3%A9seau-AB-T5L-4X7/608465517/?ats=successfactors",
+   "date": "2026-12-26T10:39:01+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:b25279be-de19-45d2-9ca8-055afd313e69",
+   "tier": "loose",
+   "title": "Engineering Advanced Technology Intern - Advanced Technology Engineering",
+   "company": "Canadian National Railway",
+   "location": "Canada",
+   "term": "",
+   "url": "https://careers.cn.ca/job/Homewood-Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie-IL-60430/609216617/?ats=successfactors",
+   "date": "2026-12-26T10:39:01+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:37054f4a-3105-4960-9bfc-7a7d3fc4a8b3",
+   "tier": "loose",
+   "title": "Software Engineer Intern, Spring 2027",
+   "company": "Lincoln Electric",
+   "location": "Hamilton, ON, Canada",
+   "term": "Spring 2027",
+   "url": "https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-(Remote-Canada)-ON-L9H-7L8/1458131633/?ats=successfactors",
+   "date": "2026-12-26T10:32:07+00:00",
+   "date_known": true,
    "ai_terms": ""
   },
   {
@@ -712,18 +844,6 @@
    "ai_terms": ""
   },
   {
-   "id": "oracle:ecqf.fa.em2.oraclecloud.com:10335",
-   "tier": "loose",
-   "title": "Research Analyst CO OP, Channel Performance",
-   "company": "Ipsos",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://ecqf.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/IpsosCareers/job/10335",
-   "date": "2026-12-24T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b1077ff0e58d1ef57a43005?utm_campaign=1079&utm_source=git",
    "tier": "loose",
    "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
@@ -856,13 +976,13 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b2c6a3d8933287d37339f86?utm_campaign=1066&utm_source=git",
+   "id": "successfactors:jobs.aecon.com:609253917",
    "tier": "loose",
    "title": "GIS Analyst Co-op",
-   "company": "Aecon Group Inc.",
-   "location": "Toronto, Ontario, Canada",
+   "company": "Aecon Group",
+   "location": "Toronto, ON, CA",
    "term": "",
-   "url": "https://jobright.ai/jobs/info/6b2c6a3d8933287d37339f86?utm_campaign=1066&utm_source=git",
+   "url": "https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/",
    "date": "2026-12-23T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
