@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 116,
+ "count": 115,
  "jobs": [
   {
    "id": "tracker:SimplifyJobs/Summer2027-Internships:24628a89-896b-44a0-9b5e-9436ffe5e0b0",
@@ -489,6 +489,18 @@
    "title": "AI & ML Intern, Winter 2027",
    "company": "Trench Group",
    "location": "Scarborough, ON, Canada",
+   "term": "Winter 2027",
+   "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench",
+   "date": "2026-12-26T15:46:42+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:vanshb03/Summer2027-Internships:6c36a8f8-c4a6-4b71-899a-de4533272c13",
+   "tier": "loose",
+   "title": "AI & ML Intern, Winter",
+   "company": "Trench Group",
+   "location": "Scarborough, Canada",
    "term": "Winter 2027",
    "url": "https://trench.csod.com/ux/ats/careersite/1/requisition/1759/application?c=trench",
    "date": "2026-12-26T15:46:42+00:00",
@@ -988,18 +1000,6 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b2c3584b9c5ea21ace0c1d2?utm_campaign=1079&utm_source=git",
-   "tier": "loose",
-   "title": "Software Developer, Co-op",
-   "company": "Clio",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b2c3584b9c5ea21ace0c1d2?utm_campaign=1079&utm_source=git",
-   "date": "2026-12-24T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b2d3226c470f06583e481e6?utm_campaign=1066&utm_source=git",
    "tier": "loose",
    "title": "Research Analyst CO OP, Channel Performance",
@@ -1128,18 +1128,6 @@
    "term": "",
    "url": "https://semtech.wd1.myworkdayjobs.com/en-US/SemtechCareers/job/CAN---Burlington-ON/Salesforce-QA---Data-Analyst-Co-Op_REQ3767",
    "date": "2026-12-23T02:42:16+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b2c1951c59bb841665fb74a?utm_campaign=1066&utm_source=git",
-   "tier": "loose",
-   "title": "Data Analyst Intern",
-   "company": "Ededge Groups",
-   "location": "Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b2c1951c59bb841665fb74a?utm_campaign=1066&utm_source=git",
-   "date": "2026-12-23T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
   },
