@@ -64,7 +64,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Sunday 27 December, 13:43 Toronto &middot; 266/274 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
+_Updated Sunday 27 December, 18:11 Toronto &middot; 262/274 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
 
 ### Strict &middot; 40 AI/ML matches &middot; last 14 days
 
@@ -191,7 +191,7 @@ _Updated Sunday 27 December, 13:43 Toronto &middot; 266/274 sources healthy &mid
 | [Systems Engineering (R&amp;A) Co-Op (Waterdown, CAN)](https://jobs.l3harris.com/job/Waterdown-Systems-Engineering-%28R&A%29-Co-Op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1435257600/) | L3Harris Technologies | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 | [Manufacturing Engineering Co-op (Waterdown, CAN)](https://jobs.l3harris.com/job/Waterdown-Manufacturing-Engineering-Co-op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1435254600/) | L3Harris Technologies | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 
-<details><summary>Other fields &middot; 110 outside AI/ML</summary>
+<details><summary>Other fields &middot; 111 outside AI/ML</summary>
 
 | Role | Company | Location | Term | Posted |
 |---|---|---|---|---|
@@ -268,6 +268,7 @@ _Updated Sunday 27 December, 13:43 Toronto &middot; 266/274 sources healthy &mid
 | [Intern-Geoscience](https://riotinto.wd3.myworkdayjobs.com/en-US/riotinto_careers/job/Labrador-City/Intern-Geoscience_R73060) | Rio Tinto | Labrador City | - | 5 days ago |
 | [Intern-Mining](https://riotinto.wd3.myworkdayjobs.com/en-US/riotinto_careers/job/Labrador-City/Intern-Mining_R73062) | Rio Tinto | Labrador City | - | 5 days ago |
 | [Registered Nurse - New Grad Residency START Program](https://rush.wd501.myworkdayjobs.com/en-US/JoinRush/job/Aurora-Hospital/Registered-Nurse---New-Grad-Residency-START-Program_REQ0032406) | Rush University System for Health | Aurora Hospital | - | 5 days ago |
+| [Mechanical Technician Trainee](https://slb.eightfold.ai/careers/job/563499734707936) | SLB | Mount Pearl, Canada | - | 5 days ago |
 | [2027 CAE, CTG Summer Student (4 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--CTG-Summer-Student--4-months-_R-0000195637) | Royal Bank of Canada | TORONTO, Ontario, Canada | - | 6 days ago |
 | [Summer Intern, Sales Distribution](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39735) | Chubb | Markham, ON, Canada | - | 6 days ago |
 | [Summer Intern, Claims](https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39747) | Chubb | Markham, ON, Canada | - | 6 days ago |
@@ -314,10 +315,14 @@ _Updated Sunday 27 December, 13:43 Toronto &middot; 266/274 sources healthy &mid
 |---|---|---|
 | AMD \[jibe\] | 78 | **FAIL** ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceede |
 | Canada Rocket Company \[rippling\] | 15 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://ats.rippling.com/api/v2/board/cana |
+| Celestica \[successfactors\] | 73 | **FAIL** ConnectTimeout: HTTPSConnectionPool(host='careers.celestica.com', port=443): Max retries e |
+| EssilorLuxottica \[successfactors\] | 109 | **FAIL** ConnectTimeout: HTTPSConnectionPool(host='careers.essilorluxottica.com', port=443): Max re |
 | KPMG \[jibe\] | 133 | **FAIL** ConnectTimeout: HTTPSConnectionPool(host='careers.kpmg.ca', port=443): Max retries exceede |
 | Kinaxis \[icims\] | 71 | **FAIL** ConnectionError: HTTPSConnectionPool(host='careers-kinaxis.icims.com', port=443): Max retr |
+| Lincoln Electric \[successfactors\] | 17 | **FAIL** ConnectTimeout: HTTPSConnectionPool(host='jobs.lincolnelectric.com', port=443): Max retrie |
 | Mackenzie Investments \[icims\] | 53 | **FAIL** ConnectionError: HTTPSConnectionPool(host='careersen-mackenzieinvestments.icims.com', port |
 | Real Ventures \[getro\] | 963 | **FAIL** ConnectionError: HTTPSConnectionPool(host='jobs.realventures.com', port=443): Max retries |
+| Schaeffler \[successfactors\] | 14 | **FAIL** ConnectTimeout: HTTPSConnectionPool(host='jobs.schaeffler.com', port=443): Max retries exc |
 | Uber \[icims\] | - | **FAIL** ConnectionError: HTTPSConnectionPool(host='university-uber.icims.com', port=443): Max retr |
 | Vector Institute \[html\] | 31 | **FAIL** HTTPError: 403 Client Error: Forbidden for url: https://vectorinstitute.ai/careers/ |
 | 1Password \[ashby\] | 61 | ok |
@@ -367,13 +372,12 @@ _Updated Sunday 27 December, 13:43 Toronto &middot; 266/274 sources healthy &mid
 | Canadian-Tech-Internships-2027 \[tracker\] | 222 | ok |
 | Capital One \[workday\] | 505 | ok |
 | Cardinal Health \[workday\] | 28 | ok |
-| Celestica \[successfactors\] | 73 | ok |
 | Cerebras \[ashby\] | 109 | ok |
 | Chubb \[oracle\] | 350 | ok |
 | Ciena \[workday\] | 68 | ok |
-| Cintas \[successfactors\] | 100 | ok |
+| Cintas \[successfactors\] | 101 | ok |
 | Cisco \[html\] | 48 | ok |
-| Cisco \[workday\] | 475 | ok |
+| Cisco \[workday\] | 476 | ok |
 | City of Woodstock \[jazzhr\] | 20 | ok |
 | Clearco \[ashby\] | 3 | ok |
 | Clio \[workday\] | 139 | ok |
@@ -391,11 +395,10 @@ _Updated Sunday 27 December, 13:43 Toronto &middot; 266/274 sources healthy &mid
 | Dropbox \[greenhouse\] | 82 | ok |
 | EUNA Solutions \[bamboohr\] | 40 | ok |
 | Eaton \[eightfold\] | 44 | ok |
-| Elastic \[greenhouse\] | 316 | ok |
+| Elastic \[greenhouse\] | 315 | ok |
 | Entrust \[workday\] | 8 | ok |
 | Equitable Bank \[lever\] | 63 | ok |
 | Ericsson \[eightfold\] | 18 | ok |
-| EssilorLuxottica \[successfactors\] | 109 | ok |
 | Faire \[greenhouse\] | 69 | ok |
 | Float \[ashby\] | 20 | ok |
 | Foresters Financial \[workday\] | 25 | ok |
@@ -410,11 +413,11 @@ _Updated Sunday 27 December, 13:43 Toronto &middot; 266/274 sources healthy &mid
 | Georgian Partners Growth \[ashby\] | 3 | ok |
 | Geotab \[greenhouse\] | 65 | ok |
 | GitLab \[greenhouse\] | 246 | ok |
-| Golden Ventures \[consider\] | 569 | ok |
+| Golden Ventures \[consider\] | 638 | ok |
 | Halyard \[bamboohr\] | 5 | ok |
 | Hitachi Energy \[workday\] | 156 | ok |
 | Hitachi \[workday\] | 134 | ok |
-| Honeywell Aerospace \[oracle\] | 398 | ok |
+| Honeywell Aerospace \[oracle\] | 399 | ok |
 | Honeywell \[oracle\] | 443 | ok |
 | Hootsuite \[greenhouse\] | 21 | ok |
 | Hopper \[ashby\] | 65 | ok |
@@ -446,12 +449,11 @@ _Updated Sunday 27 December, 13:43 Toronto &middot; 266/274 sources healthy &mid
 | LabCorp \[workday\] | 320 | ok |
 | Lightmatter \[greenhouse\] | 78 | ok |
 | Lilly \[workday\] | 3 | ok |
-| Lincoln Electric \[successfactors\] | 17 | ok |
 | Live Nation Entertainment \[workday\] | 24 | ok |
 | Loblaw Companies \[workday\] | 623 | ok |
 | Loblaw Digital \[smartrecruiters\] | 4 | ok |
 | Loopio \[ashby\] | 7 | ok |
-| Lyft \[greenhouse\] | 154 | ok |
+| Lyft \[greenhouse\] | 153 | ok |
 | MBDA \[workday\] | 240 | ok |
 | Magna \[workday\] | 176 | ok |
 | Magnet Forensics \[lever\] | 34 | ok |
@@ -471,7 +473,7 @@ _Updated Sunday 27 December, 13:43 Toronto &middot; 266/274 sources healthy &mid
 | Multimatic \[workday\] | 54 | ok |
 | Multiverse Computing \[teamtailor\] | 12 | ok |
 | Neo Financial \[ashby\] | 53 | ok |
-| New-Grad-Positions \[tracker\] | 3414 | ok |
+| New-Grad-Positions \[tracker\] | 3412 | ok |
 | Nissan \[workday\] | 6 | ok |
 | Nokia \[oracle\] | 25 | ok |
 | Nuclear Promise X \[ashby\] | 26 | ok |
@@ -519,11 +521,10 @@ _Updated Sunday 27 December, 13:43 Toronto &middot; 266/274 sources healthy &mid
 | S&amp;P Global \[workday\] | 12 | ok |
 | SLR Consulting \[workday\] | 213 | ok |
 | SOTI \[workday\] | 19 | ok |
-| Samsara \[greenhouse\] | 321 | ok |
+| Samsara \[greenhouse\] | 319 | ok |
 | Sanofi \[workday\] | 19 | ok |
 | Saputo \[workday\] | 136 | ok |
 | Scale AI \[greenhouse\] | 150 | ok |
-| Schaeffler \[successfactors\] | 14 | ok |
 | Scotiabank \[successfactors:co-op\] | 39 | ok |
 | Scotiabank \[successfactors\] | 39 | ok |
 | Semtech \[workday\] | 25 | ok |
@@ -546,7 +547,7 @@ _Updated Sunday 27 December, 13:43 Toronto &middot; 266/274 sources healthy &mid
 | Sun Life \[workday\] | 96 | ok |
 | Super.com \[ashby\] | 12 | ok |
 | TD Synnex \[workday\] | 16 | ok |
-| TD \[workday\] | 580 | ok |
+| TD \[workday\] | 577 | ok |
 | TELUS \[successfactors:co-op\] | - | **empty** |
 | TELUS \[successfactors\] | 11 | ok |
 | TMX Group \[workday\] | 77 | ok |
@@ -584,10 +585,10 @@ _Updated Sunday 27 December, 13:43 Toronto &middot; 266/274 sources healthy &mid
 | exacare ai \[rippling\] | 32 | ok |
 | speedyapply-AI-2027 \[tracker\] | 826 | ok |
 | speedyapply-SWE-2027 \[tracker\] | 693 | ok |
-| vansh-Summer2027 \[tracker\] | 3118 | ok |
+| vansh-Summer2027 \[tracker\] | 3121 | ok |
 | zapply-Internships-2027 \[tracker\] | 600 | ok |
 
-_Plus 373 boards discovered from Canadian postings: 373 ok, 60 promoted, 293 demoted._
+_Plus 373 boards discovered from Canadian postings: 365 ok, 8 failing, 60 promoted, 293 demoted._
 
 <!-- radar:listings:end -->
 
