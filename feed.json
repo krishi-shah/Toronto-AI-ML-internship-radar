@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 115,
+ "count": 113,
  "jobs": [
   {
    "id": "tracker:SimplifyJobs/Summer2027-Internships:24628a89-896b-44a0-9b5e-9436ffe5e0b0",
@@ -74,6 +74,18 @@
    "date": "2026-12-25T20:11:17+00:00",
    "date_known": true,
    "ai_terms": "data science, generative AI, AI agents"
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:7bbfbd0f-1b2d-42f7-8cd1-dfd818cc4725",
+   "tier": "strict",
+   "title": "Analyst Intern - Regulatory & Compliance Data & Technology Enablement, Summer 2027",
+   "company": "Deloitte",
+   "location": "Toronto, ON, Canada",
+   "term": "Summer 2027",
+   "url": "https://careers.deloitte.ca/job/Toronto,-ON-Analyst-Intern,-Regulatory-&-Compliance-Data-&-Technology-Enablement-Summer-2027-Toronto-ON-M5H-0A9/1461029100/?ats=successfactors",
+   "date": "2026-12-25T20:11:12+00:00",
+   "date_known": true,
+   "ai_terms": "machine learning, LLMs, RAG, embeddings, generative AI, AI agents, prompt engineering, LLM APIs, conversational AI"
   },
   {
    "id": "tracker:SimplifyJobs/Summer2027-Internships:91900dc2-a4eb-4d84-af91-7ad0ba02661d",
@@ -170,18 +182,6 @@
    "date": "2026-12-23T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
-  },
-  {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b2c4e5a8933287d3733960b?utm_campaign=1066&utm_source=git",
-   "tier": "strict",
-   "title": "Analyst Intern, Regulatory & Compliance Data & Technology Enablement- Summer 2027 - Toronto",
-   "company": "Deloitte",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://jobright.ai/jobs/info/6b2c4e5a8933287d3733960b?utm_campaign=1066&utm_source=git",
-   "date": "2026-12-23T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": "machine learning, LLMs, RAG, embeddings, generative AI, AI agents, prompt engineering, LLM APIs, conversational AI"
   },
   {
    "id": "recruitee:huaweicanada:2876955",
@@ -1012,18 +1012,6 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b1077ff0e58d1ef57a43005?utm_campaign=1079&utm_source=git",
-   "tier": "loose",
-   "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
-   "company": "NVIDIA",
-   "location": "Canada",
-   "term": "Summer 2027",
-   "url": "https://jobright.ai/jobs/info/6b1077ff0e58d1ef57a43005?utm_campaign=1079&utm_source=git",
-   "date": "2026-12-24T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "lever:kepler:0cfe3ce0-5f42-4e77-9c3f-c51146628307",
    "tier": "loose",
    "title": "Guidance, Navigation and Control (GNC) Software Intern (May 2027) (8 months)",
@@ -1308,18 +1296,6 @@
    "term": "Winter 2027",
    "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1",
    "date": "2026-12-21T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "oracle:emit.fa.ca3.oraclecloud.com:100111",
-   "tier": "loose",
-   "title": "Environmental Engineering Co-op Student - Summer 2027",
-   "company": "WSP",
-   "location": "AB, Canada",
-   "term": "Summer 2027",
-   "url": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100111",
-   "date": "2026-12-20T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
   },
