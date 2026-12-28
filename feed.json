@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 115,
+ "count": 111,
  "jobs": [
   {
    "id": "tracker:SimplifyJobs/Summer2027-Internships:24628a89-896b-44a0-9b5e-9436ffe5e0b0",
@@ -400,78 +400,6 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:3b06f559-ae47-4d1c-b9ca-3ddfb6b3a469",
-   "tier": "strict",
-   "title": "Data Specialist Intern, Summer 2027",
-   "company": "Royal Bank of Canada",
-   "location": "Toronto, ON, Canada, Halifax Regional Municipality, NS, Canada",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764-2",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": "machine learning, deep learning, NLP, data science"
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:6c72edff-d0b6-4163-8f2e-885f61ae07bf",
-   "tier": "strict",
-   "title": "Data Analyst Student Intern - Commercial Banking, Summer 2027",
-   "company": "Royal Bank of Canada",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Commercial-Banking_R-0000195011-1",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": "machine learning, data science, feature engineering"
-  },
-  {
-   "id": "tracker:vanshb03/Summer2027-Internships:fc35a1ac-f4c0-4cde-b2ef-8eea5fe63e51",
-   "tier": "strict",
-   "title": "Robotics Research Co-op, Physical AI, Summer",
-   "company": "Rockwell Automation",
-   "location": "Waterloo, Canada",
-   "term": "Summer 2027",
-   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Physical-AI--Summer-2027-_R26-9110",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:negarprh/Canadian-Tech-Internships-2027:https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713-1",
-   "tier": "strict",
-   "title": "Data Analyst Intern (Summer 2027)",
-   "company": "Royal Bank of Canada",
-   "location": "Toronto, ON",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713-1",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": "machine learning, data science, feature engineering, AI features"
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:83f0cf09-1cb3-4f30-aa6f-d64cd4e6b636",
-   "tier": "strict",
-   "title": "Machine Learning Software Engineer Co-op - Machine Learning Software Engineer, Summer 2027",
-   "company": "Royal Bank of Canada",
-   "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-RBC-Borealis---Machine-Learning-Software-Engineer--4-8-Months_R-0000194837-1",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:4b4c78f3-193b-4171-972d-3d7dfec8a032",
-   "tier": "strict",
-   "title": "Data Analyst Intern - Personal Banking, Summer 2027",
-   "company": "Royal Bank of Canada",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Data-Analyst--Personal-Banking_R-0000194713-1",
-   "date": "2026-12-14T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": "machine learning, data science, feature engineering, AI features"
-  },
-  {
    "id": "workday:brookfield.wd5.myworkdayjobs.com:/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "tier": "strict",
    "title": "Intern, AI Value Creation Office",
@@ -481,6 +409,42 @@
    "url": "https://brookfield.wd5.myworkdayjobs.com/en-US/brookfieldprivate/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
    "date": "2026-11-01T17:04:07+00:00",
    "date_known": false,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:canadiantirecorporation.wd3.myworkdayjobs.com:JR168644",
+   "tier": "loose",
+   "title": "Digital Customer Experience Student - Summer 2027 (4 months)",
+   "company": "Canadian Tire",
+   "location": "Oakville, ON",
+   "term": "Summer 2027",
+   "url": "https://canadiantirecorporation.wd3.myworkdayjobs.com/en-US/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644",
+   "date": "2026-12-28T08:23:54+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:bmo.wd3.myworkdayjobs.com:R260034411",
+   "tier": "loose",
+   "title": "Wealth Digital First Analyst, Summer 2027 (Co-op/Internship) - 4 months",
+   "company": "BMO",
+   "location": "Toronto, ON, CAN",
+   "term": "Summer 2027",
+   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Wealth-Digital-First-Analyst--Summer-2027--Co-op-Internship----4-months_R260034411",
+   "date": "2026-12-28T08:19:16+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "workday:bmo.wd3.myworkdayjobs.com:R260034601",
+   "tier": "loose",
+   "title": "Product and Strategy Intern, Summer 2027 (Co-op/Internship) - 4 months",
+   "company": "BMO",
+   "location": "Toronto, ON, CAN",
+   "term": "Summer 2027",
+   "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Product-and-Strategy-Intern--Summer-2027--Co-op-Internship----4-months_R260034601",
+   "date": "2026-12-28T08:19:16+00:00",
+   "date_known": true,
    "ai_terms": ""
   },
   {
@@ -1308,18 +1272,6 @@
    "term": "Summer 2027",
    "url": "https://career4.successfactors.com/career?career_ns=job_listing&company=precisiondril&career_job_req_id=34002",
    "date": "2026-12-21T20:18:46+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:f060c63e-ef9c-48b0-8255-783d27279ad9",
-   "tier": "loose",
-   "title": "AI Software Engineer Intern, Winter 2027",
-   "company": "Jonas Software",
-   "location": "Markham, ON, Canada",
-   "term": "Winter 2027",
-   "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1",
-   "date": "2026-12-21T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
   },
