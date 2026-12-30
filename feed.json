@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 117,
+ "count": 116,
  "jobs": [
   {
    "id": "workday:omers.wd3.myworkdayjobs.com:JR-8653",
@@ -350,18 +350,6 @@
    "date": "2026-12-16T15:32:29+00:00",
    "date_known": true,
    "ai_terms": ""
-  },
-  {
-   "id": "workday:pwc.wd3.myworkdayjobs.com:778447WD",
-   "tier": "strict",
-   "title": "May 2027 - Tax Technology Enabled Delivery (Non-CPA) - 4 month Co-op - Toronto",
-   "company": "PricewaterhouseCoopers (PwC)",
-   "location": "Toronto",
-   "term": "",
-   "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Toronto/May-2027---Tax-Technology-Enabled-Delivery--Non-CPA----4-month-Co-op---Toronto_778447WD",
-   "date": "2026-12-16T06:44:37+00:00",
-   "date_known": true,
-   "ai_terms": "data science, AI agents, AI frameworks, conversational AI"
   },
   {
    "id": "workday:brookfield.wd5.myworkdayjobs.com:/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790",
