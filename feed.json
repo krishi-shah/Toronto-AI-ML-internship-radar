@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 111,
+ "count": 110,
  "jobs": [
   {
    "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b353694dc2f7ffbf87d42a3?utm_campaign=1066&utm_source=git",
@@ -1260,18 +1260,6 @@
    "term": "",
    "url": "https://soti.wd3.myworkdayjobs.com/en-US/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--DevOps---May-2027-12-Months-_R10826-1",
    "date": "2026-12-24T19:36:59+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "greenhouse:kensingtontours:5323877007",
-   "tier": "loose",
-   "title": "Intern - QA & Support",
-   "company": "Kensington",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5323877007",
-   "date": "2026-12-24T14:18:38+00:00",
    "date_known": true,
    "ai_terms": ""
   },
