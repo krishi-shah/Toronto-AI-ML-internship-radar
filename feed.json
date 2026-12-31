@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 114,
+ "count": 111,
  "jobs": [
   {
    "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b353694dc2f7ffbf87d42a3?utm_campaign=1066&utm_source=git",
@@ -628,18 +628,6 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b32f05f241a73c892d4dee5?utm_campaign=1079&utm_source=git",
-   "tier": "loose",
-   "title": "Future in Progress: IT (B2B) Internship",
-   "company": "Philip Morris International",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b32f05f241a73c892d4dee5?utm_campaign=1079&utm_source=git",
-   "date": "2026-12-28T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "tracker:SimplifyJobs/Summer2027-Internships:80eaab51-77f1-42e0-9db9-048ce1c49c95",
    "tier": "loose",
    "title": "Software Developer Co-op Intern, Summer 2027",
@@ -748,13 +736,13 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b3219924eb7c84abddac826?utm_campaign=1066&utm_source=git",
+   "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b3205a4a1c613142a3b5f76?utm_campaign=1066&utm_source=git",
    "tier": "loose",
    "title": "Database Analyst, Summer 2027 (Co-op/Internship) - 8 Months",
    "company": "BMO",
    "location": "Toronto, ON, Canada",
    "term": "Summer 2027",
-   "url": "https://jobright.ai/jobs/info/6b3219924eb7c84abddac826?utm_campaign=1066&utm_source=git",
+   "url": "https://jobright.ai/jobs/info/6b3205a4a1c613142a3b5f76?utm_campaign=1066&utm_source=git",
    "date": "2026-12-27T00:00:00+00:00",
    "date_known": true,
    "ai_terms": ""
@@ -1284,30 +1272,6 @@
    "term": "",
    "url": "https://job-boards.greenhouse.io/kensingtontours/jobs/5323877007",
    "date": "2026-12-24T14:18:38+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "workday:sunlife.wd3.myworkdayjobs.com:JR00131083",
-   "tier": "loose",
-   "title": "Student, Operational Support and Analytics (Summer 2027)",
-   "company": "Sun Life",
-   "location": "Toronto, Ontario",
-   "term": "Summer 2027",
-   "url": "https://sunlife.wd3.myworkdayjobs.com/en-US/Campus/job/Toronto-Ontario/Student--Operational-Support-and-Analytics--Summer-2027-_JR00131083",
-   "date": "2026-12-24T02:44:34+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:5036a563-6b1e-46f2-bcb2-441614c14a83",
-   "tier": "loose",
-   "title": "Guidance, Navigation and Control Software Intern, Summer 2027",
-   "company": "Kepler Communications",
-   "location": "Toronto, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply",
-   "date": "2026-12-23T23:35:09+00:00",
    "date_known": true,
    "ai_terms": ""
   },
