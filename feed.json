@@ -1,7 +1,7 @@
 {
  "title": "Toronto AI/ML Internship Radar",
  "home": "https://github.com/krishi-shah/Toronto-AI-ML-internship-radar",
- "count": 104,
+ "count": 102,
  "jobs": [
   {
    "id": "tracker:jobright-ai/2026-Data-Analysis-Internship:https://jobright.ai/jobs/info/6b353694dc2f7ffbf87d42a3?utm_campaign=1066&utm_source=git",
@@ -364,18 +364,6 @@
    "ai_terms": ""
   },
   {
-   "id": "tracker:jobright-ai/2026-Software-Engineer-Internship:https://jobright.ai/jobs/info/6b35445fdc2f7ffbf87d47bd?utm_campaign=1079&utm_source=git",
-   "tier": "loose",
-   "title": "Intern - QA & Support",
-   "company": "Ensemble",
-   "location": "Toronto, ON, Canada",
-   "term": "",
-   "url": "https://jobright.ai/jobs/info/6b35445fdc2f7ffbf87d47bd?utm_campaign=1079&utm_source=git",
-   "date": "2026-12-30T00:00:00+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
    "id": "bamboohr:ridgetech:112",
    "tier": "loose",
    "title": "Integrated Software Specialist - Co-op Student (Spring 2027)",
@@ -516,6 +504,18 @@
    "term": "Spring 2027",
    "url": "https://ridgetech.bamboohr.com/careers/112",
    "date": "2026-12-29T16:20:26+00:00",
+   "date_known": true,
+   "ai_terms": ""
+  },
+  {
+   "id": "tracker:SimplifyJobs/Summer2027-Internships:1e993f9f-2a29-4da5-b06d-169d65788686",
+   "tier": "loose",
+   "title": "Systems Developer Intern - Digital Technology",
+   "company": "Co-operators",
+   "location": "Guelph, ON, Canada",
+   "term": "",
+   "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=6e3c5421-f00c-4f8e-b09f-46426928bfeb",
+   "date": "2026-12-29T16:00:07+00:00",
    "date_known": true,
    "ai_terms": ""
   },
@@ -1164,30 +1164,6 @@
    "term": "Summer 2027",
    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148769",
    "date": "2026-12-25T15:41:10+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:a8cbcefd-b8b3-4300-8de8-cfffbbfec180",
-   "tier": "loose",
-   "title": "Student – Information Technology/GIS Intern, Summer 2027",
-   "company": "Township of Springwater",
-   "location": "Minesing, ON, Canada",
-   "term": "Summer 2027",
-   "url": "https://recruiting.ultipro.ca/COR5005CTOS/JobBoard/0978b5bd-56c3-4da2-b794-f846e3f339a3/OpportunityDetail?opportunityId=319d0e0f-6ca8-4703-b4fb-0eae8917a4ad",
-   "date": "2026-12-25T11:17:49+00:00",
-   "date_known": true,
-   "ai_terms": ""
-  },
-  {
-   "id": "tracker:SimplifyJobs/Summer2027-Internships:0a589856-9fe1-4c54-9987-6bdeffceebe3",
-   "tier": "loose",
-   "title": "Full-Stack Developer Co-op",
-   "company": "Co-operators",
-   "location": "Kitchener, ON, Canada",
-   "term": "",
-   "url": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/89716f3e-90b1-4ae2-addd-f7e3010fabcd/OpportunityDetail?opportunityId=51db86b9-3b5d-429b-be8e-5c87dc1af94e",
-   "date": "2026-12-25T10:58:29+00:00",
    "date_known": true,
    "ai_terms": ""
   },
