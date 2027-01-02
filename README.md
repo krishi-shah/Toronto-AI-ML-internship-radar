@@ -64,7 +64,7 @@ Everything between the markers is generated. Do not hand-edit it.
 
 <!-- radar:listings:start -->
 
-_Updated Friday 01 January, 16:09 Toronto &middot; 267/275 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
+_Updated Friday 01 January, 21:57 Toronto &middot; 267/275 sources healthy &middot; AI/ML last 14 days, others last 7 days, newest first._
 
 ### Strict &middot; 24 AI/ML matches &middot; last 14 days
 
@@ -95,10 +95,11 @@ _Updated Friday 01 January, 16:09 Toronto &middot; 267/275 sources healthy &midd
 | [2027 CAE, Summer GenAI Engineer Co-op (4 months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CAE--Summer-GenAI-Engineer-Co-op--4-months-_R-0000195701) | Royal Bank of Canada | TORONTO, Ontario, Canada | - | 11 days ago |
 | [Intern, AI Value Creation Office](https://brookfield.wd5.myworkdayjobs.com/en-US/brookfieldprivate/job/Toronto-Ontario/Intern--AI-Value-Creation-Office_R2048790) | Brookfield | Toronto, Ontario | - | date unknown |
 
-### Loose &middot; 62 to review
+### Loose &middot; 60 to review
 
 | Role | Company | Location | Term | Posted |
 |---|---|---|---|---|
+| [Software Engineering Co-op](https://jobright.ai/jobs/info/69fef4b674b5407dd4673447?utm_campaign=1079&utm_source=git) | Acceldata | Kitchener, ON, Canada | - | Yesterday |
 | [Master Data Analyst, Co-Op](https://myview.wd3.myworkdayjobs.com/en-US/paradox_careers/job/2-Fraser-Ave-Toronto-ON/Master-Data-Analyst--Co-Op_R2000745437) | Loblaw Companies | 2 Fraser Ave, Toronto, ON | - | Yesterday |
 | [Summer 2027 - CLAO, Procurement Intern Analyst - Technology (4 Months)](https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027---CLAO--Procurement-Intern-Analyst---Technology--4-Months-_R-0000196179) | Royal Bank of Canada | TORONTO, Ontario, Canada | Summer 2027 | Yesterday |
 | [Business Analyst, Data and Change Management, Summer 2027 (Co-op/Internship) - 4 Months](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Business-Analyst--Data-and-Change-Management--Summer-2027--Co-op-Internship----4-Months_R260035196) | BMO | Toronto, ON, CAN | Summer 2027 | 2 days ago |
@@ -153,16 +154,13 @@ _Updated Friday 01 January, 16:09 Toronto &middot; 267/275 sources healthy &midd
 | [GIS Analyst Co-op, Summer 2027](https://jobs.aecon.com/job/Toronto-GIS-Analyst-Co-op-ON/609253917/?ats=successfactors) | Aecon Group | Toronto, ON, Canada | Summer 2027 | 6 days ago |
 | [Software Engineer Intern, Spring 2027](https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-%28Remote-Canada%29-ON-L9H-7L8/1458131633/?ats=successfactors) | Lincoln Electric | Hamilton, ON, Canada | Spring 2027 | 6 days ago |
 | [Software Engineer Intern, Spring](https://jobs.lincolnelectric.com/job/Hamilton-Software-Engineering-Spring-2027-Internship-%28Remote-Canada%29-ON-L9H-7L8/1458131633/?ats=successfactors) | Lincoln Electric | Hamilton, Canada | Spring 2027 | 6 days ago |
-| [Summer 2027 - Co-Op - Data Analytics &amp; Supply Chain - Durham Region](https://jobs.opg.com/job/Summer-2027-Co-Op-Data-Analytics-&amp;-Supply-Chain-Durham-Region/60521-en_GB) | Ontario Power Generation | Ontario, Canada | Summer 2027 | found 7 days ago |
-| [Summer 2027 - Co-Op - Computer Science &amp; IT - Durham Region](https://jobs.opg.com/job/Summer-2027-Co-Op-Computer-Science-&amp;-IT-Durham-Region/60553-en_GB) | Ontario Power Generation | Ontario, Canada | Summer 2027 | found 7 days ago |
-| [Student Geographic Information Systems Intern - GIS, Summer 2027](https://recruiting.ultipro.ca/cor5101comch/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d) | Municipality of Chatham-Kent | Chatham-Kent, ON, Canada | Summer 2027 | 7 days ago |
 | [Quality Systems Co-op (Waterdown, CAN)](https://jobs.l3harris.com/job/Waterdown-Quality-Systems-Co-op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1428471600/) | L3Harris Technologies | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 | [Manufacturing Engineering Intern - Service Co-op](https://jobs.l3harris.com/job/Waterdown-Manufacturing-Engineering-Intern-Service-Co-op-ON-L9H-0C5/1430126700/) | L3Harris Technologies | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 | [Software Engineering Co-Op (Waterdown, CAN)](https://jobs.l3harris.com/job/Waterdown-Software-Engineering-Co-Op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1430130200/) | L3Harris Technologies | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 | [Systems Engineering (R&amp;A) Co-Op (Waterdown, CAN)](https://jobs.l3harris.com/job/Waterdown-Systems-Engineering-%28R&A%29-Co-Op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1435257600/) | L3Harris Technologies | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 | [Manufacturing Engineering Co-op (Waterdown, CAN)](https://jobs.l3harris.com/job/Waterdown-Manufacturing-Engineering-Co-op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1435254600/) | L3Harris Technologies | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 
-<details><summary>Other fields &middot; 83 outside AI/ML</summary>
+<details><summary>Other fields &middot; 80 outside AI/ML</summary>
 
 | Role | Company | Location | Term | Posted |
 |---|---|---|---|---|
@@ -233,9 +231,6 @@ _Updated Friday 01 January, 16:09 Toronto &middot; 267/275 sources healthy &midd
 | [Student Optician Etobicoke, ON-](https://careers.essilorluxottica.com/job/Etobicoke-Student-Optician-Etobicoke%2C-ON-ON-M9C-1B8/1466527733/) | EssilorLuxottica | Etobicoke, ON, CA, M9C 1B8 | - | found 6 days ago |
 | [Student Optician Brampton, ON-LensCraftes](https://careers.essilorluxottica.com/job/Brampton-Student-Optician-Brampton%2C-ON-LensCraftes-ON-L6T-3R5/1466955833/) | EssilorLuxottica | Brampton, ON, CA, L6T 3R5 | - | found 6 days ago |
 | [Market Analyst Automotive Intern, Summer 2027](https://careers.cn.ca/job/Troy-Intern-Stage-Market-Analyst-Automotive-Analyste-de-march%C3%A9-Automobile-MI-48083/608482217/?ats=successfactors) | Canadian National Railway | Canada | Summer 2027 | 6 days ago |
-| [Summer 2027 - Co-Op - Communications &amp; Tourism - Cornwall](https://jobs.opg.com/job/Summer-2027-Co-Op-Communications-&amp;-Tourism-Cornwall/60528-en_GB) | Ontario Power Generation | Ontario, Canada | Summer 2027 | found 7 days ago |
-| [Summer 2027 - Co-Op - Masters of Business Administration (MBA) - Durham Region](https://jobs.opg.com/job/Summer-2027-Co-Op-Masters-of-Business-Administration-%28MBA%29-Durham-Region/60552-en_GB) | Ontario Power Generation | Ontario, Canada | Summer 2027 | found 7 days ago |
-| [Summer Student - 911 Verification Intern - Verification, Summer 2027](https://recruiting.ultipro.ca/DIS5101MDIM/JobBoard/94fe342c-80bc-4a0d-a1a7-2c820290d10d/OpportunityDetail?opportunityId=c1bd7ca7-1bd6-4cf7-bf62-8c5208993d62) | District Municipality of Muskoka | Bracebridge, ON, Canada | Summer 2027 | 7 days ago |
 | [Logistics Co-op](https://jobs.l3harris.com/job/Waterdown-Logistics-Co-op-ON-L9H-0C5/1428471300/) | L3Harris Technologies | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 | [Production Planning Co-Op (Waterdown, CAN)](https://jobs.l3harris.com/job/Waterdown-Production-Planning-Co-Op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1428472400/) | L3Harris Technologies | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
 | [Intern, Environmental Health &amp; Safety (Waterdown, CAN)](https://jobs.l3harris.com/job/Waterdown-Intern%2C-Environmental-Health-&-Safety-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1430125700/) | L3Harris Technologies | Waterdown, ON, CA, L9H 0C5 | - | date unknown |
@@ -279,10 +274,10 @@ _Updated Friday 01 January, 16:09 Toronto &middot; 267/275 sources healthy &midd
 | Altera \[workday\] | 179 | ok |
 | Amazon \[amazon\] | 151 | ok |
 | American Express \[oracle\] | 171 | ok |
-| Anthropic \[greenhouse\] | 736 | ok |
+| Anthropic \[greenhouse\] | 737 | ok |
 | Aon \[jibe\] | 39 | ok |
 | Astera Labs \[greenhouse\] | 66 | ok |
-| AtkinsRéalis \[workday\] | 520 | ok |
+| AtkinsRéalis \[workday\] | 521 | ok |
 | Autodesk \[workday:uni\] | - | **empty** |
 | Autodesk \[workday\] | 3 | ok |
 | BDO Canada \[workday\] | 189 | ok |
@@ -308,12 +303,12 @@ _Updated Friday 01 January, 16:09 Toronto &middot; 267/275 sources healthy &midd
 | CVS Health \[workday\] | 813 | ok |
 | Canadian Solar \[workday\] | 31 | ok |
 | Canadian Tire \[workday\] | 102 | ok |
-| Canadian-Tech-Internships-2027 \[tracker\] | 259 | ok |
+| Canadian-Tech-Internships-2027 \[tracker\] | 258 | ok |
 | Capital One \[workday\] | 500 | ok |
 | Cardinal Health \[workday\] | 27 | ok |
 | Celestica \[successfactors\] | 73 | ok |
 | Cerebras \[ashby\] | 109 | ok |
-| Chubb \[oracle\] | 353 | ok |
+| Chubb \[oracle\] | 354 | ok |
 | Ciena \[workday\] | 68 | ok |
 | Cintas \[successfactors\] | 96 | ok |
 | Cisco \[html\] | 48 | ok |
@@ -353,12 +348,12 @@ _Updated Friday 01 January, 16:09 Toronto &middot; 267/275 sources healthy &midd
 | General Motors \[workday\] | 27 | ok |
 | Georgian Partners Growth \[ashby\] | 3 | ok |
 | Geotab \[greenhouse\] | 65 | ok |
-| GitLab \[greenhouse\] | 242 | ok |
-| Golden Ventures \[consider\] | 615 | ok |
+| GitLab \[greenhouse\] | 240 | ok |
+| Golden Ventures \[consider\] | 611 | ok |
 | Halyard \[bamboohr\] | 5 | ok |
 | Hitachi Energy \[workday\] | 156 | ok |
 | Hitachi \[workday\] | 132 | ok |
-| Honeywell Aerospace \[oracle\] | 398 | ok |
+| Honeywell Aerospace \[oracle\] | 400 | ok |
 | Honeywell \[oracle\] | 443 | ok |
 | Hootsuite \[greenhouse\] | 21 | ok |
 | Hopper \[ashby\] | 65 | ok |
@@ -416,7 +411,7 @@ _Updated Friday 01 January, 16:09 Toronto &middot; 267/275 sources healthy &midd
 | Multimatic \[workday\] | 54 | ok |
 | Multiverse Computing \[teamtailor\] | 12 | ok |
 | Neo Financial \[ashby\] | 53 | ok |
-| New-Grad-Positions \[tracker\] | 3406 | ok |
+| New-Grad-Positions \[tracker\] | 3409 | ok |
 | Nissan \[workday\] | 6 | ok |
 | Nokia \[oracle\] | 23 | ok |
 | Nuclear Promise X \[ashby\] | 26 | ok |
@@ -464,7 +459,7 @@ _Updated Friday 01 January, 16:09 Toronto &middot; 267/275 sources healthy &midd
 | S&amp;P Global \[workday\] | 12 | ok |
 | SLR Consulting \[workday\] | 213 | ok |
 | SOTI \[workday\] | 19 | ok |
-| Samsara \[greenhouse\] | 306 | ok |
+| Samsara \[greenhouse\] | 311 | ok |
 | Sanofi \[workday\] | 19 | ok |
 | Saputo \[workday\] | 127 | ok |
 | Scale AI \[greenhouse\] | 152 | ok |
@@ -484,14 +479,14 @@ _Updated Friday 01 January, 16:09 Toronto &middot; 267/275 sources healthy &midd
 | Stanley Black &amp; Decker \[workday\] | 33 | ok |
 | Stantec \[oracle\] | 272 | ok |
 | Steel \[ashby\] | 1 | ok |
-| Stripe \[greenhouse\] | 717 | ok |
-| Summer2027-Internships \[tracker\] | 5766 | ok |
+| Stripe \[greenhouse\] | 716 | ok |
+| Summer2027-Internships \[tracker\] | 5767 | ok |
 | Sun Life \[workday:Campus\] | 8 | ok |
 | Sun Life \[workday:experienced\] | 97 | ok |
 | Sun Life \[workday\] | 100 | ok |
 | Super.com \[ashby\] | 12 | ok |
 | TD Synnex \[workday\] | 16 | ok |
-| TD \[workday\] | 511 | ok |
+| TD \[workday\] | 520 | ok |
 | TELUS \[successfactors:co-op\] | - | **empty** |
 | TELUS \[successfactors\] | 12 | ok |
 | TMX Group \[workday\] | 77 | ok |
@@ -516,7 +511,7 @@ _Updated Friday 01 January, 16:09 Toronto &middot; 267/275 sources healthy &midd
 | WSP \[oracle\] | 360 | ok |
 | WTW \[oracle\] | 358 | ok |
 | Waabi \[lever\] | 69 | ok |
-| Walmart \[workday\] | 949 | ok |
+| Walmart \[workday\] | 950 | ok |
 | Wattpad \[lever\] | 17 | ok |
 | Wealthsimple \[ashby\] | 28 | ok |
 | Withum \[workday\] | 11 | ok |
@@ -529,10 +524,10 @@ _Updated Friday 01 January, 16:09 Toronto &middot; 267/275 sources healthy &midd
 | exacare ai \[rippling\] | 32 | ok |
 | speedyapply-AI-2027 \[tracker\] | 874 | ok |
 | speedyapply-SWE-2027 \[tracker\] | 724 | ok |
-| vansh-Summer2027 \[tracker\] | 3176 | ok |
+| vansh-Summer2027 \[tracker\] | 3179 | ok |
 | zapply-Internships-2027 \[tracker\] | 600 | ok |
 
-_Plus 380 boards discovered from Canadian postings: 379 ok, 1 failing, 60 promoted, 294 demoted._
+_Plus 379 boards discovered from Canadian postings: 379 ok, 60 promoted, 294 demoted._
 
 <!-- radar:listings:end -->
 
